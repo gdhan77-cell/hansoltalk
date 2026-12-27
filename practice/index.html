@@ -1,0 +1,2786 @@
+<!DOCTYPE html>
+<html lang="ko" data-fontsize="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한솔 시낭송·표준발음 연습실 | 한솔 토크 살롱</title>
+<meta name="description" content="시낭송가와 학습자를 위한 무료 연습실 — 퍼블릭 도메인 명작 시 10편의 끊어읽기·강조·표준발음 표기, 내 원고 연습, 표준발음법 8개 영역 퀴즈, 호흡·발성 워밍업, 연습 기록. 모든 기록은 이 기기 브라우저에만 저장됩니다.">
+<meta name="theme-color" content="#14110e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%236d2b2d'/%3E%3Crect x='7' y='7' width='50' height='50' rx='4' fill='none' stroke='%23d3b483' stroke-width='1.5'/%3E%3Ctext x='32' y='43' font-family='serif' font-size='30' fill='%23f5eddd' text-anchor='middle'%3E%E9%9F%93%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 한솔 시낭송·표준발음 연습실 — 한솔 토크 살롱 브랜드 토큰 (hansoltalk.kr) */
+:root{
+  --ink:#14110e; --ink-2:#1c1814; --ink-3:#26201a; --ink-4:#332a22;
+  --hanji:#f5eddd; --hanji-2:#eee3cf; --hanji-3:#e3d5bc; --paper:#fbf6ea;
+  --gold:#b08d57; --gold-l:#d8bb8a; --gold-d:#8a6a3c;
+  --burgundy:#6d2b2d; --burgundy-d:#4e1e20;
+  --txt:#2b241c; --txt-soft:#574c3f; --muted:#877a68; --muted-dark:#a99b86;
+  --line:rgba(43,36,28,.14); --line-gold:rgba(176,141,87,.34);
+  --serif:"Nanum Myeongjo","Noto Serif KR","Noto Serif CJK KR",Batang,"바탕",Gungsuh,"궁서",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",system-ui,sans-serif;
+  --shadow:0 18px 44px -26px rgba(20,17,14,.42);
+  --wrap:1180px;
+  --fs-scale:1;
+}
+html[data-fontsize="large"]{--fs-scale:1.15}
+html[data-fontsize="xlarge"]{--fs-scale:1.3}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-size:calc(16px * var(--fs-scale))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+body{
+  margin:0;background:var(--hanji);color:var(--txt);font-family:var(--sans);font-weight:400;
+  font-size:calc(16.5px * 1);line-height:1.78;letter-spacing:-.005em;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(1200px 600px at 12% -8%, rgba(176,141,87,.10), transparent 62%),
+    radial-gradient(900px 520px at 105% 8%, rgba(109,43,45,.07), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(120,92,52,.020) 0 1px, transparent 1px 3px);
+  mix-blend-mode:multiply;
+}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.34;letter-spacing:-.02em;margin:0}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--ink);color:var(--hanji);padding:12px 18px}
+.skip:focus{left:0}
+.wrap{width:min(var(--wrap),calc(100% - 40px));margin-inline:auto;position:relative;z-index:1}
+
+/* ── 머리글 ── */
+.site-header{position:sticky;top:0;z-index:120;background:rgba(20,17,14,.96);color:var(--hanji);border-bottom:1px solid rgba(176,141,87,.35);box-shadow:0 10px 30px -24px rgba(20,17,14,.8)}
+.header-inner{height:64px;display:flex;align-items:center;gap:14px;width:min(1320px,calc(100% - 28px));margin-inline:auto}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{flex:0 0 auto;width:34px;height:34px;border-radius:3px;background:var(--burgundy);display:grid;place-items:center;font-family:var(--serif);font-size:18px;color:var(--hanji);border:1px solid rgba(211,180,131,.7)}
+.brand-text{min-width:0;flex:1 1 auto;overflow:hidden}
+.brand-title{display:block;font-family:var(--serif);font-weight:700;font-size:1.05rem;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-sub{display:block;font-size:.68rem;color:var(--gold-l);letter-spacing:.12em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.header-spacer{flex:1}
+.font-group{display:flex;align-items:center;gap:4px;border:1px solid rgba(216,187,138,.4);padding:3px;border-radius:3px}
+.font-group span{font-size:.72rem;color:var(--gold-l);padding:0 4px;white-space:nowrap}
+.fs-btn{padding:5px 8px;border:0;background:transparent;color:var(--hanji);font-size:.76rem;border-radius:2px;white-space:nowrap}
+.fs-btn[aria-pressed="true"]{background:var(--gold);color:#1b1611;font-weight:700}
+.home-link{font-size:.8rem;color:var(--gold-l);border:1px solid rgba(216,187,138,.45);padding:6px 10px;border-radius:2px;white-space:nowrap}
+.home-link:hover{background:rgba(216,187,138,.12)}
+
+/* ── 탭 ── */
+.tabs{position:sticky;top:64px;z-index:110;background:linear-gradient(#f7f0e4,#f1e7d4);border-bottom:1px solid var(--line-gold)}
+.tabs-inner{display:flex;gap:4px;width:min(1320px,calc(100% - 20px));margin-inline:auto;overflow-x:auto;scrollbar-width:none}
+.tabs-inner::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;border:0;background:transparent;padding:13px 12px;font-size:.95rem;font-weight:500;color:var(--txt-soft);border-bottom:3px solid transparent;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--burgundy);border-bottom-color:var(--burgundy);font-weight:700}
+.tab:hover{color:var(--burgundy)}
+
+main{display:block;padding:22px 0 60px}
+.panel{animation:fade .25s ease}
+.panel[hidden]{display:none}
+@keyframes fade{from{opacity:.4}to{opacity:1}}
+
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:.78rem;letter-spacing:.22em;font-weight:500;color:var(--gold-d);margin:0 0 8px}
+.eyebrow::before{content:"";display:block;width:30px;height:1px;background:currentColor;opacity:.7}
+.sec-title{font-size:clamp(1.45rem,3vw,2.1rem);font-weight:800;letter-spacing:-.025em}
+.sec-title em{font-style:normal;color:var(--burgundy)}
+.lead{color:var(--txt-soft);margin-top:6px;font-size:.95rem}
+
+.card{background:var(--paper);border:1px solid var(--line-gold);border-radius:4px;box-shadow:var(--shadow);padding:18px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.small{font-size:.82rem;color:var(--muted)}
+.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mt24{margin-top:24px}
+
+/* ── 버튼 ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:2px;border:1px solid transparent;font-size:.92rem;font-weight:500;line-height:1.2;transition:background .2s,color .2s,border-color .2s,transform .2s;text-align:center}
+.btn-gold{background:linear-gradient(140deg,#cdae7d,#b08d57);color:#1b1611;box-shadow:0 10px 22px -16px rgba(176,141,87,.9)}
+.btn-gold:hover{background:linear-gradient(140deg,#dcc094,#bb9862)}
+.btn-ink{background:var(--ink);color:var(--hanji)}
+.btn-ink:hover{background:var(--ink-3)}
+.btn-line{border-color:var(--line-gold);color:var(--txt);background:transparent}
+.btn-line:hover{border-color:var(--gold);color:var(--burgundy);background:rgba(176,141,87,.07)}
+.btn-burgundy{background:var(--burgundy);color:var(--hanji)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn-sm{padding:7px 11px;font-size:.82rem}
+
+/* ── 연습실 ── */
+.practice-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:22px;margin-top:14px;align-items:start}
+.poem-list{display:flex;flex-direction:column;gap:8px;margin:10px 0 12px}
+.poem-card{width:100%;text-align:left;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:3px;padding:10px 12px;display:block;transition:border-color .2s,background .2s}
+.poem-card:hover{border-color:var(--gold);background:#fff}
+.poem-card[aria-current="true"]{border-left-color:var(--burgundy);background:#fff;box-shadow:0 8px 18px -14px rgba(20,17,14,.5)}
+.poem-card .pc-title{display:block;font-family:var(--serif);font-weight:700;font-size:1.02rem;line-height:1.35}
+.poem-card .pc-meta{display:block;font-size:.78rem;color:var(--txt-soft);margin-top:2px}
+.poem-card .pc-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.pc-tag{font-size:.68rem;padding:1px 6px;border:1px solid var(--line-gold);border-radius:2px;color:var(--gold-d)}
+.pc-tag.pd{background:var(--burgundy);color:var(--hanji);border-color:var(--burgundy)}
+.pc-tag.diff{color:var(--txt-soft)}
+.aside-note{font-size:.78rem;color:var(--muted);margin-top:8px;line-height:1.6}
+.aside-block{margin-top:16px;padding-top:14px;border-top:1px solid var(--line-gold)}
+.aside-block h3{font-size:1rem;margin-bottom:6px}
+.ms-quick{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+
+.poem-head{padding:4px 2px 8px}
+.poem-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.poem-title{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:800;letter-spacing:-.02em}
+.pd-badge{font-size:.72rem;padding:3px 8px;background:var(--burgundy);color:var(--hanji);border-radius:2px;white-space:nowrap}
+.pd-badge[hidden]{display:none}
+.poem-meta{font-size:.86rem;color:var(--txt-soft);margin-top:4px}
+.poem-theme{font-size:.9rem;color:var(--burgundy);margin-top:4px}
+
+.toggles{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.toggle{border:1px solid var(--line-gold);background:var(--paper);color:var(--txt-soft);padding:8px 12px;border-radius:2px;font-size:.86rem}
+.toggle[aria-pressed="true"]{background:var(--burgundy);color:var(--hanji);border-color:var(--burgundy);font-weight:700}
+.toggle:hover{border-color:var(--gold)}
+
+.stage{background:var(--paper);border:1px solid var(--line-gold);border-radius:4px;box-shadow:var(--shadow);padding:22px clamp(16px,3vw,34px);min-height:200px;position:relative;overflow:hidden}
+.stage-empty{color:var(--muted);text-align:center;padding:30px 0}
+.stanza{margin:0 0 1.1em}
+.stanza:last-child{margin-bottom:0}
+.pline{font-family:var(--serif);font-weight:700;font-size:1.42rem;line-height:2.05;letter-spacing:-.01em;color:var(--txt);padding:2px 6px;border-radius:3px;transition:background .25s,color .25s;cursor:pointer;margin:0}
+.pline .ptext{display:inline}
+.pline .ppron{display:block;font-family:var(--sans);font-weight:400;font-size:.8rem;line-height:1.5;color:var(--gold-d);letter-spacing:0;margin:-2px 0 4px}
+.pline .ppron[hidden]{display:none}
+.pline.is-current{background:rgba(176,141,87,.20);box-shadow:inset 3px 0 0 var(--burgundy)}
+.pline .cut{color:var(--burgundy);font-weight:400;margin:0 2px;opacity:.9}
+.pline .cut.long{margin:0 5px;letter-spacing:-.08em}
+.pline .emph{text-decoration:none;background:linear-gradient(transparent 68%, rgba(176,141,87,.55) 68%);padding:0 1px}
+.pline .longmark{color:var(--burgundy);font-family:var(--sans);font-weight:500}
+.stage.is-user .pline{font-family:var(--serif)}
+
+.tips-card{margin-top:14px;background:var(--ink);color:var(--hanji);border-radius:4px;padding:16px 18px;border:1px solid var(--gold-d)}
+.tips-card[hidden]{display:none}
+.tips-card h3{color:var(--gold-l);font-size:1.05rem;margin-bottom:8px}
+.tip-row{display:grid;grid-template-columns:74px minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid rgba(216,187,138,.18);font-size:.92rem;line-height:1.75}
+.tip-row:first-of-type{border-top:0}
+.tip-k{color:var(--gold-l);font-family:var(--serif);font-weight:700;white-space:nowrap}
+
+.player{margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) auto;gap:14px;align-items:center}
+.player label{display:block;font-size:.78rem;color:var(--muted);margin-bottom:3px}
+select{font:inherit;font-size:.88rem;padding:8px 10px;border:1px solid var(--line-gold);border-radius:2px;background:#fff;color:var(--txt);max-width:100%}
+.timer-display{font-family:var(--serif);font-weight:800;font-size:1.9rem;line-height:1.1;color:var(--burgundy)}
+.progress{height:8px;background:var(--hanji-2);border-radius:4px;overflow:hidden;margin:6px 0 4px}
+.progress-bar{height:100%;width:0%;background:linear-gradient(90deg,var(--gold),var(--burgundy));transition:width .2s linear}
+.player-btns{display:flex;gap:8px;flex-wrap:wrap}
+
+.media{margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.media h3{font-size:1rem}
+.tts-box,.rec-box{display:flex;flex-direction:column;gap:8px;min-width:0}
+.rec-status{font-size:.82rem;color:var(--txt-soft)}
+.rec-status.is-rec{color:var(--burgundy);font-weight:700}
+.wave{width:100%;height:48px;background:var(--hanji);border:1px solid var(--line);border-radius:3px}
+audio{width:100%;max-width:100%;height:40px}
+.media-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+/* ── 모달 ── */
+.modal-backdrop{position:fixed;inset:0;z-index:200;background:rgba(20,17,14,.62);display:flex;align-items:flex-start;justify-content:center;padding:5vh 14px;overflow-y:auto}
+.modal-backdrop[hidden]{display:none}
+.modal{background:var(--paper);border:1px solid var(--gold);border-radius:4px;width:min(680px,100%);box-shadow:0 30px 70px -30px rgba(0,0,0,.7);padding:20px}
+.modal h3{font-size:1.3rem;margin-bottom:4px}
+.modal label{display:block;font-size:.82rem;color:var(--muted);margin:10px 0 4px}
+.modal input[type="text"],.modal textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line-gold);border-radius:2px;background:#fff;color:var(--txt)}
+.modal textarea{min-height:150px;font-family:var(--serif);font-size:1.05rem;line-height:1.9;resize:vertical}
+.modal-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-top:12px}
+.ms-list{display:flex;flex-direction:column;gap:8px;margin-top:8px;max-height:230px;overflow-y:auto}
+.ms-item{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);border-radius:3px;padding:8px 10px;background:#fff}
+.ms-item .ms-t{font-family:var(--serif);font-weight:700;min-width:0;overflow-wrap:anywhere}
+.ms-item .ms-m{font-size:.75rem;color:var(--muted)}
+.ms-item .ms-btn-row{display:flex;gap:6px;flex-wrap:wrap}
+.hint-box{background:var(--hanji);border-left:3px solid var(--gold);padding:8px 12px;font-size:.82rem;color:var(--txt-soft);margin-top:8px;line-height:1.65}
+
+/* ── 드릴 ── */
+.area-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 16px}
+.area-card{text-align:left;background:var(--paper);border:1px solid var(--line-gold);border-radius:4px;padding:12px;display:flex;flex-direction:column;gap:4px;transition:border-color .2s,transform .2s}
+.area-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.area-card[aria-current="true"]{border-color:var(--burgundy);box-shadow:0 10px 22px -16px rgba(109,43,45,.6)}
+.area-card .an{font-size:.72rem;color:var(--gold-d);letter-spacing:.14em}
+.area-card .at{font-family:var(--serif);font-weight:700;font-size:1rem;line-height:1.35}
+.area-card .ar{font-size:.76rem;color:var(--txt-soft)}
+.area-card .abar{height:5px;background:var(--hanji-2);border-radius:3px;overflow:hidden;margin-top:4px}
+.area-card .abar i{display:block;height:100%;background:var(--gold);width:0}
+.card h4{font-family:var(--serif);font-size:1rem;margin:12px 0 6px}
+.rule-list li,.ex-list li{border-top:1px solid var(--line);padding:8px 0}
+.rule-list li:first-child,.ex-list li:first-child{border-top:0}
+.rule-list b{color:var(--burgundy);font-family:var(--serif)}
+.ex-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
+.ex-word{font-family:var(--serif);font-weight:700;font-size:1.05rem}
+.ex-pron{color:var(--burgundy);font-weight:700}
+.ex-note{font-size:.8rem;color:var(--muted);flex:1 1 140px;min-width:0}
+.btn-say{padding:3px 8px;font-size:.75rem;border:1px solid var(--line-gold);background:transparent;border-radius:2px;color:var(--gold-d);white-space:nowrap}
+.btn-say:hover{border-color:var(--gold);color:var(--burgundy)}
+
+.quiz-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+.quiz-q{font-family:var(--serif);font-size:1.22rem;font-weight:700;line-height:1.55;margin:8px 0 12px}
+.quiz-choices{display:flex;flex-direction:column;gap:8px}
+.choice{text-align:left;padding:11px 14px;border:1px solid var(--line-gold);border-radius:3px;background:#fff;font-size:.98rem;line-height:1.5}
+.choice:hover{border-color:var(--gold);background:#fffdf8}
+.choice.is-correct{border-color:#2f6f62;background:#eef6f2;font-weight:700}
+.choice.is-wrong{border-color:var(--burgundy);background:#f8eceb}
+.choice[disabled]{cursor:default;opacity:1}
+.quiz-feedback{margin:10px 0 4px;font-size:.93rem;line-height:1.7;padding:10px 12px;border-radius:3px;background:var(--hanji);border-left:3px solid var(--gold)}
+.quiz-feedback.is-ok{border-left-color:#2f6f62}
+.quiz-feedback.is-no{border-left-color:var(--burgundy)}
+.quiz-feedback[hidden]{display:none}
+.quiz-summary-score{font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--burgundy)}
+.wrong-item{border-top:1px solid var(--line);padding:8px 0;font-size:.9rem}
+.wrong-item:first-child{border-top:0}
+.wrong-item .wq{font-weight:500}
+.wrong-item .we{font-size:.82rem;color:var(--txt-soft)}
+.empty-note{color:var(--muted);font-size:.9rem;padding:6px 0}
+
+/* ── 호흡·발성 ── */
+.warmup-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;align-items:start;margin-top:12px}
+.breath-card{text-align:center}
+.breath-wrap{display:flex;justify-content:center;padding:10px 0 4px}
+.breath-circle{width:190px;height:190px;border-radius:50%;border:3px solid var(--gold);background:radial-gradient(circle at 50% 45%, #fff 0%, var(--hanji) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:transform 1s linear, border-color 1s linear, background 1s linear;transform:scale(.72)}
+.breath-circle.is-in{transform:scale(1);border-color:var(--gold)}
+.breath-circle.is-hold{transform:scale(1);border-color:var(--burgundy);background:radial-gradient(circle at 50% 45%, #fff 0%, #f3e4dc 75%)}
+.breath-circle.is-out{transform:scale(.72);border-color:#5b7a73;background:radial-gradient(circle at 50% 45%, #fff 0%, #e6efe9 75%)}
+.breath-phase{font-family:var(--serif);font-weight:800;font-size:1.35rem;color:var(--burgundy)}
+.breath-count-wrap{font-size:.9rem;color:var(--txt-soft)}
+.breath-count{font-family:var(--serif);font-weight:800;font-size:1.9rem;color:var(--txt);display:inline-block;margin-left:4px;min-width:1.4em}
+.breath-cycle{font-size:.8rem;color:var(--muted);margin-top:2px}
+.twister-item{border-top:1px solid var(--line);padding:10px 0}
+.twister-item:first-child{border-top:0}
+.twister-text{font-family:var(--serif);font-weight:700;font-size:1.08rem;line-height:1.7}
+.twister-note{font-size:.78rem;color:var(--muted);margin-top:2px}
+.check-item{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-top:1px solid var(--line);cursor:pointer;font-size:.95rem}
+.check-item:first-child{border-top:0}
+.check-item input{width:20px;height:20px;margin-top:2px;flex:0 0 auto;accent-color:var(--burgundy)}
+.check-item.is-done span{color:var(--muted);text-decoration:line-through}
+
+/* ── 기록 ── */
+.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{background:var(--ink);color:var(--hanji);border-radius:4px;padding:16px;border:1px solid var(--gold-d);text-align:center}
+.stat .sv{display:block;font-family:var(--serif);font-weight:800;font-size:1.7rem;color:var(--gold-l);line-height:1.2}
+.stat small{font-size:.78rem;color:var(--hanji-2)}
+.records-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px;align-items:start}
+.bar-row{display:grid;grid-template-columns:minmax(0,1fr) 3fr auto;gap:10px;align-items:center;padding:5px 0;font-size:.84rem}
+.bar-track{height:12px;background:var(--hanji-2);border-radius:6px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--burgundy));border-radius:6px;width:0;transition:width .4s}
+.bar-val{font-variant-numeric:tabular-nums;color:var(--txt-soft);white-space:nowrap}
+.rec-row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding:8px 0;font-size:.9rem}
+.rec-row:first-child{border-top:0}
+.rec-row .rt{font-family:var(--serif);font-weight:700}
+.rec-row .rm{font-size:.78rem;color:var(--muted)}
+.backup-actions{display:flex;gap:8px;flex-wrap:wrap}
+.backup-status{font-size:.84rem;color:var(--burgundy);margin-top:8px;min-height:1.2em}
+.footer{margin-top:36px;border-top:1px solid var(--line-gold);padding:20px 0 40px;font-size:.82rem;color:var(--txt-soft);position:relative;z-index:1}
+.footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center}
+.footer a{color:var(--burgundy);text-decoration:underline}
+
+/* ── 반응형 ── */
+@media (max-width:980px){
+  .practice-grid{grid-template-columns:minmax(0,1fr)}
+  .poem-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .warmup-grid{grid-template-columns:minmax(0,1fr)}
+  .records-grid{grid-template-columns:minmax(0,1fr)}
+  .player{grid-template-columns:minmax(0,1fr)}
+  .media{grid-template-columns:minmax(0,1fr)}
+  .brand-sub{display:none}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 24px)}
+  .poem-list{grid-template-columns:minmax(0,1fr)}
+  .area-grid{grid-template-columns:minmax(0,1fr)}
+  .stat-grid{grid-template-columns:minmax(0,1fr)}
+  .header-inner{gap:8px;width:calc(100% - 16px)}
+  .font-group span{display:none}
+  .fs-btn{padding:4px 5px;font-size:.7rem}
+  .home-link{display:none}
+  .brand{gap:6px}
+  .brand-mark{width:28px;height:28px;font-size:15px}
+  .brand-title{font-size:.86rem;letter-spacing:-.03em}
+  .font-group{gap:2px;padding:2px;flex:0 0 auto}
+  .tab{padding:10px 9px;font-size:.86rem;flex:1 1 42%}
+  .tabs-inner{flex-wrap:wrap}
+  .tabs{top:56px}
+  .site-header .header-inner{height:56px}
+  .pline{font-size:1.24rem;line-height:1.95}
+  .stage{padding:16px 12px}
+  .tip-row{grid-template-columns:minmax(0,1fr);gap:2px}
+  .timer-display{font-size:1.6rem}
+  .modal{padding:16px 14px}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header" data-testid="app-header">
+  <div class="header-inner">
+    <a class="brand" href="../" aria-label="한솔 토크 살롱 홈으로">
+      <span class="brand-mark" aria-hidden="true">韓</span>
+      <span class="brand-text">
+        <span class="brand-title">한솔 시낭송·표준발음 연습실</span>
+        <span class="brand-sub">HANSOL RECITATION PRACTICE</span>
+      </span>
+    </a>
+    <span class="header-spacer"></span>
+    <div class="font-group" role="group" aria-label="글자 크기 조절">
+      <span>글자</span>
+      <button type="button" class="fs-btn" data-testid="font-normal" aria-pressed="true">보통</button>
+      <button type="button" class="fs-btn" data-testid="font-large" aria-pressed="false">크게</button>
+      <button type="button" class="fs-btn" data-testid="font-xlarge" aria-pressed="false">아주 크게</button>
+    </div>
+    <a class="home-link" href="../">한솔 토크 살롱 ↩</a>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="연습실 메뉴">
+  <div class="tabs-inner" role="tablist">
+    <button type="button" class="tab" role="tab" id="tab-practice" data-testid="tab-practice" aria-controls="panel-practice" aria-selected="true">낭송 연습실</button>
+    <button type="button" class="tab" role="tab" id="tab-drill" data-testid="tab-drill" aria-controls="panel-drill" aria-selected="false" tabindex="-1">표준발음 드릴</button>
+    <button type="button" class="tab" role="tab" id="tab-warmup" data-testid="tab-warmup" aria-controls="panel-warmup" aria-selected="false" tabindex="-1">호흡·발성</button>
+    <button type="button" class="tab" role="tab" id="tab-records" data-testid="tab-records" aria-controls="panel-records" aria-selected="false" tabindex="-1">연습 기록</button>
+  </div>
+</nav>
+
+<main id="main" class="wrap" data-testid="tab-panels">
+  <noscript><p class="card mt16">이 연습실은 자바스크립트가 필요합니다. 브라우저에서 자바스크립트를 허용해 주세요.</p></noscript>
+
+  <!-- ── 1. 낭송 연습실 ── -->
+  <section class="panel" id="panel-practice" role="tabpanel" aria-labelledby="tab-practice">
+    <p class="eyebrow">낭송 연습실</p>
+    <h1 class="sec-title">오늘의 시 한 편을, <em>바르게 끊고 정확하게</em> 읊어 보세요</h1>
+    <p class="lead">퍼블릭 도메인(사후 70년 경과) 명작 시 10편에 끊어읽기·강조·표준발음 표기·감정과 호흡의 팁을 담았습니다. 내 시나 원고를 붙여넣어 연습할 수도 있어요.</p>
+
+    <div class="practice-grid">
+      <aside>
+        <h2 class="sec-title" style="font-size:1.15rem">내장 시 10편</h2>
+        <p class="small">모두 저작권 보호기간이 끝난 시입니다.</p>
+        <div id="poemList" class="poem-list" data-testid="poem-list"></div>
+
+        <div class="aside-block">
+          <h3>내 원고 연습</h3>
+          <button type="button" class="btn btn-ink" data-testid="btn-open-manuscript" id="btnOpenMs" style="width:100%">✎ 내 시·원고 붙여넣어 연습</button>
+          <p class="aside-note">붙여넣은 원고는 이 기기 브라우저에만 저장됩니다(최대 20편, 서버 전송 없음).</p>
+          <div id="myListQuick" class="ms-quick" data-testid="myListQuick"></div>
+        </div>
+      </aside>
+
+      <div>
+        <div class="poem-head">
+          <div class="poem-title-row">
+            <h2 class="poem-title" data-testid="poem-title" id="poemTitle">시를 골라 주세요</h2>
+            <span class="pd-badge" data-testid="pd-badge" id="pdBadge">퍼블릭 도메인</span>
+          </div>
+          <p class="poem-meta" data-testid="poem-meta" id="poemMeta"></p>
+          <p class="poem-theme" id="poemTheme"></p>
+        </div>
+
+        <div class="toggles" role="group" aria-label="시낭송 표시">
+          <button type="button" class="toggle" data-testid="tg-cuts" aria-pressed="false">끊어읽기 / //</button>
+          <button type="button" class="toggle" data-testid="tg-marks" aria-pressed="false">강조·장음 ː</button>
+          <button type="button" class="toggle" data-testid="tg-pron" aria-pressed="false">발음 표기 [ ]</button>
+          <button type="button" class="toggle" data-testid="tg-tips" aria-pressed="false">감정·호흡 팁</button>
+        </div>
+
+        <div class="stage" data-testid="stage" id="stage" aria-live="polite"></div>
+        <div class="tips-card" data-testid="tips-card" id="tips-card" hidden></div>
+
+        <div class="card player" aria-label="낭송 타이머">
+          <div>
+            <label for="paceSel">낭송 속도</label>
+            <select id="paceSel" data-testid="pace-select">
+              <option value="180">느리게 · 분당 180음절</option>
+              <option value="220" selected>보통 · 분당 220음절</option>
+              <option value="260">빠르게 · 분당 260음절</option>
+            </select>
+            <p id="estTime" class="small mt8"></p>
+          </div>
+          <div>
+            <div class="timer-display" data-testid="timer-display" id="timerDisplay">0:00</div>
+            <div class="progress" aria-hidden="true"><div class="progress-bar" id="paceBar"></div></div>
+            <p id="timerHint" class="small">3초 준비 카운트 뒤 시작됩니다.</p>
+          </div>
+          <div class="player-btns">
+            <button type="button" class="btn btn-gold" data-testid="btn-timer" id="btnTimer">3초 준비 후 시작</button>
+            <button type="button" class="btn btn-line" data-testid="btn-timer-reset" id="btnTimerReset">초기화</button>
+          </div>
+        </div>
+
+        <div class="card media">
+          <div class="tts-box">
+            <h3>표준발음 참고 듣기</h3>
+            <div class="media-btns">
+              <label for="ttsRateSel" class="small" style="margin:0">속도</label>
+              <select id="ttsRateSel" data-testid="tts-rate">
+                <option value="0.75">느리게 0.75×</option>
+                <option value="0.95" selected>보통 0.95×</option>
+                <option value="1.15">빠르게 1.15×</option>
+              </select>
+              <button type="button" class="btn btn-line" data-testid="btn-speak" id="btnSpeak">▶ 표준발음 참고 듣기</button>
+            </div>
+            <p class="small" id="speakStartNote">1번째 행부터 듣습니다 · 행을 누르면 그 행부터 듣기</p>
+            <p class="small" id="ttsStatus" role="status"></p>
+          </div>
+          <div class="rec-box">
+            <h3>내 목소리 녹음 &amp; 다시 듣기</h3>
+            <div class="media-btns">
+              <button type="button" class="btn btn-ink" data-testid="btn-record" id="btnRecord">● 내 목소리 녹음</button>
+              <button type="button" class="btn btn-line" data-testid="btn-download-recording" id="btnDownloadRec" disabled>녹음 파일 저장</button>
+            </div>
+            <span class="rec-status" data-testid="record-status" id="recordStatus">녹음 대기 중 · 서버로 보내지 않습니다</span>
+            <canvas id="waveCanvas" class="wave" width="320" height="48" aria-hidden="true"></canvas>
+            <audio controls data-testid="audio-playback" id="audioPlayback" hidden></audio>
+            <p class="small">녹음 파일은 이 브라우저 안에만 머뭅니다. 저장 버튼으로 기기에 내려받을 수 있어요.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 2. 표준발음 드릴 ── -->
+  <section class="panel" id="panel-drill" role="tabpanel" aria-labelledby="tab-drill" hidden>
+    <p class="eyebrow">표준발음법 드릴</p>
+    <h2 class="sec-title">여덟 <em>표준발음법</em> 영역을 예문과 퀴즈로 익혀요</h2>
+    <p class="lead">국립국어원 「표준발음법」의 핵심 여덟 영역입니다. 영역을 고르면 쉬운 설명·규칙·예문(듣기)이 나오고, 5문항 퀴즈로 확인합니다. 틀린 문항은 오답 노트에 담겨 다시 풀 수 있어요.</p>
+
+    <div id="drillAreas" class="area-grid" data-testid="drill-areas"></div>
+
+    <article id="drillDetail" class="card" data-testid="drill-detail" hidden>
+      <h3 id="drillDetailTitle">영역을 골라 주세요</h3>
+      <div id="drill-examples" data-testid="drill-examples"></div>
+      <div class="mt12">
+        <button type="button" class="btn btn-gold" data-testid="drill-start-quiz" id="drillStartQuiz">이 영역 퀴즈 풀기</button>
+      </div>
+    </article>
+
+    <article id="quizBox" class="card mt16" data-testid="quiz-box" hidden>
+      <div class="quiz-top">
+        <span data-testid="quiz-progress" id="quizProgress"></span>
+        <button type="button" class="btn btn-line btn-sm" id="quiz-quit">그만두기</button>
+      </div>
+      <h3 class="quiz-q" data-testid="quiz-question" id="quizQuestion"></h3>
+      <div class="quiz-choices" data-testid="quiz-choices" id="quizChoices"></div>
+      <p class="quiz-feedback" data-testid="quiz-feedback" id="quizFeedback" hidden></p>
+      <div class="mt8">
+        <button type="button" class="btn btn-gold" data-testid="quiz-next" id="quizNext" hidden>다음 문항</button>
+      </div>
+    </article>
+
+    <article id="quizSummary" class="card mt16" data-testid="quiz-summary" hidden></article>
+
+    <article class="card mt16">
+      <h3>오답 노트</h3>
+      <div id="wrongList" data-testid="wrong-list"></div>
+      <div class="mt8">
+        <button type="button" class="btn btn-line" data-testid="btn-retry-wrong" id="btnRetryWrong">전체 오답 다시 풀기</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- ── 3. 호흡·발성 ── -->
+  <section class="panel" id="panel-warmup" role="tabpanel" aria-labelledby="tab-warmup" hidden>
+    <p class="eyebrow">호흡·발성 워밍업</p>
+    <h2 class="sec-title">대회·공연 전 <em>3분 루틴</em></h2>
+    <p class="lead">복식호흡 1분 → 조음·발성 1분 → 체크리스트 1분. 몸과 목을 깨우고 낭송을 시작해요.</p>
+
+    <div class="warmup-grid">
+      <div class="card breath-card">
+        <h3>복식호흡 페이서</h3>
+        <p class="small">들숨 4초 → 멈춤 4초 → 날숨 8초 (한 주기 16초)</p>
+        <div class="breath-wrap">
+          <div class="breath-circle" data-testid="breath-circle" id="breathCircle" aria-live="polite">
+            <span class="breath-phase" data-testid="breath-phase" id="breathPhase">준비</span>
+            <span class="breath-count-wrap">남은 초 <span class="breath-count" data-testid="breath-count" id="breathCount">—</span></span>
+          </div>
+        </div>
+        <p class="breath-cycle" id="breathCycle"></p>
+        <div class="media-btns" style="justify-content:center;margin-top:10px">
+          <button type="button" class="btn btn-gold" data-testid="btn-breath-start" id="btnBreathStart">호흡 시작</button>
+          <button type="button" class="btn btn-line" data-testid="btn-breath-stop" id="btnBreathStop">정지</button>
+        </div>
+        <p class="small mt8">코로 깊게 들이쉬어 배가 부풀고, 입으로 길게 내쉬며 배가 들어가는 것을 느껴요. 어지러우면 바로 멈추세요.</p>
+      </div>
+
+      <div class="card">
+        <h3>아에이오우 조음·입풀기 문장</h3>
+        <p class="small">또박또박 천천히, 세 번씩 읽어 봅니다.</p>
+        <div id="twisters" data-testid="tongue-twisters"></div>
+      </div>
+    </div>
+
+    <div class="card mt16">
+      <h3>발성 체크리스트</h3>
+      <div id="warmupChecklist" data-testid="warmup-checklist"></div>
+    </div>
+  </section>
+
+  <!-- ── 4. 연습 기록 ── -->
+  <section class="panel" id="panel-records" role="tabpanel" aria-labelledby="tab-records" hidden>
+    <p class="eyebrow">연습 기록 &amp; 대회 준비</p>
+    <h2 class="sec-title">꾸준함이 <em>목소리</em>를 만듭니다</h2>
+    <p class="lead">기록은 이 기기 브라우저(localStorage)에만 저장됩니다. 백업 파일로 옮기거나 되돌릴 수 있어요.</p>
+
+    <div class="stat-grid mt16">
+      <div class="stat"><span class="sv" data-testid="stat-total-time" id="statTotalTime">0초</span><small>누적 연습 시간</small></div>
+      <div class="stat"><span class="sv" data-testid="stat-poems" id="statPoems">0편</span><small>연습한 시</small></div>
+      <div class="stat"><span class="sv" data-testid="stat-quiz-rate" id="statQuizRate">0%</span><small>퀴즈 정답률</small></div>
+    </div>
+
+    <div class="records-grid">
+      <div class="card">
+        <h3>영역별 정답률</h3>
+        <div data-testid="area-bars" id="areaBars"></div>
+      </div>
+      <div class="card">
+        <h3>연습한 시</h3>
+        <div data-testid="records-list" id="recordsList"></div>
+      </div>
+    </div>
+
+    <div class="card mt16">
+      <h3>대회 준비 낭송 체크리스트 <span class="small">— 3분 컷 시간 엄수 포함</span></h3>
+      <div data-testid="checklist-recital" id="checklistRecital"></div>
+    </div>
+
+    <div class="card mt16">
+      <h3>기록 백업 · 복원 · 초기화</h3>
+      <div class="backup-actions">
+        <button type="button" class="btn btn-ink btn-sm" data-testid="btn-export-backup" id="btnExportBackup">기록 JSON 내보내기 (백업)</button>
+        <button type="button" class="btn btn-line btn-sm" data-testid="btn-import-backup" id="btnImportBackup">백업 가져오기 (복원)</button>
+        <input type="file" accept=".json,application/json" data-testid="backup-file" id="backupFile" hidden>
+        <button type="button" class="btn btn-line btn-sm" data-testid="btn-reset-records" id="btnResetRecords">기록 초기화</button>
+      </div>
+      <p class="backup-status" id="backupStatus" role="status"></p>
+      <p class="small">복원에 실패해도 기존 기록은 그대로 남습니다. 저장 데이터가 손상되면 원본을 .broken 키에 보관하고 기본값으로 되돌립니다.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>한솔 토크 살롱 · <a href="../">hansoltalk.kr</a> — 명리 · 시낭송 · 문학 · 인문</p>
+    <p>내장 시는 저작권 보호기간이 끝난 퍼블릭 도메인(사후 70년 경과) 작품만 수록했습니다. 연습 기록·내 원고는 이 기기 브라우저에만 저장됩니다.</p>
+  </div>
+</footer>
+
+<!-- 내 원고 모달 -->
+<div class="modal-backdrop" id="manuscriptModal" data-testid="manuscript-modal" role="dialog" aria-modal="true" aria-labelledby="msModalTitle" hidden>
+  <div class="modal">
+    <h3 id="msModalTitle">내 시·원고 붙여넣어 연습</h3>
+    <p class="small">아래에 시나 원고를 그대로 붙여넣으세요. 빈 줄은 새 연으로 나뉩니다. 저장한 원고는 이 기기 브라우저에만 보관됩니다(최대 20편, 서버 전송 없음).</p>
+    <label for="msTitle">제목 (비워 두면 첫 줄 앞부분으로 정해요)</label>
+    <input type="text" id="msTitle" data-testid="ms-title" maxlength="60" autocomplete="off" placeholder="예: 봄날의 시">
+    <label for="msText">본문</label>
+    <textarea id="msText" data-testid="ms-text" placeholder="시 한 줄씩 붙여넣으세요.&#10;&#10;짧은 쉼은 / , 긴 쉼은 // 를 줄 안에 넣어 저장하면 끊어읽기 표시가 됩니다."></textarea>
+    <div class="hint-box">끊어읽기 편집: 본문에 <b>/</b> (짧은 쉼)와 <b>//</b> (긴 쉼)을 직접 넣어 저장하면, 연습 화면에서 “끊어읽기”를 켰을 때 표시됩니다. 표준발음은 저장된 줄을 자동으로 변환해 [ ]로 보여 줍니다.</div>
+    <p class="small mt8" id="msStatus" role="status"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-line" data-testid="ms-close" id="msClose">닫기</button>
+      <button type="button" class="btn btn-gold" data-testid="ms-save" id="msSave">저장하고 연습하기</button>
+    </div>
+    <h4 class="mt16">저장한 원고</h4>
+    <div class="ms-list" data-testid="ms-list" id="msList"></div>
+  </div>
+</div>
+
+<script id="hs-core">
+(function () {
+'use strict';
+var POEMS = [
+  {
+    id: 'jindallae', title: '진달래꽃', poet: '김소월', born: 1902, died: 1934, year: 1925,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 현대어 표기',
+    theme: '임과의 이별을 원망이 아닌 체념과 배려로 승화한 이별의 정서', difficulty: '쉬움', recSec: 55,
+    stanzas: [
+      ['나 보기가 역겨워', '가실 때에는', '말없이 고이 보내 드리우리다'],
+      ['영변에 약산', '진달래꽃', '아름 따다 가실 길에 뿌리우리다'],
+      ['가시는 걸음걸음', '놓인 그 꽃을', '사뿐히 즈려밟고 가시옵소서'],
+      ['나 보기가 역겨워', '가실 때에는', '죽어도 아니 눈물 흘리우리다']
+    ],
+    cuts: [
+      ['나 보기가 / 역겨워', '가실 때에는', '말없이 // 고이 보내 드리우리다'],
+      ['영변에 // 약산', '진달래꽃', '아름 따다 // 가실 길에 / 뿌리우리다'],
+      ['가시는 / 걸음걸음', '놓인 그 꽃을', '사뿐히 / 즈려밟고 // 가시옵소서'],
+      ['나 보기가 / 역겨워', '가실 때에는', '죽어도 // 아니 눈물 흘리우리다']
+    ],
+    marks: [
+      ['나 보기가 *역겨워*', '가실 때에는', '말없이 *고이* 보내 드리우리다'],
+      ['*영변에 약산*', '진달래꽃', '아름 따다 가실 길에 *뿌리우리다*'],
+      ['가시는 걸음걸음', '놓인 그 꽃을', '*사뿐히 즈려밟고* 가시옵소서'],
+      ['나 보기가 *역겨워*', '가실 때에는', '*죽어도* 아니 눈물 흘리우리다']
+    ],
+    tips: {
+      intro: "첫 줄 '나 보기가 역겨워'는 화내지 않고, 가만히 들여다보듯 낮고 담담하게 시작해요. '역겨워'에 감정을 싣기보다 반 박자 늦게 놓아 주면 깊이가 생깁니다.",
+      develop: "'영변에 약산 / 진달래꽃'은 눈앞에 산과 꽃을 그리듯 조금 밝게, '아름 따다'는 두 음절을 또박또박 읽어요. '뿌리우리다'는 꽃을 살며시 내려놓듯 길게 풀어 줍니다.",
+      climax: "'사뿐히 즈려밟고'가 이 시의 절정이에요. 받침을 살려 [즈려밥꼬]처럼 또렷하게 발음하되, 소리는 오히려 낮추어 꽃을 아끼는 마음으로 읽어요.",
+      echo: "마지막 '죽어도 아니 눈물 흘리우리다'는 '죽어도' 뒤에 짧게 멈추고, '아니'를 살짝 끊은 뒤 '흘리우리다'를 길게 늘여 여운을 남깁니다. 끝음은 내려놓되 흐리지 않게요.",
+      breath: "한 연에 한 번씩 깊게 숨을 들이쉬고, 셋째 연 '사뿐히' 앞에서 가장 긴 쉼을 두세요. 12행 모두 약 55초, 마지막 연은 4초 이상 여운으로 남깁니다."
+    }
+  },
+  {
+    id: 'sanyuhwa', title: '산유화', poet: '김소월', born: 1902, died: 1934, year: 1925,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 현대어 표기',
+    theme: '산꽃의 피고 짐으로 읽는 존재의 외로움과 자연의 순환', difficulty: '쉬움', recSec: 45,
+    stanzas: [
+      ['산에는 꽃 피네', '꽃이 피네', '갈 봄 여름 없이', '꽃이 피네'],
+      ['산에', '산에', '피는 꽃은', '저만치 혼자서 피어 있네'],
+      ['산에서 우는 작은 새요', '꽃이 좋아', '산에서', '사노라네'],
+      ['산에는 꽃 지네', '꽃이 지네', '갈 봄 여름 없이', '꽃이 지네']
+    ],
+    cuts: [
+      ['산에는 / 꽃 피네', '꽃이 피네', '갈 봄 여름 없이', '꽃이 피네'],
+      ['산에', '산에', '피는 꽃은', '저만치 // 혼자서 피어 있네'],
+      ['산에서 우는 / 작은 새요', '꽃이 좋아', '산에서', '사노라네'],
+      ['산에는 / 꽃 지네', '꽃이 지네', '갈 봄 여름 없이', '꽃이 지네']
+    ],
+    marks: [
+      ['산에는 *꽃 피네*', '꽃이 피네', '갈 봄 여름 없이', '꽃이 피네'],
+      ['산에', '산에', '피는 꽃은', '*저만치 혼자서* 피어 있네'],
+      ['산에서 우는 *작은 새요*', '꽃이 좋아', '산에서', '*사노라네*'],
+      ['산에는 꽃 지네', '꽃이 지네', '갈 봄 여름 없이', '*꽃이 지네*']
+    ],
+    tips: {
+      intro: "'산에는 꽃 피네'는 풍경을 멀리서 바라보듯 여유 있게 시작해요. '꽃이 피네'를 세 번 반복하되 같은 높이로 읽지 말고, 한 번씩 조금씩 여리게 놓아요.",
+      develop: "'산에 / 산에'는 한 줄씩 끊어 두 번 부르듯이. '저만치 혼자서'에서 목소리를 낮추고 조금 느리게 가면 외로움이 살아납니다.",
+      climax: "'산에서 우는 작은 새요'는 가볍고 맑게, '사노라네'는 만족스럽게 살짝 올려 끝냅니다. 이 시의 온기가 여기에 있어요.",
+      echo: "마지막 연은 첫 연과 같은 가락으로 돌아가되 조금 더 낮게, '꽃이 지네'의 끝을 길게 늘여 조용히 잦아들게 합니다.",
+      breath: "각 연의 첫 줄에서 숨을 채우고, 한 줄에 4~6음절이라 아주 천천히 읽어도 약 45초입니다. 줄 사이에 짧은 쉼을 꼭 넣으세요."
+    }
+  },
+  {
+    id: 'seosi', title: '서시', poet: '윤동주', born: 1917, died: 1945, year: 1948,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 초판본 바탕 현대어 정리',
+    theme: '부끄럼 없는 삶을 향한 자기 성찰과 조용한 다짐', difficulty: '보통', recSec: 40,
+    stanzas: [
+      ['죽는 날까지 하늘을 우러러', '한 점 부끄럼이 없기를,', '잎새에 이는 바람에도', '나는 괴로워했다.'],
+      ['별을 노래하는 마음으로', '모든 죽어가는 것을 사랑해야지', '그리고 나한테 주어진 길을', '걸어가야겠다.'],
+      ['오늘 밤에도 별이 바람에 스치운다.']
+    ],
+    cuts: [
+      ['죽는 날까지 / 하늘을 우러러', '한 점 부끄럼이 없기를,', '잎새에 이는 바람에도', '나는 괴로워했다.'],
+      ['별을 노래하는 마음으로', '모든 죽어가는 것을 / 사랑해야지', '그리고 나한테 주어진 길을', '걸어가야겠다.'],
+      ['오늘 밤에도 / 별이 바람에 스치운다.']
+    ],
+    marks: [
+      ['죽는 날까지 하늘을 *우러러*', '*한 점 부끄럼이 없기를*,', '잎새에 이는 바람에도', '나는 *괴로워했다*.'],
+      ['별을 노래하는 마음으로', '모든 죽어가는 것을 *사랑해야지*', '그리고 나한테 주어진 길을', '*걸어가야겠다*.'],
+      ['오늘 밤에도 별이 바람에 *스치운다*.']
+    ],
+    tips: {
+      intro: "'죽는 날까지 하늘을 우러러'는 고개를 들어 하늘을 보듯 시선을 천천히 올리며 시작해요. '한 점 부끄럼이 없기를'은 숨을 참듯 조심스럽게.",
+      develop: "'잎새에 이는 바람에도 / 나는 괴로워했다'에서 목소리를 살짝 떨구세요. 이 시의 정직함은 큰 소리가 아니라 작은 떨림에서 나옵니다.",
+      climax: "'모든 죽어가는 것을 사랑해야지'는 가슴을 열고 부드럽게 올리고, '걸어가야겠다'는 단호하게 한 음절씩 또박또박 닫아요.",
+      echo: "마지막 한 줄 '오늘 밤에도 별이 바람에 스치운다'는 3초 이상 쉬었다가, 거의 속삭이듯 천천히 읽고 바람처럼 흘려 보냅니다.",
+      breath: "1연과 2연 사이에 가장 긴 숨을 들이쉬고, 마지막 한 줄은 짧게 이어 읽어 여백을 남기세요. 전체 약 40초."
+    }
+  },
+  {
+    id: 'swipge', title: '쉽게 씌어진 시', poet: '윤동주', born: 1917, died: 1945, year: 1942,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 현대어 표기',
+    theme: '시인으로서의 부끄러움과 식민지 현실 속 자기 응시', difficulty: '보통', recSec: 95,
+    stanzas: [
+      ['창밖에 밤비가 속살거려', '육첩방은 남의 나라'],
+      ['시인이란 슬픈 천명인 줄 알면서도', '한 줄 시를 적어 볼까'],
+      ['땀내와 사랑내 포근히 품긴', '보내 주신 학비 봉투를 받아'],
+      ['대학 노트를 끼고', '늙은 교수의 강의 들으러 간다'],
+      ['생각해 보면 어린 때 동무를', '하나, 둘, 죄다 잃어버리고'],
+      ['나는 무얼 바라', '나는 다만, 홀로 침전하는 것일까?'],
+      ['인생은 살기 어렵다는데', '시가 이렇게 쉽게 씌어지는 것은', '부끄러운 일이다.'],
+      ['육첩방은 남의 나라', '창밖에 밤비가 속살거리는데'],
+      ['등불을 밝혀 어둠을 조금 내몰고', '시대처럼 올 아침을 기다리는 최후의 나'],
+      ['나는 나에게 적은 손을 내밀어', '눈물과 위안으로 잡는 최초의 악수.']
+    ],
+    cuts: [
+      ['창밖에 / 밤비가 속살거려', '육첩방은 // 남의 나라'],
+      ['시인이란 / 슬픈 천명인 줄 알면서도', '한 줄 시를 / 적어 볼까'],
+      ['땀내와 사랑내 / 포근히 품긴', '보내 주신 / 학비 봉투를 받아'],
+      ['대학 노트를 끼고', '늙은 교수의 강의 / 들으러 간다'],
+      ['생각해 보면 / 어린 때 동무를', '하나, 둘, / 죄다 잃어버리고'],
+      ['나는 무얼 바라', '나는 다만, // 홀로 침전하는 것일까?'],
+      ['인생은 / 살기 어렵다는데', '시가 이렇게 / 쉽게 씌어지는 것은', '부끄러운 일이다.'],
+      ['육첩방은 // 남의 나라', '창밖에 / 밤비가 속살거리는데'],
+      ['등불을 밝혀 / 어둠을 조금 내몰고', '시대처럼 올 아침을 / 기다리는 최후의 나'],
+      ['나는 나에게 / 적은 손을 내밀어', '눈물과 위안으로 잡는 / 최초의 악수.']
+    ],
+    marks: [
+      ['창밖에 밤비가 *속살거려*', '육첩방은 *남의 나라*'],
+      ['시인이란 슬픈 *천명*인 줄 알면서도', '한 줄 시를 *적어 볼까*'],
+      ['땀내와 사랑내 *포근히* 품긴', '보내 주신 *학비 봉투*를 받아'],
+      ['대학 노트를 끼고', '늙은 교수의 강의 *들으러 간다*'],
+      ['생각해 보면 어린 때 동무를', '하나, 둘, *죄다 잃어버리고*'],
+      ['나는 무얼 바라', '나는 다만, 홀로 *침전*하는 것일까?'],
+      ['인생은 살기 어렵다는데', '시가 이렇게 쉽게 씌어지는 것은', '*부끄러운 일이다*.'],
+      ['육첩방은 *남의 나라*', '창밖에 밤비가 *속살거리는데*'],
+      ['등불을 밝혀 어둠을 조금 *내몰고*', '시대처럼 올 아침을 기다리는 *최후의 나*'],
+      ['나는 나에게 적은 손을 *내밀어*', '눈물과 위안으로 잡는 *최초의 악수*.']
+    ],
+    tips: {
+      intro: "'창밖에 밤비가 속살거려'는 비 내리는 창가를 바라보듯 낮고 조용하게. '육첩방은 남의 나라'는 한 박자 멈춘 뒤 서늘하게 떨어뜨립니다.",
+      develop: "'하나, 둘, 죄다 잃어버리고'는 셈하듯 또박또박, 점점 힘을 빼며. '홀로 침전하는 것일까?'는 물음이 공중에 가라앉듯 천천히 늘여요.",
+      climax: "'인생은 살기 어렵다는데…' 세 줄은 가장 솔직한 고백이니 목소리를 조금 올렸다가, '부끄러운 일이다'에서 다 내려놓으세요.",
+      echo: "마지막 '눈물과 위안으로 잡는 최초의 악수'는 손을 내미는 시늉처럼 부드럽게, '악수' 뒤에 긴 여운을 남깁니다.",
+      breath: "10연이 짧아 호흡이 자주 끊기기 쉬워요. 두 연을 한 호흡으로 이어 읽고, 7연 앞에서 가장 깊게 숨을 들이쉬세요. 전체 약 95초."
+    }
+  },
+  {
+    id: 'gwangya', title: '광야', poet: '이육사', born: 1904, died: 1944, year: 1945,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 현대어 표기(한자 병기 제외)',
+    theme: '민족의 광야에서 다시 오는 초인을 기다리는 웅혼한 의지', difficulty: '어려움', recSec: 70,
+    stanzas: [
+      ['까마득한 날에', '하늘이 처음 열리고', '어데 닭 우는 소리 들렸으랴'],
+      ['모든 산맥들이', '바다를 연모해 휘달릴 때도', '차마 이곳을 범하던 못하였으리라'],
+      ['끊임없는 광음을', '부지런한 계절이 피어선 지고', '큰 강물이 비로소 길을 열었다'],
+      ['지금 눈 내리고', '매화 향기 홀로 아득하니', '내 여기 가난한 노래의 씨를 뿌려라.'],
+      ['다시 천고의 뒤에', '백마 타고 오는 초인이 있어', '이 광야에서 목놓아 부르게 하리라']
+    ],
+    cuts: [
+      ['까마득한 날에', '하늘이 처음 열리고', '어데 닭 우는 소리 / 들렸으랴'],
+      ['모든 산맥들이', '바다를 연모해 / 휘달릴 때도', '차마 이곳을 범하던 / 못하였으리라'],
+      ['끊임없는 광음을', '부지런한 계절이 / 피어선 지고', '큰 강물이 / 비로소 길을 열었다'],
+      ['지금 눈 내리고', '매화 향기 홀로 / 아득하니', '내 여기 / 가난한 노래의 씨를 뿌려라.'],
+      ['다시 천고의 뒤에', '백마 타고 오는 / 초인이 있어', '이 광야에서 / 목놓아 부르게 하리라']
+    ],
+    marks: [
+      ['까마득한 날에', '하늘이 처음 열리고', '어데 닭 우는 소리 *들렸으랴*'],
+      ['모든 산맥들이', '바다를 연모해 *휘달릴 때도*', '차마 이곳을 범하던 *못하였으리라*'],
+      ['끊임없는 광음을', '부지런한 계절이 피어선 지고', '큰 강물이 비로소 *길을 열었다*'],
+      ['지금 눈ː 내리고', '매화 향기 홀로 *아득하니*', '내 여기 가난한 노래의 *씨를 뿌려라*.'],
+      ['다시 천고의 뒤에', '백마 타고 오는 *초인*이 있어', '이 광야에서 *목놓아 부르게 하리라*']
+    ],
+    tips: {
+      intro: "'까마득한 날에'는 아주 먼 옛날을 그리듯 낮고 넓게 시작해요. '어데 닭 우는 소리 들렸으랴'는 되물으니 끝을 살짝 올리세요.",
+      develop: "'모든 산맥들이…'는 대지가 움직이는 느낌으로 호흡을 길게 쓰고, '큰 강물이 비로소 길을 열었다'에서 물줄기처럼 힘 있게 흐릅니다.",
+      climax: "'지금 눈 내리고'에서 갑자기 조용하고 차갑게 바뀝니다. '씨를 뿌려라'는 낮지만 단단하게. '목놓아 부르게 하리라'가 가장 높은 음의 절정입니다.",
+      echo: "마지막 줄은 소리를 벌려 부르듯 끝내되, 마지막 '하리라'를 길게 늘이지 말고 힘 있게 끊어 미래를 남깁니다.",
+      breath: "각 연 3행이 한 호흡 단위예요. 연과 연 사이에 1초 이상 쉬고, 4연은 특별히 낮고 느리게. 전체 약 70초."
+    }
+  },
+  {
+    id: 'cheongpodo', title: '청포도', poet: '이육사', born: 1904, died: 1944, year: 1939,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 현대어 표기(한자 병기 제외)',
+    theme: '고향의 칠월 풍경과 먼 손님을 기다리는 그리움', difficulty: '보통', recSec: 60,
+    stanzas: [
+      ['내 고장 칠월은', '청포도가 익어 가는 시절'],
+      ['이 마을 전설이 주절이주절이 열리고', '먼 데 하늘이 꿈꾸며 알알이 들어와 박혀'],
+      ['하늘 밑 푸른 바다가 가슴을 열고', '흰 돛단배가 곱게 밀려서 오면'],
+      ['내가 바라는 손님은 고달픈 몸으로', '청포를 입고 찾아온다고 했으니'],
+      ['내 그를 맞아 이 포도를 따먹으면', '두 손은 함뿍 적셔도 좋으련'],
+      ['아이야 우리 식탁엔 은쟁반에', '하이얀 모시 수건을 마련해 두렴']
+    ],
+    cuts: [
+      ['내 고장 칠월은', '청포도가 / 익어 가는 시절'],
+      ['이 마을 전설이 / 주절이주절이 열리고', '먼 데 하늘이 꿈꾸며 / 알알이 들어와 박혀'],
+      ['하늘 밑 / 푸른 바다가 가슴을 열고', '흰 돛단배가 곱게 / 밀려서 오면'],
+      ['내가 바라는 손님은 / 고달픈 몸으로', '청포를 입고 / 찾아온다고 했으니'],
+      ['내 그를 맞아 / 이 포도를 따먹으면', '두 손은 함뿍 적셔도 좋으련'],
+      ['아이야 / 우리 식탁엔 은쟁반에', '하이얀 모시 수건을 / 마련해 두렴']
+    ],
+    marks: [
+      ['내 고장 칠월은', '청포도가 *익어 가는 시절*'],
+      ['이 마을 전설이 *주절이주절이 열리고*', '먼 데 하늘이 꿈꾸며 *알알이 들어와 박혀*'],
+      ['하늘 밑 푸른 바다가 *가슴을 열고*', '흰 돛단배가 곱게 *밀려서 오면*'],
+      ['내가 바라는 손님은 *고달픈 몸으로*', '청포를 입고 *찾아온다고 했으니*'],
+      ['내 그를 맞아 이 포도를 *따먹으면*', '두 손은 *함뿍 적셔도 좋으련*'],
+      ['아이야 우리 식탁엔 *은쟁반*에', '하이얀 모시 수건을 *마련해 두렴*']
+    ],
+    tips: {
+      intro: "'내 고장 칠월은'은 고향을 떠올리듯 따뜻하고 밝게. '익어 가는 시절'은 포도가 노랗게 익듯 천천히 풀어요.",
+      develop: "'주절이주절이'는 말의 가락을 살려 굴리고, '알알이 들어와 박혀'는 포도알을 하나하나 세듯 또박또박 읽으세요.",
+      climax: "'흰 돛단배가 곱게 밀려서 오면'에서 숨을 길게 들이쉬고, '청포를 입고 찾아온다고 했으니'에서 기다림의 간절함을 담아요.",
+      echo: "마지막 '은쟁반에 / 하이얀 모시 수건을 마련해 두렴'은 아이에게 다정하게 이르듯 부드럽게 마무리합니다.",
+      breath: "한 연이 두 줄이라 연 사이 쉼이 리듬을 만듭니다. '따먹으면' 뒤에 긴 쉼을 주고 마지막 연은 조금 더 느리게. 약 60초."
+    }
+  },
+  {
+    id: 'alsueopseoyo', title: '알 수 없어요', poet: '한용운', born: 1879, died: 1944, year: 1926,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 현대어 표기',
+    theme: '오동잎·하늘·향기·시내·저녁놀·등불로 사랑하는 님을 묻는 연쇄 질문', difficulty: '어려움', recSec: 100,
+    stanzas: [
+      ['바람도 없는 공중에 수직의 파문을 내이며 고요히 떨어지는 오동잎은 누구의 발자취입니까',
+       '지리한 장마 끝에 서풍에 몰려가는 무서운 검은 구름의 터진 틈으로 언뜻언뜻 보이는 푸른 하늘은 누구의 얼굴입니까',
+       '꽃도 없는 깊은 나무에 푸른 이끼를 거쳐서 옛 탑 위의 고요한 하늘을 스치는 알 수 없는 향기는 누구의 입김입니까',
+       '근원은 알지도 못할 곳에서 나서 돌뿌리를 울리고 가늘게 흐르는 작은 시내는 구비구비 누구의 노래입니까',
+       '연꽃 같은 발꿈치로 가이 없는 바다를 밟고 옥 같은 손으로 끝없는 하늘을 만지면서 떨어지는 날을 곱게 단장하는 저녁놀은 누구의 시입니까',
+       '타고 남은 재가 다시 기름이 됩니다 그칠 줄을 모르고 타는 나의 가슴은 누구의 밤을 지키는 약한 등불입니까']
+    ],
+    cuts: [
+      ['바람도 없는 공중에 / 수직의 파문을 내이며 / 고요히 떨어지는 오동잎은 // 누구의 발자취입니까',
+       '지리한 장마 끝에 / 서풍에 몰려가는 / 무서운 검은 구름의 터진 틈으로 / 언뜻언뜻 보이는 푸른 하늘은 // 누구의 얼굴입니까',
+       '꽃도 없는 깊은 나무에 / 푸른 이끼를 거쳐서 / 옛 탑 위의 고요한 하늘을 스치는 / 알 수 없는 향기는 // 누구의 입김입니까',
+       '근원은 알지도 못할 곳에서 나서 / 돌뿌리를 울리고 / 가늘게 흐르는 작은 시내는 / 구비구비 // 누구의 노래입니까',
+       '연꽃 같은 발꿈치로 / 가이 없는 바다를 밟고 / 옥 같은 손으로 / 끝없는 하늘을 만지면서 / 떨어지는 날을 곱게 단장하는 저녁놀은 // 누구의 시입니까',
+       '타고 남은 재가 / 다시 기름이 됩니다 / 그칠 줄을 모르고 타는 나의 가슴은 // 누구의 밤을 지키는 약한 등불입니까']
+    ],
+    marks: [
+      ['바람도 없는 공중에 수직의 파문을 내이며 고요히 떨어지는 오동잎은 *누구의 발자취입니까*',
+       '지리한 장마 끝에 서풍에 몰려가는 무서운 검은 구름의 터진 틈으로 언뜻언뜻 보이는 푸른 하늘은 *누구의 얼굴입니까*',
+       '꽃도 없는 깊은 나무에 푸른 이끼를 거쳐서 옛 탑 위의 고요한 하늘을 스치는 알 수 없는 향기는 *누구의 입김입니까*',
+       '근원은 알지도 못할 곳에서 나서 돌뿌리를 울리고 가늘게 흐르는 작은 시내는 구비구비 *누구의 노래입니까*',
+       '연꽃 같은 발꿈치로 가이 없는 바다를 밟고 옥 같은 손으로 끝없는 하늘을 만지면서 떨어지는 날을 곱게 단장하는 저녁놀은 *누구의 시입니까*',
+       '타고 남은 재가 다시 기름이 됩니다 그칠 줄을 모르고 타는 나의 가슴은 *누구의 밤을 지키는 약한 등불입니까*']
+    ],
+    tips: {
+      intro: "첫 질문 '누구의 발자취입니까'는 아주 조용히, 귀를 기울이듯 시작해요. 한 행이 길어 중간에서 숨이 차기 쉬우니 '/'(짧은 쉼) 자리에서 짧게 끊고 호흡을 보충하세요.",
+      develop: "여섯 질문이 이어지므로 '누구의 ~입니까'의 끝을 매번 똑같이 올리지 말고, 하늘·향기·시내·저녁놀로 갈수록 조금씩 높이고 넓혀요.",
+      climax: "'연꽃 같은 발꿈치로…' 다섯째 질문이 가장 길고 화려합니다. '저녁놀은'까지 이미지를 펼친 뒤 '누구의 시입니까'에서 숨을 잠깐 멈춥니다.",
+      echo: "마지막 '약한 등불입니까'는 목소리를 낮추고 길게 늘이며, 꺼질 듯한 등불의 흔들림을 남깁니다. 끝이 아니라 여백으로 끝내는 느낌이에요.",
+      breath: "한 행을 두 호흡(중간 '/', 끝 직전 '//')으로 나눠 읽으세요. 여섯 행 모두 약 100초, 행 사이에 1~2초 쉼을 둡니다."
+    }
+  },
+  {
+    id: 'ppaeatgin', title: '빼앗긴 들에도 봄은 오는가', poet: '이상화', born: 1901, died: 1943, year: 1926,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 현대어 표기',
+    theme: '빼앗긴 조국 땅에도 오는 봄 — 저항과 비애', difficulty: '어려움', recSec: 120,
+    stanzas: [
+      ['지금은 남의 땅―빼앗긴 들에도 봄은 오는가?'],
+      ['나는 온몸에 햇살을 받고', '푸른 하늘 푸른 들이 맞붙은 곳으로', '가르마 같은 논길을 따라 꿈속을 가듯 걸어만 간다.'],
+      ['입술을 다문 하늘아 들아', '내 맘에는 내 혼자 온 것 같지를 않구나', '네가 끌었느냐 누가 부르더냐 답답해라 말을 해다오.'],
+      ['바람은 내 귀에 속삭이며', '한 자국도 서지 마라 옷자락을 흔들고', '종다리는 울타리 너머 아가씨같이 구름 뒤에서 반갑다 웃네.'],
+      ['고맙게 잘 자란 보리밭아', '간밤 자정이 넘어 내리는 고운 비로', '너는 삼단 같은 머리를 감았구나 내 머리조차 가뿐하다.'],
+      ['혼자라도 가쁘게나 가자', '마른 논을 안고 도는 착한 도랑이', '젖먹이 달래는 노래를 하고 제 혼자 어깨춤만 추고 가네.'],
+      ['나비 제비야 깝치지 마라', '민들레 제비꽃에도 인사를 해야지', '아주까리 기름을 바른 이가 김을 매는 그 들이라 다 보고 싶다.'],
+      ['내 손에 호미를 쥐여 다오', '살찐 젖가슴과 같은 부드러운 이 흙을', '발목이 시리도록 밟아도 보고 좋은 땀조차 흘리고 싶다.'],
+      ['강가에 나온 아이와 같이', '짬도 모르고 끝도 없이 닫는 내 혼아', '무엇을 찾느냐 어디로 가느냐 우습다 답을 하려무나.'],
+      ['나는 온몸에 풋내를 띄고', '푸른 웃음 푸른 설움 어우러진 사이로', '다리를 절며 하루를 걷는다 아마도 봄 신령이 지폈나보다.', '그러나 지금은― 들을 빼앗겨 봄조차 빼앗기겠네.']
+    ],
+    cuts: [
+      ['지금은 남의 땅― // 빼앗긴 들에도 봄은 오는가?'],
+      ['나는 온몸에 햇살을 받고', '푸른 하늘 푸른 들이 / 맞붙은 곳으로', '가르마 같은 논길을 따라 / 꿈속을 가듯 걸어만 간다.'],
+      ['입술을 다문 하늘아 들아', '내 맘에는 / 내 혼자 온 것 같지를 않구나', '네가 끌었느냐 / 누가 부르더냐 / 답답해라 / 말을 해다오.'],
+      ['바람은 내 귀에 속삭이며', '한 자국도 서지 마라 / 옷자락을 흔들고', '종다리는 울타리 너머 / 아가씨같이 / 구름 뒤에서 반갑다 웃네.'],
+      ['고맙게 잘 자란 보리밭아', '간밤 자정이 넘어 / 내리는 고운 비로', '너는 삼단 같은 머리를 감았구나 / 내 머리조차 가뿐하다.'],
+      ['혼자라도 가쁘게나 가자', '마른 논을 안고 도는 착한 도랑이', '젖먹이 달래는 노래를 하고 / 제 혼자 어깨춤만 추고 가네.'],
+      ['나비 제비야 깝치지 마라', '민들레 제비꽃에도 인사를 해야지', '아주까리 기름을 바른 이가 / 김을 매는 그 들이라 / 다 보고 싶다.'],
+      ['내 손에 호미를 쥐여 다오', '살찐 젖가슴과 같은 / 부드러운 이 흙을', '발목이 시리도록 밟아도 보고 / 좋은 땀조차 흘리고 싶다.'],
+      ['강가에 나온 아이와 같이', '짬도 모르고 / 끝도 없이 닫는 내 혼아', '무엇을 찾느냐 / 어디로 가느냐 / 우습다 / 답을 하려무나.'],
+      ['나는 온몸에 풋내를 띄고', '푸른 웃음 푸른 설움 / 어우러진 사이로', '다리를 절며 하루를 걷는다 / 아마도 봄 신령이 지폈나보다.', '그러나 지금은― // 들을 빼앗겨 / 봄조차 빼앗기겠네.']
+    ],
+    marks: [
+      ['지금은 *남의 땅*―빼앗긴 들에도 *봄은 오는가*?'],
+      ['나는 온몸에 *햇살*을 받고', '푸른 하늘 푸른 들이 *맞붙은 곳으로*', '가르마 같은 논길을 따라 *꿈속을 가듯* 걸어만 간다.'],
+      ['입술을 다문 *하늘아 들아*', '내 맘에는 *내 혼자 온 것 같지를 않구나*', '네가 끌었느냐 누가 부르더냐 *답답해라* 말을 해다오.'],
+      ['바람은 내 귀에 *속삭이며*', '한 자국도 서지 마라 *옷자락을 흔들고*', '종다리는 울타리 너머 아가씨같이 구름 뒤에서 *반갑다 웃네*.'],
+      ['고맙게 잘 자란 *보리밭아*', '간밤 자정이 넘어 내리는 *고운 비로*', '너는 삼단 같은 머리를 감았구나 내 머리조차 *가뿐하다*.'],
+      ['혼자라도 *가쁘게나 가자*', '마른 논을 안고 도는 *착한 도랑이*', '젖먹이 달래는 노래를 하고 제 혼자 *어깨춤만 추고 가네*.'],
+      ['나비 제비야 *깝치지 마라*', '민들레 제비꽃에도 *인사를 해야지*', '아주까리 기름을 바른 이가 김을 매는 그 들이라 *다 보고 싶다*.'],
+      ['내 손에 *호미를 쥐여 다오*', '살찐 젖가슴과 같은 부드러운 *이 흙을*', '발목이 시리도록 밟아도 보고 좋은 땀조차 *흘리고 싶다*.'],
+      ['강가에 나온 *아이와 같이*', '짬도 모르고 끝도 없이 닫는 *내 혼아*', '무엇을 찾느냐 어디로 가느냐 *우습다* 답을 하려무나.'],
+      ['나는 온몸에 *풋내를 띄고*', '푸른 웃음 푸른 설움 *어우러진 사이로*', '다리를 절며 하루를 걷는다 아마도 봄 신령이 *지폈나보다*.', '*그러나 지금은―* 들을 빼앗겨 봄조차 *빼앗기겠네*.']
+    ],
+    tips: {
+      intro: "첫 줄 '지금은 남의 땅―'은 낮게 가라앉히고, '빼앗긴 들에도 봄은 오는가?'는 물음이지만 희망을 담아 조금 올려요. 이 물음이 시 전체의 씨앗입니다.",
+      develop: "봄 들판의 장면(2~8연)은 밝고 생기 있게, 발걸음 가는 시늉처럼 리듬을 살려 읽어요. '아가씨같이 / 반갑다 웃네'는 웃음기가 배어나게.",
+      climax: "'짬도 모르고…'에서 들떠 있는 마음이 '그러나 지금은―'에서 갑자기 꺾입니다. 앞 줄과 대비되도록 '그러나'를 또렷하고 차갑게 떨어뜨리세요.",
+      echo: "마지막 '봄조차 빼앗기겠네'는 소리를 낮추고 점점 느려지며, 분노보다 뼈아픈 체념으로 여운을 길게 남깁니다.",
+      breath: "행이 길어 두세 번 숨을 쓰게 됩니다. 1~2연은 밝게 한 호흡씩, 마지막 두 줄은 짧고 무겁게. 전체 약 120초(3분 컷 안에 여유)."
+    }
+  },
+  {
+    id: 'moran', title: '모란이 피기까지는', poet: '김영랑', born: 1903, died: 1950, year: 1935,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 초판본 바탕 현대어 정리',
+    theme: '모란의 개화와 낙화에 봄의 기다림과 ‘찬란한 슬픔’을 겹친 서정', difficulty: '보통', recSec: 70,
+    stanzas: [
+      ['모란이 피기까지는', '나는 아직 나의 봄을 기다리고 있을 테요', '모란이 뚝뚝 떨어져 버린 날', '나는 비로소 봄을 여읜 설움에 잠길 테요'],
+      ['오월 어느 날, 그 하루 무덥던 날', '떨어져 누운 꽃잎마저 시들어 버리고는', '천지에 모란은 자취도 없어지고', '뻗쳐 오르던 내 보람 서운케 무너졌느니'],
+      ['모란이 지고 말면 그뿐, 내 한 해는 다 가고 말아', '삼백 예순 날 하냥 섭섭해 우옵내다'],
+      ['모란이 피기까지는', '나는 아직 기다리고 있을 테요, 찬란한 슬픔의 봄을']
+    ],
+    cuts: [
+      ['모란이 피기까지는', '나는 아직 / 나의 봄을 기다리고 있을 테요', '모란이 뚝뚝 떨어져 버린 날', '나는 비로소 / 봄을 여읜 설움에 잠길 테요'],
+      ['오월 어느 날, / 그 하루 무덥던 날', '떨어져 누운 꽃잎마저 / 시들어 버리고는', '천지에 모란은 자취도 없어지고', '뻗쳐 오르던 내 보람 / 서운케 무너졌느니'],
+      ['모란이 지고 말면 그뿐, / 내 한 해는 다 가고 말아', '삼백 예순 날 / 하냥 섭섭해 우옵내다'],
+      ['모란이 피기까지는', '나는 아직 기다리고 있을 테요, // 찬란한 슬픔의 봄을']
+    ],
+    marks: [
+      ['모란이 *피기까지는*', '나는 아직 나의 봄을 *기다리고 있을 테요*', '모란이 *뚝뚝 떨어져 버린 날*', '나는 비로소 봄을 여읜 *설움에 잠길 테요*'],
+      ['오월 어느 날, 그 하루 *무덥던 날*', '떨어져 누운 꽃잎마저 *시들어 버리고는*', '천지에 모란은 *자취도 없어지고*', '뻗쳐 오르던 내 보람 *서운케 무너졌느니*'],
+      ['모란이 지고 말면 그뿐, *내 한 해는 다 가고 말아*', '삼백 예순 날 하냥 *섭섭해 우옵내다*'],
+      ['모란이 피기까지는', '나는 아직 기다리고 있을 테요, *찬란한 슬픔의 봄을*']
+    ],
+    tips: {
+      intro: "첫 줄 '모란이 피기까지는'은 기다림의 시작이니 조용히, 기대에 찬 숨으로. '기다리고 있을 테요'는 약속하듯 부드럽게 끝냅니다.",
+      develop: "'뚝뚝 떨어져 버린 날'은 꽃잎이 실제로 떨어지듯 한 음절씩 또박또박 떨어뜨려 읽으세요. '무너졌느니'에서 가장 아픈 정감이 나옵니다.",
+      climax: "'모란이 지고 말면 그뿐'은 체념의 절정이에요. '삼백 예순 날 하냥 섭섭해 우옵내다'는 한숨처럼 길게 늘여 우옵니다.",
+      echo: "마지막 '찬란한 슬픔의 봄을'은 이 시의 표제어입니다. '찬란한'과 '슬픔'을 붙여 읽지 말고 사이에 아주 짧은 숨을 넣어, 빛과 슬픔이 함께 보이게 하세요.",
+      breath: "각 연의 둘째 줄 끝에서 길게 숨을 쉬고, 3연은 특히 무겁게, 마지막 연은 다시 첫 연처럼 조용히 돌아옵니다. 전체 약 70초."
+    }
+  },
+  {
+    id: 'geunari', title: '그날이 오면', poet: '심훈', born: 1901, died: 1936, year: 1949,
+    pd: true, pdNote: '사후 70년 경과 · 퍼블릭 도메인', source: '한국어 위키문헌 초판본 바탕 현대어 정리',
+    theme: '해방의 ‘그날’을 향한 불타는 염원과 희생의 다짐', difficulty: '어려움', recSec: 80,
+    stanzas: [
+      ['그날이 오면 그날이 오면은', '삼각산이 일어나 더덩실 춤이라도 추고', '한강물이 뒤집혀 용솟음칠 그날이,', '이 목숨이 끊기기 전에 와 주기만 하량이면,', '나는 밤하늘에 날으는 까마귀와 같이', '종로의 인경을 머리로 들이받아 울리오리다,', '두개골은 깨어져 산산조각이 나도', '기뻐서 죽사오매 오히려 무슨 한이 남으오리까.'],
+      ['그날이 와서 오오 그날이 와서', '육조 앞 넓은 길을 울며 뛰며 딩굴어도', '그래도 넘치는 기쁨에 가슴이 미어질 듯하거든', '드는 칼로 이 몸의 가죽이라도 벗겨서', '커다란 북을 만들어 둘쳐메고는', '여러분의 행렬에 앞장을 서오리다,', '우렁찬 그 소리를 한 번이라도 듣기만 하면', '그 자리에 꺼꾸러져도 눈을 감겠소이다']
+    ],
+    cuts: [
+      ['그날이 오면 / 그날이 오면은', '삼각산이 일어나 / 더덩실 춤이라도 추고', '한강물이 뒤집혀 / 용솟음칠 그날이,', '이 목숨이 끊기기 전에 / 와 주기만 하량이면,', '나는 밤하늘에 날으는 / 까마귀와 같이', '종로의 인경을 / 머리로 들이받아 울리오리다,', '두개골은 깨어져 / 산산조각이 나도', '기뻐서 죽사오매 / 오히려 무슨 한이 남으오리까.'],
+      ['그날이 와서 / 오오 그날이 와서', '육조 앞 넓은 길을 / 울며 뛰며 딩굴어도', '그래도 넘치는 기쁨에 / 가슴이 미어질 듯하거든', '드는 칼로 / 이 몸의 가죽이라도 벗겨서', '커다란 북을 만들어 / 둘쳐메고는', '여러분의 행렬에 / 앞장을 서오리다,', '우렁찬 그 소리를 / 한 번이라도 듣기만 하면', '그 자리에 꺼꾸러져도 / 눈을 감겠소이다']
+    ],
+    marks: [
+      ['그날이 오면 *그날이 오면은*', '삼각산이 일어나 *더덩실 춤이라도 추고*', '한강물이 뒤집혀 *용솟음칠 그날이*,', '이 목숨이 끊기기 전에 *와 주기만 하량이면*,', '나는 밤하늘에 날으는 까마귀와 같이', '종로의 인경을 *머리로 들이받아 울리오리다*,', '두개골은 깨어져 *산산조각이 나도*', '기뻐서 죽사오매 오히려 *무슨 한이 남으오리까*.'],
+      ['그날이 와서 *오오 그날이 와서*', '육조 앞 넓은 길을 *울며 뛰며 딩굴어도*', '그래도 넘치는 기쁨에 *가슴이 미어질 듯하거든*', '드는 칼로 이 몸의 가죽이라도 *벗겨서*', '커다란 북을 만들어 *둘쳐메고는*', '여러분의 행렬에 *앞장을 서오리다*,', '우렁찬 그 소리를 한 번이라도 *듣기만 하면*', '그 자리에 꺼꾸러져도 *눈을 감겠소이다*']
+    ],
+    tips: {
+      intro: "'그날이 오면 그날이 오면은'은 두 번 부르며 점점 힘을 올리세요. '삼각산이 일어나'에서 산이 일어나듯 소리를 크게 열어요.",
+      develop: "'-오리다, -오리까' 같은 옛 어미가 많아요. 뜻이 아니라 리듬이 살아야 하니, 줄 끝마다 숨을 고르고 또박또박 씹어 읽으세요.",
+      climax: "둘째 연 '오오 그날이 와서'가 이 시의 정점입니다. 가장 큰 소리로 시작해 '미어질 듯하거든'에서 숨을 꾹 참았다가 '가죽이라도 벗겨서'에서 다시 터뜨립니다.",
+      echo: "마지막 '꺼꾸러져도 눈을 감겠소이다'는 죽음을 웃음으로 받아들이듯, 크게 부르다가 천천히 가라앉히며 눈을 감듯 끝냅니다.",
+      breath: "한 행이 길어 두 호흡으로 나누세요. 1연 끝에서 길게 쉬고, 2연은 한 호흡씩 더 짧게 밀어붙여 상승감을 만듭니다. 전체 약 80초."
+    }
+  }
+];
+
+var QUIZ = [
+  {
+    id: 'batchim', no: 1, name: '받침의 발음 — 대표음 7개',
+    summary: '받침 자리에서는 일곱 소리만 납니다. 어렵게 느껴지던 겹받침도 하나만 남는다고 생각하면 쉬워집니다.',
+    rules: [
+      { title: '대표음은 일곱 소리', body: '받침 자리에서는 ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ 일곱 소리만 납니다(표준발음법 제10항). 나머지 받침은 이 일곱 소리 중 하나로 바뀝니다.' },
+      { title: 'ㅅ·ㅆ·ㅈ·ㅊ·ㅌ·ㅎ은 [ㄷ]', body: '옷[옫], 꽃[꼳], 끝[끋], 밭[받], 히읗[히읃]처럼 소리냅니다(제10항).' },
+      { title: 'ㄲ·ㅋ은 [ㄱ], ㅍ은 [ㅂ]', body: '밖[박], 부엌[부억], 앞[압], 숲[숩]처럼 소리냅니다.' },
+      { title: '겹받침은 하나만 남습니다', body: 'ㄳ→ㄱ(넋[넉]), ㄵ→ㄴ(앉다[안따]), ㄺ→ㄱ(닭[닥]·읽다[익따]), ㄻ→ㅁ(삶[삼]), ㄼ→ㄹ(여덟[여덜]), ㄽ→ㄹ(외곬[외골]), ㄾ→ㄹ(핥다[할따]), ㄿ→ㅂ(읊다[읍따]), ㅀ→ㄹ(싫다[실타]), ㅄ→ㅂ(값[갑]) (제11항).' },
+      { title: '겹받침 예외 두 가지', body: 'ㄺ은 ㄱ 앞에서 [ㄹ]로: 맑게[말께], 읽고[일꼬]. 밟-은 [ㅂ]으로: 밟다[밥ː따], 밟고[밥꼬]. 다만 넓죽하다[넙쭈카다], 넓둥글다[넙뚱글다]는 예외입니다.' }
+    ],
+    examples: [
+      { word: '옷', pron: '옫', note: '받침 ㅅ은 [ㄷ]으로' },
+      { word: '꽃', pron: '꼳', note: '받침 ㅊ은 [ㄷ]으로' },
+      { word: '값', pron: '갑', note: '겹받침 ㅄ은 [ㅂ]으로' },
+      { word: '넋', pron: '넉', note: '겹받침 ㄳ은 [ㄱ]으로' },
+      { word: '삶', pron: '삼', note: '겹받침 ㄻ은 [ㅁ]으로' },
+      { word: '흙', pron: '흑', note: '겹받침 ㄺ은 [ㄱ]으로' },
+      { word: '부엌', pron: '부억', note: '받침 ㅋ은 [ㄱ]으로' },
+      { word: '히읗', pron: '히읃', note: '받침 ㅎ은 [ㄷ]으로' },
+      { word: '여덟', pron: '여덜', note: '겹받침 ㄼ은 [ㄹ]로' },
+      { word: '맑게', pron: '말께', note: 'ㄺ은 ㄱ 앞에서 [ㄹ]로' },
+      { word: '밟다', pron: '밥ː따', note: '밟-은 [ㅂ]으로' },
+      { word: '넓죽하다', pron: '넙쭈카다', note: '밟-의 예외와 같은 [ㅂ] 소리' }
+    ],
+    questions: [
+      { id: 'batchim-1', q: '다음 중 받침이 [ㄷ]으로 발음되지 않는 것은?', choices: ['꽃', '밭', '옷', '흙'], answer: 3, explain: '꽃[꼳], 밭[받], 옷[옫]은 받침이 [ㄷ]으로 나지만, 흙은 겹받침 ㄺ이 [ㄱ]으로 바뀌어 [흑]으로 발음합니다.' },
+      { id: 'batchim-2', q: '‘부엌’의 표준 발음은?', choices: ['[부엌]', '[부억]', '[부컥]', '[부엉]'], answer: 1, explain: '받침 ㅋ은 대표음 [ㄱ]으로 발음하므로 [부억]입니다.' },
+      { id: 'batchim-3', q: '‘여덟’의 표준 발음은?', choices: ['[여덥]', '[여덟]', '[여덜]', '[열덜]'], answer: 2, explain: '겹받침 ㄼ은 대표음 [ㄹ]로 발음하므로 [여덜]입니다.' },
+      { id: 'batchim-4', q: '「진달래꽃」의 “사뿐히 즈려밟고”에서 ‘밟고’의 표준 발음은?', choices: ['[발꼬]', '[밥고]', '[발고]', '[밥꼬]'], answer: 3, explain: '밟-은 ㄼ을 [ㅂ]으로 발음하고 뒤의 ㄱ이 된소리가 되어 [밥꼬]입니다. 낭송에서 가장 자주 틀리는 낱말이에요.' },
+      { id: 'batchim-5', q: '‘읽고’의 표준 발음은?', choices: ['[일꼬]', '[익꼬]', '[일고]', '[잉꼬]'], answer: 0, explain: '겹받침 ㄺ은 ㄱ 앞에서 [ㄹ]로 발음하고 뒤의 ㄱ은 된소리가 되어 [일꼬]입니다.' }
+    ]
+  },
+  {
+    id: 'yeoneum', no: 2, name: '연음 법칙',
+    summary: '받침 뒤에 모음이 오면 받침이 제 자리를 옮겨 다음 글자의 첫소리가 됩니다. “받침이 넘어간다”고 기억하세요.',
+    rules: [
+      { title: '받침이 모음 앞으로 옮겨 갑니다', body: '받침 뒤에 모음으로 시작하는 조사·어미·접미사·단어가 오면 받침을 제 음가대로 옮겨 발음합니다(제13항): 옷이[오시], 꽃이[꼬치], 꽃을[꼬츨].' },
+      { title: '겹받침은 둘째 자음만 옮겨 갑니다', body: '앞 자음은 남고 둘째 자음이 옮겨집니다(제14항): 넋이[넉씨], 앉아[안자], 닭을[달글], 젊어[절머], 핥아[할타], 읊어[을퍼], 값을[갑쓸], 없어[업써].' },
+      { title: 'ㅎ 받침은 모음 앞에서 소리 나지 않습니다', body: '좋아[조아], 놓아[노아], 쌓아[싸아], 많아[마나] (제12항 4).' }
+    ],
+    examples: [
+      { word: '옷이', pron: '오시', note: 'ㅅ이 넘어가 [시]' },
+      { word: '꽃이', pron: '꼬치', note: 'ㅊ이 넘어가 [치]' },
+      { word: '꽃을', pron: '꼬츨', note: 'ㅊ이 넘어가 [츨]' },
+      { word: '값이', pron: '갑씨', note: 'ㅄ 중 ㅅ이 넘어가며 된소리' },
+      { word: '앉아', pron: '안자', note: 'ㄵ 중 ㅈ이 넘어감' },
+      { word: '닭을', pron: '달글', note: 'ㄺ 중 ㄱ이 넘어감' },
+      { word: '젊어', pron: '절머', note: 'ㄻ 중 ㅁ이 넘어감' },
+      { word: '핥아', pron: '할타', note: 'ㄾ 중 ㅌ이 넘어감' },
+      { word: '없어', pron: '업써', note: 'ㅄ 중 ㅅ이 넘어가며 된소리' },
+      { word: '좋아', pron: '조아', note: 'ㅎ은 소리 나지 않음' }
+    ],
+    questions: [
+      { id: 'yeoneum-1', q: '‘꽃이’의 표준 발음은?', choices: ['[꼬시]', '[꼬치]', '[꼳이]', '[꽃이]'], answer: 1, explain: '받침 ㅊ이 제 음가대로 넘어가 [꼬치]입니다. [꼬시]로 읽지 않도록 해요.' },
+      { id: 'yeoneum-2', q: '‘값이’의 표준 발음은?', choices: ['[갑시]', '[갑이]', '[갑씨]', '[값씨]'], answer: 2, explain: '겹받침 ㅄ 중 ㅅ이 옮겨 가며 된소리가 되어 [갑씨]입니다.' },
+      { id: 'yeoneum-3', q: '‘닭을’의 표준 발음은?', choices: ['[달글]', '[닥을]', '[다글]', '[달을]'], answer: 0, explain: '겹받침 ㄺ 중 ㄹ은 남고 ㄱ이 옮겨 가 [달글]입니다.' },
+      { id: 'yeoneum-4', q: '‘좋아’의 표준 발음은?', choices: ['[조하]', '[조아]', '[조ː아]', '[조와]'], answer: 1, explain: 'ㅎ 받침은 모음 앞에서 소리 나지 않습니다. [조아]입니다.' },
+      { id: 'yeoneum-5', q: '「진달래꽃」의 “놓인 그 꽃을”에서 ‘꽃을’의 표준 발음은?', choices: ['[꼬츨]', '[꼬슬]', '[꼳을]', '[꼬즐]'], answer: 0, explain: '받침 ㅊ이 모음 ‘을’ 앞으로 옮겨 가 [꼬츨]입니다.' }
+    ]
+  },
+  {
+    id: 'bieumhwa', no: 3, name: '비음화',
+    summary: '받침이 ㅇ·ㄴ·ㅁ 같은 콧소리로 바뀌는 규칙입니다. “ㄴ·ㅁ을 만나면 콧소리”라고 기억하세요.',
+    rules: [
+      { title: 'ㄱ계·ㄷ계·ㅂ계 받침이 ㄴ·ㅁ을 만나면', body: 'ㄱ계(ㄱ·ㄲ·ㅋ·ㄳ·ㄺ)는 ㅇ으로, ㄷ계(ㄷ·ㅅ·ㅆ·ㅈ·ㅊ·ㅌ)는 ㄴ으로, ㅂ계(ㅂ·ㅍ·ㄼ·ㄿ·ㅄ)는 ㅁ으로 바뀝니다(제18항): 국물[궁물], 꽃망울[꼰망울], 없는[엄는], 밥물[밤물].' },
+      { title: 'ㄹ이 ㄴ·ㅁ 뒤에서 [ㄴ]으로', body: '강릉[강능], 대통령[대통녕], 침략[침냑], 담력[담녁].' },
+      { title: 'ㄱ·ㅂ 받침 뒤의 ㄹ', body: '받침을 비음으로 바꾸고 ㄹ을 [ㄴ]으로: 독립[동닙], 십리[심니], 협력[혐녁], 입력[임녁].' },
+      { title: 'ㄴ 첨가형은 [ㄴㄴ]으로', body: '생산량[생산냥], 결단력[결단녁], 공권력[공꿘녁], 상견례[상견녜], 의견란[의견난]처럼 굳어진 말도 함께 익혀 둡니다.' }
+    ],
+    examples: [
+      { word: '국물', pron: '궁물', note: '국[ㄱ] + 물 → [ㅇ]' },
+      { word: '부엌문', pron: '부엉문', note: 'ㅋ + ㅁ → [ㅇ]' },
+      { word: '꽃망울', pron: '꼰망울', note: 'ㅊ + ㅁ → [ㄴ]' },
+      { word: '없는', pron: '엄는', note: 'ㅄ + ㄴ → [ㅁ]' },
+      { word: '읽는', pron: '잉는', note: 'ㄺ + ㄴ → [ㅇ]' },
+      { word: '밥물', pron: '밤물', note: 'ㅂ + ㅁ → [ㅁ]' },
+      { word: '독립', pron: '동닙', note: 'ㄱ + ㄹ → [ㅇ][ㄴ]' },
+      { word: '십리', pron: '심니', note: 'ㅂ + ㄹ → [ㅁ][ㄴ]' },
+      { word: '백마', pron: '뱅마', note: 'ㄱ + ㅁ → [ㅇ]' },
+      { word: '협력', pron: '혐녁', note: 'ㅂ + ㄹ → [ㅁ][ㄴ]' },
+      { word: '강릉', pron: '강능', note: 'ㅇ + ㄹ → [ㄴ]' },
+      { word: '대통령', pron: '대통녕', note: 'ㅇ + ㄹ → [ㄴ]' }
+    ],
+    questions: [
+      { id: 'bieumhwa-1', q: '‘국물’의 표준 발음은?', choices: ['[국물]', '[궁물]', '[궁뭍]', '[국뭍]'], answer: 1, explain: '받침 ㄱ이 ㅁ 앞에서 [ㅇ]으로 바뀌어 [궁물]입니다.' },
+      { id: 'bieumhwa-2', q: '‘꽃망울’의 표준 발음은?', choices: ['[꼰망울]', '[꽃망울]', '[꼬망울]', '[꼳망울]'], answer: 0, explain: '받침 ㅊ이 ㅁ 앞에서 [ㄴ]으로 바뀌어 [꼰망울]입니다.' },
+      { id: 'bieumhwa-3', q: '‘독립’의 표준 발음은?', choices: ['[독립]', '[돌립]', '[독닙]', '[동닙]'], answer: 3, explain: '받침 ㄱ이 [ㅇ]으로 바뀌고 ㄹ이 [ㄴ]으로 바뀌어 [동닙]입니다.' },
+      { id: 'bieumhwa-4', q: '‘대통령’의 표준 발음은?', choices: ['[대통령]', '[대통녕]', '[대동령]', '[대똥녕]'], answer: 1, explain: 'ㅇ 받침 뒤의 ㄹ은 [ㄴ]으로 발음하므로 [대통녕]입니다.' },
+      { id: 'bieumhwa-5', q: '‘십리’의 표준 발음은?', choices: ['[십리]', '[시브리]', '[심니]', '[심리]'], answer: 2, explain: '받침 ㅂ이 ㅁ으로 바뀌고 ㄹ이 [ㄴ]으로 바뀌어 [심니]입니다.' }
+    ]
+  },
+  {
+    id: 'yueumhwa', no: 4, name: '유음화',
+    summary: 'ㄴ과 ㄹ이 만나면 둘 다 [ㄹ]이 됩니다. 단, [ㄴㄴ]으로 발음하는 말을 구별하는 것이 중요합니다.',
+    rules: [
+      { title: 'ㄴ과 ㄹ이 만나면 [ㄹㄹ]', body: 'ㄴ은 ㄹ의 앞이나 뒤에서 [ㄹ]로 발음합니다(제20항): 신라[실라], 난로[날로], 천리[철리], 칼날[칼랄], 물난리[물랄리], 줄넘기[줄럼끼], 논리[놀리], 관리[괄리], 권력[궐력].' },
+      { title: 'ㄴ이 첨가되어 [ㄴㄴ]이 되는 말', body: '생산량[생산냥], 결단력[결단녁], 공권력[공꿘녁], 상견례[상견녜], 의견란[의견난]은 유음화하지 않습니다.' },
+      { title: '비음화와 구별하기', body: '국립[궁닙]처럼 받침 ㄱ·ㅂ이 ㅇ·ㅁ으로 바뀌며 ㄹ이 [ㄴ]이 되는 것은 비음화입니다.' }
+    ],
+    examples: [
+      { word: '신라', pron: '실라', note: 'ㄴ + ㄹ → [ㄹㄹ]' },
+      { word: '난로', pron: '날로', note: 'ㄴ + ㄹ → [ㄹㄹ]' },
+      { word: '천리', pron: '철리', note: 'ㄴ + ㄹ → [ㄹㄹ]' },
+      { word: '칼날', pron: '칼랄', note: 'ㄹ + ㄴ → [ㄹㄹ]' },
+      { word: '물난리', pron: '물랄리', note: 'ㄴ + ㄹ, ㄴ + ㄹ 모두' },
+      { word: '줄넘기', pron: '줄럼끼', note: 'ㄹ + ㄴ → [ㄹㄹ], 뒤는 된소리' },
+      { word: '일년', pron: '일련', note: 'ㄹ + ㄴ → [ㄹㄹ]' },
+      { word: '논리', pron: '놀리', note: 'ㄴ + ㄹ → [ㄹㄹ]' },
+      { word: '관리', pron: '괄리', note: 'ㄴ + ㄹ → [ㄹㄹ]' },
+      { word: '권력', pron: '궐력', note: 'ㄴ + ㄹ → [ㄹㄹ]' },
+      { word: '생산량', pron: '생산냥', note: 'ㄴ 첨가형은 [ㄴㄴ]' },
+      { word: '상견례', pron: '상견녜', note: 'ㄴ 첨가형은 [ㄴㄴ]' }
+    ],
+    questions: [
+      { id: 'yueumhwa-1', q: '‘신라’의 표준 발음은?', choices: ['[신라]', '[실라]', '[신나]', '[시라]'], answer: 1, explain: 'ㄴ이 ㄹ 앞에서 [ㄹ]로 바뀌어 [실라]입니다.' },
+      { id: 'yueumhwa-2', q: '‘칼날’의 표준 발음은?', choices: ['[칼랄]', '[칼날]', '[카랄]', '[칼란]'], answer: 0, explain: 'ㄴ이 ㄹ 뒤에서 [ㄹ]로 바뀌어 [칼랄]입니다.' },
+      { id: 'yueumhwa-3', q: '‘줄넘기’의 표준 발음은?', choices: ['[줄넘기]', '[줄럼기]', '[줄럼끼]', '[줄넘끼]'], answer: 2, explain: 'ㄹ + ㄴ이 [ㄹㄹ]이 되고, ㄱ이 된소리가 되어 [줄럼끼]입니다.' },
+      { id: 'yueumhwa-4', q: '다음 중 유음화로 [ㄹㄹ]이 되지 않고 [ㄴㄴ]으로 발음하는 말은?', choices: ['신라', '천리', '생산량', '난로'], answer: 2, explain: '생산량은 [생산냥]으로 발음합니다. 신라[실라], 천리[철리], 난로[날로]는 유음화입니다.' },
+      { id: 'yueumhwa-5', q: '‘관리’의 표준 발음은?', choices: ['[관리]', '[괄리]', '[광니]', '[과리]'], answer: 1, explain: 'ㄴ + ㄹ이 [ㄹㄹ]이 되어 [괄리]입니다.' }
+    ]
+  },
+  {
+    id: 'gyeongeumhwa', no: 5, name: '경음화 (된소리되기)',
+    summary: '된소리로 바뀌는 규칙입니다. 받침 종류와 뒤에 오는 소리를 짝지어 기억하면 좋습니다.',
+    rules: [
+      { title: '받침 ㄱ계·ㄷ계·ㅂ계 뒤의 ㄱ·ㄷ·ㅂ·ㅅ·ㅈ', body: '된소리로 발음합니다(제23항): 국수[국쑤], 막다[막따], 젖다[젇따], 없다[업따], 잡지[잡찌], 국밥[국빱], 학교[학꾜].' },
+      { title: '어간 받침 ㄴ·ㅁ 뒤에 어미가 오면', body: '안고[안꼬], 신다[신따], 삼고[삼꼬], 더듬지[더듬찌], 젊지[점찌] (제24항).' },
+      { title: 'ㄼ·ㄾ 받침 뒤', body: '넓다[널따], 넓게[널께], 짧다[짤따], 핥다[할따], 떫지[떨찌] (제25항).' },
+      { title: '한자어 ㄹ 받침 뒤 ㄷ·ㅅ·ㅈ', body: '발동[발똥], 절도[절또], 일시[일씨], 갈증[갈쯩], 발전[발쩐] (제26항).' },
+      { title: '둘 다 표준인 말', body: '김밥[김ː밥/김ː빱], 효과[효ː과/효ː꽈]는 두 발음 모두 표준으로 인정합니다.' }
+    ],
+    examples: [
+      { word: '국수', pron: '국쑤', note: 'ㄱ + ㅅ → [ㅆ]' },
+      { word: '막다', pron: '막따', note: 'ㄱ + ㄷ → [ㄸ]' },
+      { word: '없다', pron: '업따', note: 'ㅄ + ㄷ → [ㄸ]' },
+      { word: '잡지', pron: '잡찌', note: 'ㅂ + ㅈ → [ㅉ]' },
+      { word: '학교', pron: '학꾜', note: 'ㄱ + ㄱ → [ㄲ]' },
+      { word: '안고', pron: '안꼬', note: 'ㄴ + 어미 ㄱ → [ㄲ]' },
+      { word: '신다', pron: '신따', note: 'ㄴ + 어미 ㄷ → [ㄸ]' },
+      { word: '삼고', pron: '삼꼬', note: 'ㅁ + 어미 ㄱ → [ㄲ]' },
+      { word: '넓게', pron: '널께', note: 'ㄼ → [ㄹ], ㄱ → [ㄲ]' },
+      { word: '핥다', pron: '할따', note: 'ㄾ → [ㄹ], ㄷ → [ㄸ]' },
+      { word: '발동', pron: '발똥', note: '한자어 ㄹ + ㄷ → [ㄸ]' },
+      { word: '절도', pron: '절또', note: '한자어 ㄹ + ㄷ → [ㄸ]' }
+    ],
+    questions: [
+      { id: 'gyeongeumhwa-1', q: '‘국수’의 표준 발음은?', choices: ['[국수]', '[국쑤]', '[구수]', '[궁수]'], answer: 1, explain: '받침 ㄱ 뒤의 ㅅ이 된소리가 되어 [국쑤]입니다.' },
+      { id: 'gyeongeumhwa-2', q: '‘안고’의 표준 발음은?', choices: ['[안고]', '[안코]', '[안꼬]', '[앙고]'], answer: 2, explain: '어간 받침 ㄴ 뒤에 어미 ‘고’가 오면 된소리가 되어 [안꼬]입니다.' },
+      { id: 'gyeongeumhwa-3', q: '‘넓게’의 표준 발음은?', choices: ['[널게]', '[널께]', '[넓께]', '[넙께]'], answer: 1, explain: '겹받침 ㄼ은 [ㄹ]로, 뒤의 ㄱ은 된소리로 발음해 [널께]입니다.' },
+      { id: 'gyeongeumhwa-4', q: '‘발전’의 표준 발음은?', choices: ['[발전]', '[발쩐]', '[발절]', '[발쩌]'], answer: 1, explain: '한자어에서 ㄹ 받침 뒤의 ㅈ은 된소리로 발음해 [발쩐]입니다.' },
+      { id: 'gyeongeumhwa-5', q: '‘학교’의 표준 발음은?', choices: ['[학교]', '[학꾜]', '[하꾜]', '[학요]'], answer: 1, explain: '받침 ㄱ 뒤의 ㄱ이 된소리가 되어 [학꾜]입니다.' }
+    ]
+  },
+  {
+    id: 'gyeokeumhwa', no: 6, name: '격음화 (거센소리되기)',
+    summary: 'ㅎ이 ㄱ·ㄷ·ㅈ·ㅅ과 만나거나, ㄱ·ㄷ·ㅂ이 ㅎ을 만나면 거센소리(ㅋ·ㅌ·ㅍ·ㅊ)가 됩니다.',
+    rules: [
+      { title: 'ㅎ 받침 뒤 ㄱ·ㄷ·ㅈ', body: 'ㅋ·ㅌ·ㅊ으로 발음합니다(제12항): 놓고[노코], 좋던[조턴], 쌓지[싸치], 않던[안턴]. ㄶ은 ㄴ이, ㅀ은 ㄹ이 남습니다: 많고[만코], 닳던[달턴].' },
+      { title: 'ㄱ·ㄷ·ㅂ 받침 뒤 ㅎ', body: '국화[구콰], 입학[이팍], 잡히다[자피다], 먹히다[머키다], 맏형[마텽], 축하[추카].' },
+      { title: 'ㅎ 뒤 ㅅ은 [ㅆ]', body: '좋소[조쏘], 놓소[노쏘]. 용언 ‘싫다, 많다, 괜찮다, 끓다’도 [실타, 만타, 괜찬타, 끌타]로 발음합니다.' }
+    ],
+    examples: [
+      { word: '놓고', pron: '노코', note: 'ㅎ + ㄱ → [ㅋ]' },
+      { word: '좋던', pron: '조턴', note: 'ㅎ + ㄷ → [ㅌ]' },
+      { word: '쌓지', pron: '싸치', note: 'ㅎ + ㅈ → [ㅊ]' },
+      { word: '많고', pron: '만코', note: 'ㄶ → [ㄴ], ㄱ → [ㅋ]' },
+      { word: '않던', pron: '안턴', note: 'ㄶ → [ㄴ], ㄷ → [ㅌ]' },
+      { word: '닳던', pron: '달턴', note: 'ㅀ → [ㄹ], ㄷ → [ㅌ]' },
+      { word: '국화', pron: '구콰', note: 'ㄱ + ㅎ → [ㅋ]' },
+      { word: '입학', pron: '이팍', note: 'ㅂ + ㅎ → [ㅍ]' },
+      { word: '잡히다', pron: '자피다', note: 'ㅂ + ㅎ → [ㅍ]' },
+      { word: '먹히다', pron: '머키다', note: 'ㄱ + ㅎ → [ㅋ]' },
+      { word: '맏형', pron: '마텽', note: 'ㄷ + ㅎ → [ㅌ]' },
+      { word: '축하', pron: '추카', note: 'ㄱ + ㅎ → [ㅋ]' },
+      { word: '괜찮다', pron: '괜찬타', note: 'ㄶ + ㄷ → [ㄴ][ㅌ]' }
+    ],
+    questions: [
+      { id: 'gyeokeumhwa-1', q: '‘놓고’의 표준 발음은?', choices: ['[노코]', '[놓고]', '[노고]', '[놋코]'], answer: 0, explain: 'ㅎ 받침 뒤의 ㄱ이 거센소리 [ㅋ]이 되어 [노코]입니다.' },
+      { id: 'gyeokeumhwa-2', q: '‘입학’의 표준 발음은?', choices: ['[입학]', '[이팍]', '[입깍]', '[이박]'], answer: 1, explain: 'ㅂ 받침 뒤의 ㅎ이 [ㅍ]이 되어 [이팍]입니다.' },
+      { id: 'gyeokeumhwa-3', q: '‘축하’의 표준 발음은?', choices: ['[추가]', '[축하]', '[추카]', '[축카]'], answer: 2, explain: 'ㄱ 받침 뒤의 ㅎ이 [ㅋ]이 되어 [추카]입니다.' },
+      { id: 'gyeokeumhwa-4', q: '‘괜찮다’의 표준 발음은?', choices: ['[괜찮다]', '[괜찬다]', '[괜찬타]', '[괜찮타]'], answer: 2, explain: 'ㄶ은 [ㄴ]이 남고 ㄷ이 [ㅌ]이 되어 [괜찬타]입니다.' },
+      { id: 'gyeokeumhwa-5', q: '‘맏형’의 표준 발음은?', choices: ['[마텽]', '[맏형]', '[마형]', '[맏텽]'], answer: 0, explain: 'ㄷ 받침 뒤의 ㅎ이 [ㅌ]이 되어 [마텽]입니다.' }
+    ]
+  },
+  {
+    id: 'gugeaeumhwa', no: 7, name: '구개음화',
+    summary: '받침 ㄷ·ㅌ이 ‘이’나 ‘히’를 만나 [지]·[치]로 바뀌는 규칙입니다. “ㄷ·ㅌ이 이·히를 만나면 ㅈ·ㅊ”이라고 기억하세요.',
+    rules: [
+      { title: 'ㄷ·ㅌ + 이·히 → [지]·[치]', body: '받침 ㄷ·ㅌ 뒤에 ‘이’나 ‘히’가 오면 [지]·[치]로 발음합니다(제17항): 굳이[구지], 같이[가치], 밭이[바치], 굳히다[구치다], 묻히다[무치다].' },
+      { title: '연음과 헷갈리지 않기', body: '붙이다[부치다]는 받침 ㅊ이 모음 앞에서 그대로 옮겨진 것입니다. 해돋이[해도지], 미닫이[미다지], 맏이[마지]도 구개음화입니다.' },
+      { title: '형태를 따집니다', body: '‘곧이어[고디어]’는 ‘이’가 어미가 아니라서 구개음화하지 않습니다.' }
+    ],
+    examples: [
+      { word: '굳이', pron: '구지', note: 'ㄷ + 이 → [지]' },
+      { word: '미닫이', pron: '미다지', note: 'ㄷ + 이 → [지]' },
+      { word: '맏이', pron: '마지', note: 'ㄷ + 이 → [지]' },
+      { word: '해돋이', pron: '해도지', note: 'ㄷ + 이 → [지]' },
+      { word: '같이', pron: '가치', note: 'ㅌ + 이 → [치]' },
+      { word: '밭이', pron: '바치', note: 'ㅌ + 이 → [치]' },
+      { word: '붙이다', pron: '부치다', note: 'ㅊ이 그대로 옮겨짐' },
+      { word: '굳히다', pron: '구치다', note: 'ㄷ + 히 → [치]' },
+      { word: '묻히다', pron: '무치다', note: 'ㄷ + 히 → [치]' }
+    ],
+    questions: [
+      { id: 'gugeaeumhwa-1', q: '‘같이’의 표준 발음은?', choices: ['[가치]', '[같이]', '[가티]', '[갇치]'], answer: 0, explain: '받침 ㅌ이 ‘이’를 만나 [치]가 되어 [가치]입니다.' },
+      { id: 'gugeaeumhwa-2', q: '‘굳이’의 표준 발음은?', choices: ['[구디]', '[구지]', '[구시]', '[굳이]'], answer: 1, explain: '받침 ㄷ이 ‘이’를 만나 [지]가 되어 [구지]입니다.' },
+      { id: 'gugeaeumhwa-3', q: '‘묻히다’의 표준 발음은?', choices: ['[무티다]', '[묻히다]', '[무치다]', '[무키다]'], answer: 2, explain: '받침 ㄷ이 ‘히’를 만나 [치]가 되어 [무치다]입니다.' },
+      { id: 'gugeaeumhwa-4', q: '‘미닫이’의 표준 발음은?', choices: ['[미다지]', '[미다시]', '[미닫이]', '[미다치]'], answer: 0, explain: '받침 ㄷ이 ‘이’를 만나 [지]가 되어 [미다지]입니다.' },
+      { id: 'gugeaeumhwa-5', q: '‘곧이어’의 표준 발음은?', choices: ['[고지어]', '[고디어]', '[곧이어]', '[고지여]'], answer: 1, explain: '‘곧이어’의 ‘이’는 어미가 아니라서 구개음화하지 않고 [고디어]로 발음합니다.' }
+    ]
+  },
+  {
+    id: 'jangum', no: 8, name: '장음(ː) · 사잇소리 · 헷갈리는 실전 단어',
+    summary: '시낭송에서 가장 많이 틀리는 부분입니다. 장음은 첫음절에서만 길고, 어려운 낱말은 사전으로 확인하는 습관을 들여요.',
+    rules: [
+      { title: '긴소리는 첫음절에서만', body: '눈보라[눈ː보라], 말씨[말ː씨], 밤나무[밤ː나무]. 합성어의 뒤 요소가 되면 짧아집니다: 첫눈[천눈], 참말[참말] (제6항).' },
+      { title: '긴소리 어간 + 모음 어미', body: '짧게 발음합니다(제7항): 감다[감ː따]→감으니[가므니], 밟다[밥ː따]→밟으면[발브면].' },
+      { title: '둘 다 표준인 말', body: '효과[효ː과/효ː꽈], 김밥[김ː밥/김ː빱]은 두 발음 모두 표준입니다.' },
+      { title: '사잇소리', body: '냇가[내까/낻까], 샛길[새낄/샏낄], 콧날[콘날], 아랫니[아랜니], 깻잎[깬닙], 나뭇잎[나문닙], 뱃머리[밴머리] (제30항).' }
+    ],
+    examples: [
+      { word: '눈ː (雪)', pron: '눈ː', note: '눈이 내리다 — 길게' },
+      { word: '눈 (眼)', pron: '눈', note: '눈을 뜨다 — 짧게' },
+      { word: '말ː (言)', pron: '말ː', note: '말을 하다 — 길게' },
+      { word: '말 (馬)', pron: '말', note: '말을 타다 — 짧게' },
+      { word: '밤ː (栗)', pron: '밤ː', note: '밤을 줍다 — 길게' },
+      { word: '밤 (夜)', pron: '밤', note: '밤이 깊다 — 짧게' },
+      { word: '벌ː (蜂)', pron: '벌ː', note: '꿀벌 — 길게' },
+      { word: '벌 (罰)', pron: '벌', note: '벌을 받다 — 짧게' },
+      { word: '사ː과 (謝過)', pron: '사ː과', note: '사과를 하다 — 길게' },
+      { word: '사과 (沙果)', pron: '사과', note: '사과를 먹다 — 짧게' },
+      { word: '병ː (病)', pron: '병ː', note: '병을 고치다 — 길게' },
+      { word: '병 (甁)', pron: '병', note: '병에 담다 — 짧게' },
+      { word: '없ː다 (無)', pron: '없ː다', note: '없다 — 길게, [업ː따]' },
+      { word: '업다 (負)', pron: '업다', note: '등에 업다 — 짧게' },
+      { word: '효과', pron: '효ː과 / 효ː꽈', note: '둘 다 표준' },
+      { word: '김밥', pron: '김ː밥 / 김ː빱', note: '둘 다 표준' },
+      { word: '넓다', pron: '널따', note: 'ㄼ은 [ㄹ]로, 뒤는 된소리' },
+      { word: '넓죽하다', pron: '넙쭈카다', note: '예외적으로 [ㅂ] 소리' },
+      { word: '밟으면', pron: '발브면', note: '긴소리 어간 + 모음 어미는 짧게' },
+      { word: '끓이다', pron: '끄리다', note: 'ㅀ은 [ㄹ]만 남음' }
+    ],
+    questions: [
+      { id: 'jangum-1', q: '‘눈이 내리다’의 ‘눈’과 ‘눈을 뜨다’의 ‘눈’의 소리 길이로 알맞은 것은?', choices: ['둘 다 짧게 발음한다', '내리는 눈[눈ː]이 길고, 눈[眼]은 짧다', '둘 다 길게 발음한다', '눈[眼]이 길고, 내리는 눈은 짧다'], answer: 1, explain: '눈ː(雪)은 길게, 눈(眼)은 짧게 발음합니다.' },
+      { id: 'jangum-2', q: '다음 중 첫소리를 길게(ː) 발음하는 말은?', choices: ['사과(沙果, 과일)', '사ː과(謝過, 잘못을 빎)', '벌(罰, 벌을 받다)', '밤(夜, 밤이 깊다)'], answer: 1, explain: '사ː과(謝過)만 길게 발음합니다. 사과(沙果), 벌(罰), 밤(夜)은 짧게 발음합니다.' },
+      { id: 'jangum-3', q: '‘김밥’의 표준 발음으로 맞는 것은?', choices: ['[김밥]만 표준이다', '[김ː밥]과 [김ː빱] 둘 다 표준이다', '[김빱]만 표준이다', '[김ː빱]만 표준이다'], answer: 1, explain: '2016년부터 [김ː빱]도 표준 발음으로 인정되어 [김ː밥]과 [김ː빱] 둘 다 표준입니다.' },
+      { id: 'jangum-4', q: '‘효과’의 표준 발음으로 맞는 것은?', choices: ['[효과]만 표준이다', '[효ː과]와 [효ː꽈] 둘 다 표준이다', '[효꽈]만 표준이다', '[효ː꽈]만 표준이다'], answer: 1, explain: '효과는 [효ː과]와 [효ː꽈] 둘 다 표준 발음입니다.' },
+      { id: 'jangum-5', q: '‘넓죽하다’의 표준 발음은?', choices: ['[널쭈카다]', '[넓쭈카다]', '[넙쭈카다]', '[널주카다]'], answer: 2, explain: '넓죽하다는 넓-이 [ㅂ]으로 발음되는 예외로 [넙쭈카다]입니다.' }
+    ]
+  }
+];
+
+var RECITAL_CHECKS = [
+  '자세와 시선이 안정되어 있다 (어깨 힘을 빼고 정면을 본다)',
+  '복식호흡으로 한 호흡을 길게 유지했다',
+  '표준발음(대표음·연음·비음화 등)을 지켜 읽었다',
+  '장단음(ː)과 강조할 어절을 살렸다',
+  '끊어읽기(/·//)대로 쉼과 여운을 두었다',
+  '감정 표현이 과하지 않게 시의 정서에 맞았다',
+  '속도가 일정하고 끝음을 흐리지 않았다',
+  '3분 컷 시간 안에 여유 있게 마쳤다'
+];
+
+var WARMUP_CHECKS = [
+  '목에 힘을 빼고 어깨를 아래로 내렸다',
+  '턱을 내리고 입을 크게 열어 본다',
+  '복식호흡으로 배가 오르내리는 것을 확인했다',
+  '콧등이 울리는 공명(울림)을 느껴 본다',
+  '자음(ㅅ·ㅈ·ㅊ·ㄹ)을 또박또박 발음했다',
+  '끝음(어미)을 흐리지 않고 살려 냈다'
+];
+
+var TONGUE_TWISTERS = [
+  { text: '간장 공장 공장장은 강 공장장이고, 된장 공장 공장장은 장 공장장이다.', note: 'ㄱ·ㅇ 받침과 된소리 연습' },
+  { text: '저 분은 백 법학도이고, 이 분은 박 법학도이다.', note: 'ㄱ 받침 + ㅂ 거센소리 연습' },
+  { text: '앞집 팥죽은 붉은 팥 팥죽이고, 뒷집 콩죽은 검은 콩 콩죽이다.', note: 'ㄳ·ㅄ·ㅇ 받침 연습' },
+  { text: '경찰청 철창살은 외철창살이냐 쌍철창살이냐.', note: 'ㅊ·ㄹ·ㄲ 조음 연습' },
+  { text: '들판에 풀들이 우거진 들길로 들어서면 들꽃 향기가 가득하다.', note: 'ㄹ 받침 연습' },
+  { text: '아에이오우, 어여어요, 위워왜왜, 으으, 이이 — 입을 크게 벌려 천천히 세 번 읽어요.', note: '모음 입풀기' }
+];
+
+var LONG_VOWELS = [
+  { long: '눈ː', meaning: '雪 · 눈이 내리다', short: '눈', meaning2: '眼 · 눈을 뜨다' },
+  { long: '말ː', meaning: '言 · 말을 하다', short: '말', meaning2: '馬 · 말을 타다' },
+  { long: '밤ː', meaning: '栗 · 밤을 줍다', short: '밤', meaning2: '夜 · 밤이 깊다' },
+  { long: '벌ː', meaning: '蜂 · 꿀벌', short: '벌', meaning2: '罰 · 벌을 받다' },
+  { long: '사ː과', meaning: '謝過 · 사과를 하다', short: '사과', meaning2: '沙果 · 사과를 먹다' },
+  { long: '병ː', meaning: '病 · 병을 고치다', short: '병', meaning2: '甁 · 병에 담다' },
+  { long: '배ː', meaning: '倍 · 두 배', short: '배', meaning2: '船 · 배를 타다' },
+  { long: '굴ː', meaning: '穴 · 굴속', short: '굴', meaning2: '牡蠣 · 굴을 먹다' },
+  { long: '없ː다', meaning: '無 · 없다', short: '업다', meaning2: '負 · 등에 업다' },
+  { long: '발ː', meaning: '簾 · 발을 걷다', short: '발', meaning2: '足 · 발이 아프다' }
+];
+
+/* ─────────────────────────────────────────────────────────────
+   한솔 시낭송·표준발음 연습실 — 코어(데이터 + 순수 로직)
+   이 블록은 DOM·브라우저 API를 참조하지 않는다. node:vm에서 그대로 실행 가능.
+   ───────────────────────────────────────────────────────────── */
+'use strict';
+
+var HS = {};
+var HANGUL_START = 0xAC00, HANGUL_END = 0xD7A3;
+var CHO_LIST = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+var JUNG_LIST = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ';
+var JONG_LIST = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
+
+function isHangulCode(c) { return c >= HANGUL_START && c <= HANGUL_END; }
+function isHangulChar(ch) { var c = ch.charCodeAt(0); return isHangulCode(c); }
+
+function decomposeHangul(ch) {
+  var code = ch.charCodeAt(0) - HANGUL_START;
+  if (code < 0 || code > 11171) return null;
+  var cho = Math.floor(code / 588);
+  var jung = Math.floor((code % 588) / 28);
+  var jong = code % 28;
+  return { cho: cho, jung: jung, jong: jong };
+}
+function composeHangul(cho, jung, jong) {
+  return String.fromCharCode(HANGUL_START + (cho * 21 + jung) * 28 + jong);
+}
+function jongIndexOf(ch) { return JONG_LIST.indexOf(ch); } /* '' → 0 */
+
+/* 종성 인덱스 분류 */
+var G_SET = { 1: 1, 2: 1, 3: 1, 9: 1, 24: 1 };          /* ㄱ ㄲ ㄳ ㄺ ㅋ */
+var D_SET = { 7: 1, 19: 1, 20: 1, 22: 1, 23: 1, 25: 1 }; /* ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ */
+var B_SET = { 17: 1, 26: 1, 11: 1, 14: 1, 18: 1 };      /* ㅂ ㅍ ㄼ ㄿ ㅄ */
+var TENSIFIABLE_CHO = { 0: 1, 3: 4, 7: 8, 9: 10, 12: 13 }; /* ㄱ→ㄲ, ㄷ→ㄸ, ㅂ→ㅃ, ㅅ→ㅆ, ㅈ→ㅉ */
+var ENDINGS = { '고': 1, '다': 1, '지': 1, '소': 1, '게': 1, '세': 1, '네': 1, '까': 1 };
+var ISUFFIX_FOLLOW = { '다': 1, '니': 1, '면': 1, '서': 1, '고': 1, '지': 1, '어': 1, '었': 1, '겠': 1 };
+var JONG_TO_CHO = { 1: 0, 2: 1, 3: 9, 4: 2, 5: 12, 6: 18, 7: 3, 8: 5, 9: 0, 10: 6, 11: 7, 12: 9, 13: 16, 14: 17, 15: 5, 16: 6, 17: 7, 18: 10, 19: 9, 20: 10, 21: 11, 22: 12, 23: 14, 24: 15, 25: 16, 26: 17, 27: 18 };
+var JONG_REP = { 1: 1, 2: 1, 3: 1, 9: 1, 24: 1, 5: 4, 4: 4, 6: 4, 7: 7, 19: 7, 20: 7, 22: 7, 23: 7, 25: 7, 27: 7, 10: 16, 16: 16, 8: 8, 11: 8, 12: 8, 13: 8, 15: 8, 14: 17, 17: 17, 18: 17, 26: 17, 21: 21 };
+
+/* 예외 사전(단어 통째/앞부분 일치 시 우선) — reference/pron-engine-spec.md 4절 */
+var LEXICON_RAW = {
+  '생산량': '생산냥', '결단력': '결단녁', '공권력': '공꿘녁', '상견례': '상견녜', '의견란': '의견난', '임진란': '임진난',
+  '동원령': '동원녕', '횡단로': '횡단노', '이원론': '이원논', '입원료': '이붠뇨', '구근류': '구근뉴',
+  '발동': '발똥', '절도': '절또', '일시': '일씨', '갈증': '갈쯩', '발전': '발쩐',
+  '넓죽하다': '넙쭈카다', '김밥': '김빱', '효과': '효과',
+  '꽃잎': '꼰닙', '나뭇잎': '나문닙', '깻잎': '깬닙', '솜이불': '솜니불', '홑이불': '혼니불', '막일': '망닐', '삯일': '상닐',
+  '식용유': '시굥뉴', '담요': '담뇨', '눈요기': '눈뇨기', '영업용': '영엄뇽', '툇마루': '퇸마루', '뱃머리': '밴머리', '줄넘기': '줄럼끼', '오동잎': '오동닙'
+};
+var LEXICON = Object.create(null);
+Object.keys(LEXICON_RAW).forEach(function (k) { LEXICON[k] = LEXICON_RAW[k]; });
+var LEXICON_KEYS = Object.keys(LEXICON).sort(function (a, b) { return b.length - a.length; });
+
+function pronounceWord(word) {
+  if (!word) return '';
+  if (LEXICON[word] !== undefined) return LEXICON[word];
+  /* 합성어 앞부분 예외(꽃잎마저, 김밥을 등) */
+  for (var k = 0; k < LEXICON_KEYS.length; k++) {
+    var key = LEXICON_KEYS[k];
+    if (word.length > key.length && word.indexOf(key) === 0) {
+      return LEXICON[key] + pronounceWord(word.slice(key.length));
+    }
+  }
+  var n = word.length;
+  if (n === 0) return word;
+  var cho = new Array(n), jung = new Array(n), jong = new Array(n), ch = new Array(n);
+  for (var i = 0; i < n; i++) {
+    ch[i] = word[i];
+    var d = decomposeHangul(ch[i]);
+    if (!d) return word;
+    cho[i] = d.cho; jung[i] = d.jung; jong[i] = d.jong;
+  }
+  function isBap(i) { return ch[i] === '밟' && jong[i] === 11; }
+  function cls(i) {
+    var j = jong[i];
+    if (j === 0) return '';
+    if (j === 21) return 'NG';
+    if (j === 16) return 'M';
+    if (j === 4) return 'N';
+    if (j === 8) return 'R';
+    if (j === 6) return 'NH';
+    if (j === 15) return 'LH';
+    if (j === 27) return 'H';
+    if (j === 5) return 'N';       /* ㄵ */
+    if (j === 10) return 'M';      /* ㄻ */
+    if (j === 9) return 'LG';      /* ㄺ */
+    if (j === 13) return 'FT';
+    if (isBap(i)) return 'B';
+    if (G_SET[j]) return 'G';
+    if (D_SET[j]) return 'D';
+    if (B_SET[j]) return 'B';
+    return '';
+  }
+  function nasalize(c) { return c === 'G' || c === 'LG' ? 21 : c === 'D' ? 4 : c === 'B' ? 16 : 0; }
+
+  for (var a = 0; a < n - 1; a++) {
+    if (jong[a] === 0) continue;
+    var b = a + 1;
+    var cb = cho[b], jb = jung[b], tb = composeHangul(cho[b], jung[b], jong[b]);
+    var ca = cls(a);
+
+    /* ── B가 모음(ㅇ) 시작 ── */
+    if (cb === 11) {
+      /* 구개음화: ㄷ/ㅌ + 이 (어절 끝 또는 어미 앞) */
+      if (jb === 20 && jong[b] === 0 && (jong[a] === 7 || jong[a] === 25) && (b === n - 1 || ISUFFIX_FOLLOW[composeHangul(cho[b + 1], jung[b + 1], 0)] === 1)) {
+        cho[b] = jong[a] === 7 ? 12 : 14;
+        jong[a] = 0;
+        continue;
+      }
+      if (jong[a] === 21) { continue; }                        /* ㅇ 받침은 옮겨 가지 않는다 */
+      if (jong[a] === 27) { jong[a] = 0; continue; }          /* ㅎ 탈락: 좋아 → 조아 */
+      if (jong[a] === 6) { jong[a] = 0; cho[b] = 2; continue; }    /* ㄶ + 모음 → ㄴ이 넘어감: 많아 → 마나 */
+      if (jong[a] === 15) { jong[a] = 0; cho[b] = 5; continue; }   /* ㅀ + 모음 → ㄹ이 넘어감: 싫어 → 시러 */
+      if (jong[a] === 3) { jong[a] = 1; cho[b] = 10; continue; }   /* ㄳ → ㄱ+ㅆ */
+      if (jong[a] === 5) { jong[a] = 4; cho[b] = 12; continue; }   /* ㄵ → ㄴ+ㅈ */
+      if (jong[a] === 9) { jong[a] = 8; cho[b] = 0; continue; }    /* ㄺ → ㄹ+ㄱ */
+      if (jong[a] === 10) { jong[a] = 8; cho[b] = 6; continue; }   /* ㄻ → ㄹ+ㅁ: 젊어 → 절머, 삶이 → 살미 */
+      if (jong[a] === 11) { jong[a] = 8; cho[b] = 7; continue; }   /* ㄼ → ㄹ+ㅂ */
+      if (jong[a] === 12) { jong[a] = 8; cho[b] = 10; continue; }  /* ㄽ → ㄹ+ㅆ */
+      if (jong[a] === 13) { jong[a] = 8; cho[b] = 16; continue; }  /* ㄾ → ㄹ+ㅌ */
+      if (jong[a] === 14) { jong[a] = 8; cho[b] = 17; continue; }  /* ㄿ → ㄹ+ㅍ */
+      if (jong[a] === 18) { jong[a] = 17; cho[b] = 10; continue; } /* ㅄ → ㅂ+ㅆ */
+      cho[b] = JONG_TO_CHO[jong[a]];
+      jong[a] = 0;
+      continue;
+    }
+
+    /* ── B 초성 ㅎ ── */
+    if (cb === 18) {
+      if (jb === 20 && (jong[a] === 7 || jong[a] === 25)) {  /* 구개음화: 굳히다, 묻히다 */
+        cho[b] = 14; jong[a] = 0; continue;
+      }
+      if (jong[a] === 9) { jong[a] = 8; cho[b] = 15; continue; }
+      if (jong[a] === 11) { jong[a] = 8; cho[b] = 17; continue; }
+      if (jong[a] === 13) { jong[a] = 8; cho[b] = 16; continue; }
+      if (jong[a] === 22 || jong[a] === 23) { cho[b] = 14; jong[a] = 0; continue; }  /* ㅈ·ㅊ + ㅎ → ㅊ: 맞히다 → 마치다 */
+      if (ca === 'G') { cho[b] = 15; jong[a] = 0; continue; }
+      if (ca === 'D') { cho[b] = 16; jong[a] = 0; continue; }
+      if (ca === 'B') { cho[b] = 17; jong[a] = 0; continue; }
+      continue;
+    }
+
+    /* ── B 초성 ㄴ ── */
+    if (cb === 2) {
+      if (ca === 'FT') { jong[a] = 8; cho[b] = 5; continue; }        /* ㄾ + ㄴ → ㄹㄹ */
+      if (ca === 'R') { cho[b] = 5; continue; }                     /* ㄹ+ㄴ → ㄹㄹ */
+      if (ca === 'G' || ca === 'D' || ca === 'B' || ca === 'LG') { jong[a] = nasalize(ca); continue; }
+      if (jong[a] === 27) { jong[a] = 4; continue; }                /* ㅎ + ㄴ → ㄴ */
+      if (jong[a] === 6) { jong[a] = 4; continue; }
+      if (jong[a] === 15) { jong[a] = 8; cho[b] = 5; continue; }
+      continue;
+    }
+
+    /* ── B 초성 ㅁ ── */
+    if (cb === 6) {
+      if (ca === 'G' || ca === 'D' || ca === 'B' || ca === 'LG') { jong[a] = nasalize(ca); continue; }
+      if (jong[a] === 27) { jong[a] = 4; continue; }
+      if (jong[a] === 6) { jong[a] = 4; continue; }
+      continue;
+    }
+
+    /* ── B 초성 ㄹ ── */
+    if (cb === 5) {
+      if (ca === 'N') { jong[a] = 8; continue; }                    /* ㄴ+ㄹ → ㄹㄹ */
+      if (ca === 'G' || ca === 'D' || ca === 'B' || ca === 'LG') { jong[a] = nasalize(ca); cho[b] = 2; continue; }
+      if (ca === 'NG' || ca === 'M') { cho[b] = 2; continue; }
+      if (jong[a] === 6) { jong[a] = 8; continue; }
+      continue;
+    }
+
+    /* ── 그 밖의 자음(ㅎ 계열 격음화, 경음화 등) ── */
+    if (ca === 'H' || ca === 'NH' || ca === 'LH') {
+      var hj = ca === 'H' ? 0 : ca === 'NH' ? 4 : 8;
+      if (cb === 0) { cho[b] = 15; jong[a] = hj; continue; }       /* ㅎ + ㄱ → ㅋ */
+      if (cb === 3) { cho[b] = 16; jong[a] = hj; continue; }       /* ㅎ + ㄷ → ㅌ */
+      if (cb === 12) { cho[b] = 14; jong[a] = hj; continue; }      /* ㅎ + ㅈ → ㅊ */
+      if (cb === 9) { cho[b] = 10; jong[a] = hj; continue; }       /* ㅎ + ㅅ → ㅆ */
+      continue;
+    }
+    if (ca === 'FT') {
+      if (TENSIFIABLE_CHO[cb]) { jong[a] = 8; cho[b] = TENSIFIABLE_CHO[cb]; continue; }  /* 핥다 → 할따 */
+      continue;
+    }
+    var tens = TENSIFIABLE_CHO[cb];
+    if (tens) {
+      if (ca === 'G' || ca === 'D') { cho[b] = tens; continue; }
+      if (ca === 'LG') {
+        if (cb === 0) { jong[a] = 8; cho[b] = 1; }                   /* 읽고 → 일꼬 */
+        else { jong[a] = 1; cho[b] = tens; }
+        continue;
+      }
+      if (ca === 'B') {
+        if (jong[a] === 11 && !isBap(a)) { jong[a] = 8; cho[b] = tens; }  /* 넓다 → 널따 */
+        else if (jong[a] === 13) { jong[a] = 8; cho[b] = tens; }          /* 핥다 → 할따 */
+        else if (isBap(a)) { jong[a] = 17; cho[b] = tens; }               /* 밟다 → 밥따 */
+        else { cho[b] = tens; }
+        continue;
+      }
+      if (ca === 'N' || ca === 'M') {
+        if (ENDINGS[tb] && b === n - 1) { cho[b] = tens; }           /* 안고 → 안꼬 (어절 끝 어미일 때만: 천지에 → 천지에) */
+        continue;
+      }
+      continue;
+    }
+  }
+
+  /* 종성 대표음 정리 */
+  var out = '';
+  for (var s = 0; s < n; s++) {
+    var j = jong[s];
+    if (j !== 0) {
+      if (ch[s] === '밟' && j === 11) j = 17;
+      else j = JONG_REP[j] || j;
+      jong[s] = j;
+    }
+    out += composeHangul(cho[s], jung[s], jong[s]);
+  }
+  return out;
+}
+
+/**
+ * 표준발음 변환: 한글 음절만 규칙 변환(같은 길이 유지), 문장부호·공백·숫자 등은 그대로.
+ * 공백·문장부호를 넘는 변환은 하지 않는다.
+ */
+function pronounce(text) {
+  if (text == null) return '';
+  var str = String(text);
+  var out = '';
+  var word = '';
+  for (var i = 0; i < str.length; i++) {
+    var ch = str[i];
+    if (isHangulChar(ch)) {
+      word += ch;
+    } else {
+      if (word) { out += pronounceWord(word); word = ''; }
+      out += ch;
+    }
+  }
+  if (word) out += pronounceWord(word);
+  return out;
+}
+
+function syllableCount(text) {
+  if (!text) return 0;
+  var s = String(text), n = 0;
+  for (var i = 0; i < s.length; i++) if (isHangulChar(s[i])) n++;
+  return n;
+}
+
+/* ── 문자열·저장 헬퍼 ── */
+function escapeHtml(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+var KEYS = {
+  manuscripts: 'hs_recite_manuscripts_v1',
+  records: 'hs_recite_records_v1',
+  settings: 'hs_recite_settings_v1',
+  quiz: 'hs_recite_quiz_v1'
+};
+
+function readStore(storage, key, fallback) {
+  var raw = null;
+  try { raw = storage.getItem(key); } catch (e) { return { value: fallback, broken: false }; }
+  if (raw == null) return { value: fallback, broken: false };
+  var parsed;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (e) {
+    parsed = undefined;
+  }
+  var typeOk;
+  if (parsed === undefined) typeOk = false;
+  else if (Array.isArray(fallback)) typeOk = Array.isArray(parsed);
+  else if (fallback && typeof fallback === 'object') typeOk = parsed !== null && typeof parsed === 'object' && !Array.isArray(parsed);
+  else typeOk = typeof parsed === typeof fallback;
+  if (!typeOk) {
+    try {
+      storage.setItem(key + '.broken', raw);
+      storage.removeItem(key);
+    } catch (e2) { /* 저장 실패는 무시 */ }
+    return { value: fallback, broken: true };
+  }
+  return { value: parsed, broken: false };
+}
+
+function saveStore(storage, key, value) {
+  try {
+    storage.setItem(key, JSON.stringify(value));
+    return { ok: true };
+  } catch (e) {
+    return { ok: false, error: '브라우저 저장 공간이 부족하거나 저장이 허용되지 않았습니다.' };
+  }
+}
+
+function makeId() {
+  return 'ms-' + Date.now().toString(36) + '-' + Math.floor(Math.random() * 1e6).toString(36);
+}
+
+function addManuscript(list, item, max) {
+  var limit = max || 20;
+  var base = Array.isArray(list) ? list.slice() : [];
+  var input = item || {};
+  var now = input.updatedAt || input.createdAt || new Date().toISOString();
+  var body = String(input.body == null ? '' : input.body);
+  var title = String(input.title == null ? '' : input.title).trim();
+  if (!title) {
+    var firstLine = body.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean)[0] || '제목 없는 원고';
+    title = firstLine.slice(0, 20);
+  }
+  var entry = {
+    id: input.id || makeId(),
+    title: title.slice(0, 60),
+    body: body,
+    createdAt: input.createdAt || now,
+    updatedAt: now
+  };
+  /* 같은 id가 있으면 교체 */
+  var existing = -1;
+  for (var i = 0; i < base.length; i++) if (base[i] && base[i].id === entry.id) { existing = i; break; }
+  if (existing >= 0) {
+    entry.createdAt = base[existing].createdAt || entry.createdAt;
+    base[existing] = entry;
+  } else {
+    base.push(entry);
+  }
+  while (base.length > limit) {
+    var oldest = 0;
+    for (var k = 1; k < base.length; k++) {
+      var tk = base[k].updatedAt || base[k].createdAt || '';
+      var to = base[oldest].updatedAt || base[oldest].createdAt || '';
+      if (tk < to) oldest = k;
+    }
+    base.splice(oldest, 1);
+  }
+  return base;
+}
+
+function defaultState() {
+  return {
+    manuscripts: [],
+    records: {
+      totalSeconds: 0,
+      poems: {},
+      quiz: { total: 0, correct: 0, areas: {}, lastAt: null },
+      wrong: [],
+      practicedAt: [],
+      recital: {},
+      warmup: {}
+    },
+    settings: { fontsize: 'normal', cuts: false, marks: false, pron: false, tips: false, pace: 220, ttsRate: 0.95, lastPoemId: null, poemId: null },
+    quiz: { wrong: [], lastSession: null }
+  };
+}
+
+function exportBackup(state) {
+  var st = state || {};
+  return JSON.stringify({
+    app: 'hansol-recite', version: 1, exportedAt: new Date().toISOString(),
+    data: {
+      manuscripts: Array.isArray(st.manuscripts) ? st.manuscripts : [],
+      records: st.records && typeof st.records === 'object' ? st.records : defaultState().records,
+      settings: st.settings && typeof st.settings === 'object' ? st.settings : defaultState().settings
+    }
+  }, null, 1);
+}
+
+function importBackup(jsonString) {
+  var obj;
+  try { obj = JSON.parse(String(jsonString)); } catch (e) { return { ok: false, error: '백업 파일을 읽을 수 없습니다. JSON 형식이 올바르지 않습니다.' }; }
+  if (!obj || typeof obj !== 'object' || obj.app !== 'hansol-recite') return { ok: false, error: '한솔 연습실 백업 파일이 아닙니다.' };
+  if (obj.version !== 1) return { ok: false, error: '지원하지 않는 백업 버전입니다(' + String(obj.version) + ').' };
+  var d = obj.data;
+  if (!d || typeof d !== 'object') return { ok: false, error: '백업 내용이 비어 있습니다.' };
+  if (!Array.isArray(d.manuscripts)) return { ok: false, error: '원고 목록이 손상되었습니다.' };
+  var ms = [];
+  for (var i = 0; i < d.manuscripts.length; i++) {
+    var m = d.manuscripts[i];
+    if (!m || typeof m !== 'object' || typeof m.body !== 'string') return { ok: false, error: '원고 항목이 손상되었습니다.' };
+    ms.push({ id: String(m.id || makeId()), title: String(m.title || '제목 없음').slice(0, 60), body: m.body, createdAt: String(m.createdAt || new Date().toISOString()), updatedAt: String(m.updatedAt || m.createdAt || new Date().toISOString()) });
+  }
+  if (ms.length > 20) {
+    ms.sort(function (x, y) { return String(y.updatedAt).localeCompare(String(x.updatedAt)); });
+    ms = ms.slice(0, 20);
+  }
+  if (d.records !== undefined && (d.records === null || typeof d.records !== 'object' || Array.isArray(d.records))) return { ok: false, error: '연습 기록이 손상되었습니다.' };
+  if (d.settings !== undefined && (d.settings === null || typeof d.settings !== 'object' || Array.isArray(d.settings))) return { ok: false, error: '설정이 손상되었습니다.' };
+  var def = defaultState();
+  var rec = Object.assign({}, def.records, d.records || {});
+  if (!rec.quiz || typeof rec.quiz !== 'object') rec.quiz = def.records.quiz;
+  if (!Array.isArray(rec.wrong)) rec.wrong = [];
+  if (!rec.poems || typeof rec.poems !== 'object') rec.poems = {};
+  var set = Object.assign({}, def.settings, d.settings || {});
+  return { ok: true, data: { manuscripts: ms, records: rec, settings: set } };
+}
+
+/* 원고 본문 → 연·행 구조. 빈 줄 = 새 연. '/' '/' 표시는 그대로 둔다. */
+function textToStanzas(text) {
+  var lines = String(text == null ? '' : text).replace(/\r\n?/g, '\n').split('\n');
+  var stanzas = [];
+  var cur = [];
+  for (var i = 0; i < lines.length; i++) {
+    var t = lines[i].replace(/\s+$/g, '').replace(/^\s+/, '');
+    if (!t) {
+      if (cur.length) { stanzas.push(cur); cur = []; }
+    } else {
+      cur.push(t);
+    }
+  }
+  if (cur.length) stanzas.push(cur);
+  return stanzas;
+}
+
+function stripMarks(line) {
+  return String(line == null ? '' : line).replace(/\/{1,2}/g, '').replace(/ː/g, '').replace(/\*/g, '').replace(/\s+/g, ' ').trim();
+}
+function countCuts(line) {
+  var m = String(line).match(/\/+/g);
+  var short = 0, long = 0;
+  (m || []).forEach(function (x) { if (x.length >= 2) long++; else short++; });
+  return { short: short, long: long };
+}
+
+/* ── 퀴즈·기록 순수 로직 ── */
+function quizAreas() { return QUIZ; }
+function findQuestion(qid) {
+  for (var i = 0; i < QUIZ.length; i++) {
+    for (var j = 0; j < QUIZ[i].questions.length; j++) {
+      if (QUIZ[i].questions[j].id === qid) return { area: QUIZ[i], question: QUIZ[i].questions[j] };
+    }
+  }
+  return null;
+}
+/** 한 문항 채점 결과를 퀴즈 상태에 반영해 새 상태를 돌려준다(원본 불변). */
+function quizRecord(state, areaId, questionId, chosenIndex) {
+  var cur = state && typeof state === 'object' ? state : { total: 0, correct: 0, areas: {}, wrong: [], lastAt: null };
+  var next = {
+    total: (cur.total || 0) + 1,
+    correct: (cur.correct || 0) + 0,
+    areas: Object.assign({}, cur.areas || {}),
+    wrong: Array.isArray(cur.wrong) ? cur.wrong.slice() : [],
+    lastAt: cur.lastAt || null
+  };
+  var found = findQuestion(questionId);
+  var ok = !!found && found.question.answer === chosenIndex;
+  if (ok) next.correct += 1;
+  var a = next.areas[areaId] || { total: 0, correct: 0 };
+  next.areas[areaId] = { total: (a.total || 0) + 1, correct: (a.correct || 0) + (ok ? 1 : 0) };
+  if (ok) next.wrong = next.wrong.filter(function (w) { return w !== questionId; });
+  else if (next.wrong.indexOf(questionId) === -1) next.wrong.push(questionId);
+  return next;
+}
+function wrongQuestionIds(state) {
+  return state && Array.isArray(state.wrong) ? state.wrong.slice() : [];
+}
+function quizRate(state) {
+  if (!state || !state.total) return 0;
+  return Math.round((state.correct / state.total) * 100);
+}
+function areaRate(area) {
+  var st = area && area.stats ? area.stats : area;
+  if (!st || !st.total) return 0;
+  return Math.round((st.correct / st.total) * 100);
+}
+
+/* ── 공개 API ── */
+HS.POEMS = POEMS;
+HS.QUIZ = QUIZ;
+HS.CHECKS = RECITAL_CHECKS;
+HS.WARMUP_CHECKS = WARMUP_CHECKS;
+HS.TONGUE_TWISTERS = TONGUE_TWISTERS;
+HS.LONG_VOWELS = LONG_VOWELS;
+HS.KEYS = KEYS;
+HS.LEXICON = LEXICON;
+HS.pronounce = pronounce;
+HS.syllableCount = syllableCount;
+HS.decomposeHangul = decomposeHangul;
+HS.composeHangul = composeHangul;
+HS.escapeHtml = escapeHtml;
+HS.readStore = readStore;
+HS.saveStore = saveStore;
+HS.addManuscript = addManuscript;
+HS.makeId = makeId;
+HS.defaultState = defaultState;
+HS.exportBackup = exportBackup;
+HS.importBackup = importBackup;
+HS.textToStanzas = textToStanzas;
+HS.stripMarks = stripMarks;
+HS.countCuts = countCuts;
+HS.quizAreas = quizAreas;
+HS.findQuestion = findQuestion;
+HS.quizRecord = quizRecord;
+HS.wrongQuestionIds = wrongQuestionIds;
+HS.quizRate = quizRate;
+HS.areaRate = areaRate;
+HS.poemById = function (id) { for (var i = 0; i < POEMS.length; i++) if (POEMS[i].id === id) return POEMS[i]; return null; };
+HS.getPoemLineCount = function (p) { return (p.stanzas || []).reduce(function (a, s) { return a + s.length; }, 0); };
+HS.estimateSeconds = function (text, pace) { var spm = pace || 220; return Math.round((syllableCount(text) / spm) * 60); };
+HS.fmtTime = function (sec) { var s = Math.max(0, Math.round(sec)); var m = Math.floor(s / 60); var r = s % 60; return m + ':' + (r < 10 ? '0' : '') + r; };
+globalThis.HS = HS;
+
+})();
+
+</script>
+<script id="hs-app">
+/* 한솔 시낭송·표준발음 연습실 — 화면 연결(hs-app) */
+(function () {
+  'use strict';
+  var HS = globalThis.HS;
+  var doc = document;
+  var storage = null;
+  try { storage = window.localStorage; } catch (e) { storage = null; }
+
+  function $(sel, root) { return (root || doc).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || doc).querySelectorAll(sel)); }
+  function tid(name) { return doc.querySelector('[data-testid="' + name + '"]'); }
+  function make(tag, cls, text) {
+    var n = doc.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function clear(node) { while (node && node.firstChild) node.removeChild(node.firstChild); }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function todayStamp(d) { d = d || new Date(); return '' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()); }
+  function fmtDate(iso) { if (!iso) return ''; var d = new Date(iso); if (isNaN(d)) return ''; return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()); }
+  function fmtDur(sec) {
+    sec = Math.max(0, Math.round(sec || 0));
+    if (sec < 60) return sec + '초';
+    var m = Math.floor(sec / 60), s = sec % 60;
+    if (m < 60) return m + '분' + (s ? ' ' + s + '초' : '');
+    return Math.floor(m / 60) + '시간 ' + (m % 60) + '분';
+  }
+  var reduceMotion = false;
+  try { reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+
+  /* ── 상태 ── */
+  var DEF = HS.defaultState();
+  var state = { settings: DEF.settings, records: DEF.records, quiz: { wrong: [], lastSession: null }, manuscripts: [] };
+  var brokenKeys = [];
+  function loadAll() {
+    if (!storage) return;
+    var r1 = HS.readStore(storage, HS.KEYS.settings, DEF.settings);
+    var r2 = HS.readStore(storage, HS.KEYS.records, DEF.records);
+    var r3 = HS.readStore(storage, HS.KEYS.quiz, { wrong: [], lastSession: null });
+    var r4 = HS.readStore(storage, HS.KEYS.manuscripts, []);
+    state.settings = Object.assign({}, JSON.parse(JSON.stringify(DEF.settings)), r1.value || {});
+    state.records = Object.assign({}, JSON.parse(JSON.stringify(DEF.records)), r2.value || {});
+    if (!state.records.quiz || typeof state.records.quiz !== 'object') state.records.quiz = DEF.records.quiz;
+    if (!state.records.quiz.areas || typeof state.records.quiz.areas !== 'object') state.records.quiz.areas = {};
+    if (!state.records.poems || typeof state.records.poems !== 'object') state.records.poems = {};
+    if (typeof state.records.totalSeconds !== 'number' || !isFinite(state.records.totalSeconds)) state.records.totalSeconds = 0;
+    if (!state.records.warmup || typeof state.records.warmup !== 'object') state.records.warmup = {};
+    if (!state.records.recital || typeof state.records.recital !== 'object') state.records.recital = {};
+    state.quiz = Object.assign({ wrong: [], lastSession: null }, r3.value || {});
+    if (!Array.isArray(state.quiz.wrong)) state.quiz.wrong = [];
+    state.records.quiz.wrong = state.quiz.wrong.slice();
+    state.manuscripts = Array.isArray(r4.value) ? r4.value : [];
+    if (r1.broken) brokenKeys.push(HS.KEYS.settings);
+    if (r2.broken) brokenKeys.push(HS.KEYS.records);
+    if (r3.broken) brokenKeys.push(HS.KEYS.quiz);
+    if (r4.broken) brokenKeys.push(HS.KEYS.manuscripts);
+  }
+  function saveSettings() { if (storage) HS.saveStore(storage, HS.KEYS.settings, state.settings); }
+  function saveRecords() { state.records.quiz.wrong = state.quiz.wrong.slice(); if (storage) HS.saveStore(storage, HS.KEYS.records, state.records); }
+  function saveQuiz() { state.records.quiz.wrong = state.quiz.wrong.slice(); if (storage) { HS.saveStore(storage, HS.KEYS.records, state.records); HS.saveStore(storage, HS.KEYS.quiz, state.quiz); } }
+  function saveManuscripts() { if (storage) HS.saveStore(storage, HS.KEYS.manuscripts, state.manuscripts); }
+
+  /* ── 보기 상태 ── */
+  var view = { kind: 'poem', poemId: null, msId: null };
+  var currentLines = [];   /* 표시 중인 기본 행 문자열(표시 기호 제거) */
+  var currentLineEls = [];
+  var currentLineIdx = -1;
+
+  function currentPoem() { return view.kind === 'poem' ? HS.poemById(view.poemId) : null; }
+  function currentMs() { for (var i = 0; i < state.manuscripts.length; i++) if (state.manuscripts[i].id === view.msId) return state.manuscripts[i]; return null; }
+  function currentStanzas() {
+    if (view.kind === 'poem') { var p = currentPoem(); return p ? p.stanzas : []; }
+    var m = currentMs(); return m ? HS.textToStanzas(m.body) : [];
+  }
+  function currentTitle() {
+    if (view.kind === 'poem') { var p = currentPoem(); return p ? p.title : ''; }
+    var m = currentMs(); return m ? m.title : '';
+  }
+  function currentKey() { return view.kind === 'poem' ? view.poemId : ('user:' + view.msId); }
+  function currentPlainLines() { return currentStanzas().reduce(function (a, s) { return a.concat(s.map(function (l) { return HS.stripMarks(l); })); }, []); }
+
+  /* ── 탭 ── */
+  var TABS = ['practice', 'drill', 'warmup', 'records'];
+  function setTab(name) {
+    TABS.forEach(function (t) {
+      var panel = doc.getElementById('panel-' + t);
+      var tab = tid('tab-' + t);
+      var on = t === name;
+      if (panel) panel.hidden = !on;
+      if (tab) tab.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (name === 'records') renderRecords();
+    if (name === 'drill') { renderDrillAreas(); renderWrongList(); }
+    if (name === 'warmup') { renderWarmupChecklist(); }
+    if (name === 'practice') updateEstimate();
+  }
+  TABS.forEach(function (t) {
+    var tab = tid('tab-' + t);
+    if (tab) tab.addEventListener('click', function () { setTab(t); });
+    tab && tab.addEventListener('keydown', function (ev) {
+      var i = TABS.indexOf(t);
+      if (ev.key === 'ArrowRight') { setTab(TABS[(i + 1) % TABS.length]); tid('tab-' + TABS[(i + 1) % TABS.length]).focus(); }
+      if (ev.key === 'ArrowLeft') { setTab(TABS[(i + 3) % TABS.length]); tid('tab-' + TABS[(i + 3) % TABS.length]).focus(); }
+    });
+  });
+
+  /* ── 글자 크기 ── */
+  function applyFontsize(v) {
+    if (['normal', 'large', 'xlarge'].indexOf(v) === -1) v = 'normal';
+    doc.documentElement.setAttribute('data-fontsize', v);
+    ['normal', 'large', 'xlarge'].forEach(function (k) {
+      var b = tid('font-' + k);
+      if (b) b.setAttribute('aria-pressed', k === v ? 'true' : 'false');
+    });
+  }
+  ['normal', 'large', 'xlarge'].forEach(function (k) {
+    var b = tid('font-' + k);
+    if (b) b.addEventListener('click', function () { state.settings.fontsize = k; applyFontsize(k); saveSettings(); });
+  });
+
+  /* ── 시 목록 ── */
+  function renderPoemList() {
+    var list = tid('poem-list');
+    clear(list);
+    HS.POEMS.forEach(function (p) {
+      var card = make('button', 'poem-card');
+      card.type = 'button';
+      card.setAttribute('data-testid', 'poem-card');
+      card.setAttribute('data-poem-id', p.id);
+      if (view.kind === 'poem' && view.poemId === p.id) card.setAttribute('aria-current', 'true'); else card.setAttribute('aria-current', 'false');
+      card.appendChild(make('span', 'pc-title', p.title));
+      card.appendChild(make('span', 'pc-meta', p.poet + ' (' + p.born + '–' + p.died + ') · ' + p.year));
+      var tags = make('span', 'pc-tags');
+      tags.appendChild(make('span', 'pc-tag pd', '퍼블릭 도메인'));
+      tags.appendChild(make('span', 'pc-tag diff', '난이도 ' + p.difficulty));
+      tags.appendChild(make('span', 'pc-tag', '권장 ' + HS.fmtTime(p.recSec)));
+      var rec = state.records.poems[p.id];
+      if (rec && rec.count) tags.appendChild(make('span', 'pc-tag', '연습 ' + rec.count + '회'));
+      card.appendChild(tags);
+      card.addEventListener('click', function () { selectPoem(p.id); });
+      list.appendChild(card);
+    });
+    renderQuickList();
+  }
+  function renderQuickList() {
+    var box = tid('myListQuick');
+    if (!box) return;
+    clear(box);
+    if (!state.manuscripts.length) { box.appendChild(make('p', 'aside-note', '아직 저장한 내 원고가 없습니다. 위 단추로 시나 원고를 붙여넣어 보세요.')); return; }
+    state.manuscripts.slice().sort(function (a, b) { return String(b.updatedAt).localeCompare(String(a.updatedAt)); }).forEach(function (m) {
+      var b = make('button', 'poem-card');
+      b.type = 'button';
+      b.setAttribute('data-testid', 'ms-quick-card');
+      b.setAttribute('data-ms-id', m.id);
+      if (view.kind === 'user' && view.msId === m.id) b.setAttribute('aria-current', 'true'); else b.setAttribute('aria-current', 'false');
+      b.appendChild(make('span', 'pc-title', m.title));
+      b.appendChild(make('span', 'pc-meta', '내 원고 · ' + HS.getPoemLineCount({ stanzas: HS.textToStanzas(m.body) }) + '행 · ' + fmtDate(m.updatedAt)));
+      b.addEventListener('click', function () { selectManuscript(m.id); });
+      box.appendChild(b);
+    });
+  }
+  function selectPoem(id) {
+    view = { kind: 'poem', poemId: id, msId: null };
+    state.settings.lastPoemId = id;
+    saveSettings();
+    renderPoemList();
+    renderStage();
+    resetTimer();
+    updateEstimate();
+    scrollStageIntoView();
+  }
+  function selectManuscript(id) {
+    if (!currentMs() || currentMs().id !== id) { view = { kind: 'user', poemId: null, msId: id }; }
+    else view = { kind: 'user', poemId: null, msId: id };
+    renderPoemList();
+    renderStage();
+    resetTimer();
+    updateEstimate();
+    closeModal();
+    scrollStageIntoView();
+  }
+  function scrollStageIntoView() {
+    var t = tid('stage');
+    if (t && t.scrollIntoView) { try { t.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); } catch (e) { t.scrollIntoView(); } }
+  }
+
+  /* ── 표시본 파서 ── */
+  function parseAnnotated(src) {
+    var chars = '', cuts = [], longs = {}, emphRun = false, emph = {};
+    for (var i = 0; i < src.length; i++) {
+      var ch = src[i];
+      if (ch === '/') {
+        if (src[i + 1] === '/') { cuts.push({ after: chars.length - 1, kind: 'long' }); i++; }
+        else cuts.push({ after: chars.length - 1, kind: 'short' });
+      } else if (ch === 'ː') {
+        longs[chars.length - 1] = true;
+      } else if (ch === '*') {
+        emphRun = !emphRun;
+      } else {
+        if (emphRun) emph[chars.length] = true;
+        chars += ch;
+      }
+    }
+    return { chars: chars, cuts: cuts, longs: longs, emph: emph };
+  }
+
+  function renderLine(lineIdx, baseLine, opts) {
+    var p = make('p', 'pline');
+    p.setAttribute('data-line', String(lineIdx));
+    p.tabIndex = 0;
+    p.setAttribute('role', 'button');
+    p.setAttribute('aria-label', (lineIdx + 1) + '번째 행 — 눌러서 듣기 시작 위치로 정하기');
+    var parsed = null;
+    if (opts.src && HS.stripMarks(opts.src) === baseLine.replace(/\s+/g, ' ').trim()) parsed = parseAnnotated(opts.src);
+    var ptext = make('span', 'ptext');
+    var text = parsed ? parsed.chars : baseLine;
+    var run = null, runEmph = false;
+    function addChar(c, idx) {
+      var isEmph = parsed && parsed.emph[idx];
+      if (isEmph) {
+        if (!runEmph) { run = make('span', 'emph'); ptext.appendChild(run); runEmph = true; }
+        run.textContent += c;
+      } else {
+        if (runEmph) { runEmph = false; run = null; }
+        ptext.appendChild(doc.createTextNode(c));
+      }
+    }
+    for (var i = 0; i < text.length; i++) {
+      addChar(text[i], i);
+      if (parsed) {
+        if (parsed.longs[i]) { var lm = make('span', 'longmark', 'ː'); ptext.appendChild(lm); runEmph = false; run = null; }
+        for (var k = 0; k < parsed.cuts.length; k++) {
+          if (parsed.cuts[k].after === i) {
+            var cm = make('span', 'cut' + (parsed.cuts[k].kind === 'long' ? ' long' : ''), parsed.cuts[k].kind === 'long' ? '//' : '/');
+            ptext.appendChild(cm); runEmph = false; run = null;
+          }
+        }
+      }
+    }
+    p.appendChild(ptext);
+    if (opts.pronOn) {
+      var pr = HS.pronounce(baseLine);
+      if (pr !== baseLine) {
+        var pp = make('span', 'ppron', '[' + pr + ']');
+        p.appendChild(pp);
+      }
+    }
+    p.addEventListener('click', function () { setSpeakStart(lineIdx); });
+    p.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); setSpeakStart(lineIdx); } });
+    return p;
+  }
+
+  function renderStage() {
+    var stage = tid('stage');
+    var titleEl = tid('poem-title'), metaEl = tid('poem-meta'), themeEl = doc.getElementById('poemTheme'), badge = tid('pd-badge');
+    var tipsCard = tid('tips-card');
+    clear(stage); currentLineEls = []; currentLines = currentPlainLines(); currentLineIdx = -1;
+    var s = state.settings;
+    var stanzas = currentStanzas();
+    if (view.kind === 'poem') {
+      var p = currentPoem();
+      if (!p) { stage.appendChild(make('p', 'stage-empty', '시를 골라 주세요.')); return; }
+      titleEl.textContent = p.title;
+      metaEl.textContent = p.poet + ' (' + p.born + '–' + p.died + ') · ' + p.year + ' · ' + p.source;
+      themeEl.textContent = '주제 — ' + p.theme + ' · 난이도 ' + p.difficulty + ' · 권장 낭송 ' + HS.fmtTime(p.recSec);
+      badge.hidden = false; badge.textContent = p.pdNote || '퍼블릭 도메인';
+      stage.classList.remove('is-user');
+    } else {
+      var m = currentMs();
+      if (!m) { stage.appendChild(make('p', 'stage-empty', '원고를 골라 주세요.')); return; }
+      titleEl.textContent = m.title;
+      metaEl.textContent = '내 원고 · 이 기기 브라우저에만 저장 · 서버로 보내지 않습니다';
+      themeEl.textContent = '줄 수 ' + currentLines.length + '행 · 붙여넣은 원고를 줄·연 그대로 연습합니다. 본문에 /(짧은 쉼) //(긴 쉼)을 넣고 저장하면 끊어읽기 표시가 됩니다.';
+      badge.hidden = true;
+      stage.classList.add('is-user');
+    }
+    var lineIdx = 0;
+    stanzas.forEach(function (st, si) {
+      var sec = make('div', 'stanza');
+      st.forEach(function (line, li) {
+        var base = HS.stripMarks(line).replace(/\s+/g, ' ').trim();
+        var opts = { pronOn: !!s.pron };
+        if (view.kind === 'poem') {
+          var p = currentPoem();
+          if (s.marks && p.marks && p.marks[si] && p.marks[si][li]) opts.src = p.marks[si][li];
+          else if (s.cuts && p.cuts && p.cuts[si] && p.cuts[si][li]) opts.src = p.cuts[si][li];
+          if (s.marks && s.cuts && p.marks && p.cuts && p.marks[si] && p.marks[si][li] && p.cuts[si] && p.cuts[si][li]) {
+            /* 강조·장음 + 끊어읽기 모두 켜면: 글자 기준으로 합친다 */
+            var mm = parseAnnotated(p.marks[si][li]);
+            var cc = parseAnnotated(p.cuts[si][li]);
+            if (mm.chars === cc.chars) {
+              var merged = '';
+              for (var ci = 0; ci < mm.chars.length; ci++) {
+                var inE = !!mm.emph[ci];
+                merged += (inE ? '*' : '') + mm.chars[ci] + (inE ? '*' : '');
+                if (mm.longs[ci]) merged += 'ː';
+                cc.cuts.forEach(function (c) { if (c.after === ci) merged += (c.kind === 'long' ? '//' : '/'); });
+              }
+              opts.src = merged;
+            }
+          }
+        } else {
+          if (s.cuts && /\/{1,2}/.test(line)) opts.src = line;
+        }
+        var el = renderLine(lineIdx, base, opts);
+        currentLineEls.push(el);
+        sec.appendChild(el);
+        lineIdx++;
+      });
+      stage.appendChild(sec);
+    });
+    /* 팁 카드 */
+    if (view.kind === 'poem' && s.tips) {
+      var p2 = currentPoem();
+      clear(tipsCard); tipsCard.hidden = false;
+      tipsCard.appendChild(make('h3', null, '감정·호흡 팁 — ' + p2.title));
+      [['도입', p2.tips.intro], ['전개', p2.tips.develop], ['절정', p2.tips.climax], ['여운', p2.tips.echo], ['호흡', p2.tips.breath]].forEach(function (kv) {
+        var row = make('div', 'tip-row');
+        row.appendChild(make('span', 'tip-k', kv[0]));
+        row.appendChild(make('span', null, kv[1]));
+        tipsCard.appendChild(row);
+      });
+    } else { tipsCard.hidden = true; clear(tipsCard); }
+    applyTogglesUI();
+    updateEstimate();
+  }
+
+  function applyTogglesUI() {
+    [['tg-cuts', 'cuts'], ['tg-marks', 'marks'], ['tg-pron', 'pron'], ['tg-tips', 'tips']].forEach(function (kv) {
+      var b = tid(kv[0]);
+      if (b) b.setAttribute('aria-pressed', state.settings[kv[1]] ? 'true' : 'false');
+    });
+  }
+  [['tg-cuts', 'cuts'], ['tg-marks', 'marks'], ['tg-pron', 'pron'], ['tg-tips', 'tips']].forEach(function (kv) {
+    var b = tid(kv[0]);
+    if (b) b.addEventListener('click', function () {
+      state.settings[kv[1]] = !state.settings[kv[1]];
+      saveSettings();
+      renderStage();
+    });
+  });
+
+  /* ── 예상 시간 ── */
+  function getPace() { var v = parseInt(state.settings.pace, 10); return v === 180 || v === 260 ? v : 220; }
+  function updateEstimate() {
+    var el = doc.getElementById('estTime');
+    if (!el) return;
+    var text = currentLines.join(' ');
+    var n = HS.syllableCount(text);
+    var pace = getPace();
+    var est = HS.estimateSeconds(text, pace);
+    var extra = '';
+    if (view.kind === 'poem') {
+      var p = currentPoem();
+      if (p && p.recSec) extra = ' · 권장 ' + HS.fmtTime(p.recSec) + (est <= p.recSec * 1.25 ? ' ✓' : ' 보다 빠름');
+    }
+    el.textContent = '음절 ' + n + '개 · 예상 ' + HS.fmtTime(est) + ' (분당 ' + pace + '음절)' + extra;
+    var ps = tid('pace-select'); if (ps) ps.value = String(pace);
+    var tr = tid('tts-rate'); if (tr) tr.value = String(state.settings.ttsRate);
+  }
+  var paceSel = tid('pace-select');
+  if (paceSel) {
+    paceSel.addEventListener('change', function () { state.settings.pace = parseInt(paceSel.value, 10) || 220; saveSettings(); updateEstimate(); });
+    paceSel.value = String(getPace());
+  }
+
+  /* ── 타이머 ── */
+  var timer = { phase: 'idle', elapsed: 0, target: 0, countdown: 0, startAt: 0, iv: null, acc: 0, lastLine: -1 };
+  function timerUI() {
+    var disp = tid('timer-display'), bar = doc.getElementById('paceBar'), hint = doc.getElementById('timerHint');
+    if (timer.phase === 'idle') { disp.textContent = '0:00'; bar.style.width = '0%'; hint.textContent = '3초 준비 카운트 뒤 시작됩니다.'; }
+    else if (timer.phase === 'count') { disp.textContent = String(timer.countdown); hint.textContent = '숨을 고르세요…'; }
+    else if (timer.phase === 'run') {
+      disp.textContent = HS.fmtTime(timer.elapsed) + ' / ' + HS.fmtTime(timer.target);
+      var pct = timer.target > 0 ? Math.min(100, (timer.elapsed / timer.target) * 100) : 0;
+      bar.style.width = pct.toFixed(1) + '%';
+      hint.textContent = pct < 100 ? '진행 ' + Math.round(pct) + '%' : '권장 시간을 넘었습니다 · 호흡을 정리하세요';
+    } else if (timer.phase === 'done') {
+      disp.textContent = '완료 · ' + HS.fmtTime(timer.elapsed);
+      bar.style.width = '100%'; hint.textContent = '낭송을 마쳤습니다. 수고하셨어요!';
+    }
+  }
+  function highlightLine(idx) {
+    if (idx === currentLineIdx) return;
+    currentLineIdx = idx;
+    currentLineEls.forEach(function (el, i) { el.classList.toggle('is-current', i === idx); });
+    var el = currentLineEls[idx];
+    if (el && el.scrollIntoView && idx >= 0) { try { el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' }); } catch (e) {} }
+  }
+  function lineIndexAtFraction(frac) {
+    var total = 0, cum = [];
+    currentLines.forEach(function (l) { var n = Math.max(1, HS.syllableCount(l)); total += n; cum.push(total); });
+    if (!total) return -1;
+    var tgt = total * frac;
+    for (var i = 0; i < cum.length; i++) if (tgt <= cum[i]) return i;
+    return cum.length - 1;
+  }
+  function recordPractice(seconds) {
+    if (!seconds || seconds < 1) return;
+    var key = currentKey();
+    if (!key) return;
+    state.records.totalSeconds = (state.records.totalSeconds || 0) + seconds;
+    var rec = state.records.poems[key] || { title: currentTitle(), count: 0, seconds: 0, lastAt: null };
+    rec.title = currentTitle();
+    rec.count = (rec.count || 0) + 1;
+    rec.seconds = (rec.seconds || 0) + seconds;
+    rec.lastAt = new Date().toISOString();
+    state.records.poems[key] = rec;
+    if (state.records.practicedAt && state.records.practicedAt.length > 199) state.records.practicedAt = state.records.practicedAt.slice(-99);
+    saveRecords();
+  }
+  function startCountdown() {
+    resetTimer(true);
+    var text = currentLines.join(' ');
+    if (!text) return;
+    timer.target = Math.max(3, HS.estimateSeconds(text, getPace()));
+    timer.phase = 'count'; timer.countdown = 3; timer.acc = 0; timer.elapsed = 0; timer.lastLine = -1;
+    timerUI();
+    timer.iv = setInterval(function () {
+      if (timer.phase === 'count') {
+        timer.countdown -= 1;
+        if (timer.countdown <= 0) {
+          timer.phase = 'run'; timer.startAt = Date.now(); timer.elapsed = 0;
+        }
+        timerUI();
+      } else if (timer.phase === 'run') {
+        timer.elapsed = (Date.now() - timer.startAt) / 1000;
+        timer.acc = timer.elapsed;
+        var frac = timer.target > 0 ? Math.min(0.999, timer.elapsed / timer.target) : 0;
+        highlightLine(lineIndexAtFraction(frac));
+        timerUI();
+        if (timer.elapsed >= timer.target) {
+          timer.phase = 'done';
+          clearInterval(timer.iv); timer.iv = null;
+          highlightLine(currentLineEls.length - 1);
+          timerUI();
+          recordPractice(Math.round(timer.elapsed));
+        }
+      }
+    }, 200);
+    var btn = tid('btn-timer'); if (btn) btn.textContent = '낭송 중… (정지)';
+  }
+  function stopTimer(save) {
+    if (timer.iv) { clearInterval(timer.iv); timer.iv = null; }
+    if (save && timer.acc >= 1) recordPractice(Math.round(timer.acc));
+    timer.acc = 0;
+  }
+  function resetTimer(keepBtn) {
+    stopTimer(true);
+    timer.phase = 'idle'; timer.elapsed = 0; timer.countdown = 0; timer.lastLine = -1;
+    highlightLine(-1);
+    timerUI();
+    if (!keepBtn) { var btn = tid('btn-timer'); if (btn) btn.textContent = '3초 준비 후 시작'; }
+  }
+  var btnTimer = tid('btn-timer');
+  if (btnTimer) btnTimer.addEventListener('click', function () {
+    if (timer.phase === 'idle' || timer.phase === 'done') { startCountdown(); }
+    else { stopTimer(true); timer.phase = 'idle'; timerUI(); btnTimer.textContent = '3초 준비 후 시작'; }
+  });
+  var btnTimerReset = tid('btn-timer-reset');
+  if (btnTimerReset) btnTimerReset.addEventListener('click', function () { resetTimer(false); });
+
+  /* ── 표준발음 참고 듣기 (SpeechSynthesis) ── */
+  var tts = { speaking: false, utter: null };
+  var ttsStatusEl = doc.getElementById('ttsStatus');
+  var ttsNote = '참고용 TTS입니다 — 억양·장단음을 정확히 재현하지 못할 수 있어요.';
+  function setTtsStatus(msg) { if (ttsStatusEl) ttsStatusEl.textContent = msg; }
+  function ttsSupported() { return typeof window.speechSynthesis !== 'undefined' && typeof window.SpeechSynthesisUtterance !== 'undefined'; }
+  function findKoVoice() {
+    try {
+      var vs = window.speechSynthesis.getVoices() || [];
+      for (var i = 0; i < vs.length; i++) if (/^ko([-_]|$)/i.test(vs[i].lang || '')) return vs[i];
+    } catch (e) {}
+    return null;
+  }
+  function speakFromLine(start) {
+    if (!ttsSupported()) { setTtsStatus('이 브라우저에서는 듣기(TTS) 기능을 지원하지 않습니다. 크롬·사파리·엣지 최신 버전을 권해 드려요.'); return; }
+    if (tts.speaking) { try { window.speechSynthesis.cancel(); } catch (e) {} tts.speaking = false; var b = tid('btn-speak'); if (b) b.textContent = '▶ 표준발음 참고 듣기'; setTtsStatus(ttsNote); return; }
+    var lines = currentLines.slice(start >= 0 ? start : 0).filter(Boolean);
+    if (!lines.length) { setTtsStatus('읽을 시가 없습니다.'); return; }
+    var text = lines.join('. ').replace(/[.。]\s*\./g, '.');
+    var u = new window.SpeechSynthesisUtterance(text);
+    u.lang = 'ko-KR';
+    var v = findKoVoice();
+    if (v) u.voice = v;
+    var rate = parseFloat(state.settings.ttsRate) || 0.95;
+    u.rate = rate; u.pitch = 1;
+    var b2 = tid('btn-speak');
+    u.onend = function () { tts.speaking = false; if (b2) b2.textContent = '▶ 표준발음 참고 듣기'; setTtsStatus(v ? ttsNote : '한국어 음성이 없어 기본 음성으로 읽었습니다. ' + ttsNote); };
+    u.onerror = function () { tts.speaking = false; if (b2) b2.textContent = '▶ 표준발음 참고 듣기'; setTtsStatus('듣기가 중단되었거나 이 브라우저의 음성 엔진이 응답하지 않습니다.'); };
+    tts.speaking = true; tts.utter = u;
+    if (b2) b2.textContent = '■ 듣기 정지';
+    setTtsStatus((v ? '읽는 중… (' : '한국어 음성 없음 · 기본 음성으로 읽는 중… (') + rate + '×) ' + ttsNote);
+    try { window.speechSynthesis.cancel(); window.speechSynthesis.speak(u); } catch (e) { tts.speaking = false; setTtsStatus('듣기를 시작하지 못했습니다.'); }
+  }
+  function setSpeakStart(idx) { tts.startLine = idx; var el = doc.getElementById('speakStartNote'); if (el) el.textContent = (idx + 1) + '번째 행부터 듣기'; }
+  var btnSpeak = tid('btn-speak');
+  if (btnSpeak) btnSpeak.addEventListener('click', function () { speakFromLine(tts.startLine == null ? 0 : tts.startLine); });
+  var ttsRateSel = tid('tts-rate');
+  if (ttsRateSel) ttsRateSel.addEventListener('change', function () { state.settings.ttsRate = parseFloat(ttsRateSel.value) || 0.95; saveSettings(); });
+  if (!ttsSupported()) setTtsStatus('이 브라우저에서는 듣기(TTS) 기능을 지원하지 않습니다.');
+  else setTtsStatus(ttsNote);
+
+  /* ── 녹음 (MediaRecorder) ── */
+  var rec = { mr: null, stream: null, chunks: [], url: null, iv: null, ac: null, an: null, raf: null, startAt: 0, lastBlob: null };
+  var recStatusEl = tid('record-status');
+  var btnRecord = tid('btn-record');
+  var btnDownloadRec = tid('btn-download-recording');
+  var audioEl = tid('audio-playback');
+  var waveCanvas = doc.getElementById('waveCanvas');
+  function setRecStatus(msg, isRec) { if (recStatusEl) { recStatusEl.textContent = msg; recStatusEl.classList.toggle('is-rec', !!isRec); } }
+  function drawWave(bars) {
+    if (!waveCanvas || !waveCanvas.getContext) return;
+    var ctx = waveCanvas.getContext('2d');
+    var w = waveCanvas.width, h = waveCanvas.height;
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = '#f5eddd'; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#6d2b2d';
+    var n = bars.length, bw = w / n;
+    for (var i = 0; i < n; i++) {
+      var bh = Math.max(2, bars[i] * (h - 6));
+      ctx.fillRect(i * bw + 1, (h - bh) / 2, Math.max(1, bw - 2), bh);
+    }
+  }
+  function stopWave() { if (rec.raf) { cancelAnimationFrame(rec.raf); rec.raf = null; } }
+  function loopWave() {
+    if (!rec.an) { drawWave(pseudoBars()); if (rec.mr && rec.mr.state === 'recording') rec.raf = requestAnimationFrame(loopWave); return; }
+    var data = new Uint8Array(rec.an.fftSize);
+    rec.an.getByteTimeDomainData(data);
+    var n = 24, step = Math.floor(data.length / n), bars = [];
+    for (var i = 0; i < n; i++) {
+      var v = Math.abs(data[i * step] - 128) / 128;
+      bars.push(Math.min(1, v * 1.6 + 0.05));
+    }
+    drawWave(bars);
+    if (rec.mr && rec.mr.state === 'recording') rec.raf = requestAnimationFrame(loopWave);
+  }
+  function pseudoBars() { var a = []; for (var i = 0; i < 24; i++) a.push(0.15 + Math.abs(Math.sin((Date.now() / 180) + i * 0.6)) * 0.5); return a; }
+  function recSupported() { return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder); }
+  function stopRecording() {
+    if (rec.mr && rec.mr.state !== 'inactive') { try { rec.mr.stop(); } catch (e) {} }
+    stopWave();
+    if (rec.stream) { rec.stream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} }); rec.stream = null; }
+    if (rec.ac) { try { rec.ac.close(); } catch (e) {} rec.ac = null; rec.an = null; }
+    if (rec.iv) { clearInterval(rec.iv); rec.iv = null; }
+    if (btnRecord) btnRecord.textContent = '● 내 목소리 녹음';
+  }
+  function startRecording() {
+    if (!recSupported()) { setRecStatus('이 브라우저에서는 녹음을 지원하지 않습니다. 크롬·사파리·엣지 최신 버전에서 마이크를 허용해 주세요. 녹음 없이도 타이머 연습은 그대로 됩니다.'); return; }
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+      rec.stream = stream; rec.chunks = [];
+      var mime = '';
+      ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4'].forEach(function (m) { if (!mime && window.MediaRecorder.isTypeSupported && window.MediaRecorder.isTypeSupported(m)) mime = m; });
+      var mr;
+      try { mr = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream); } catch (e) { mr = new MediaRecorder(stream); }
+      rec.mr = mr;
+      mr.ondataavailable = function (ev) { if (ev.data && ev.data.size > 0) rec.chunks.push(ev.data); };
+      mr.onstop = function () {
+        var type = mr.mimeType || mime || 'audio/webm';
+        var blob = new Blob(rec.chunks, { type: type });
+        rec.lastBlob = blob;
+        if (rec.url) { try { URL.revokeObjectURL(rec.url); } catch (e) {} }
+        rec.url = URL.createObjectURL(blob);
+        if (audioEl) { audioEl.src = rec.url; audioEl.hidden = false; }
+        if (btnDownloadRec) btnDownloadRec.disabled = false;
+        var secs = Math.round((Date.now() - rec.startAt) / 1000);
+        setRecStatus('녹음 완료 (' + secs + '초) — 아래 재생 단추로 들어 보세요. 이 파일은 서버로 보내지 않고 브라우저 안에만 있습니다.');
+      };
+      mr.start(200);
+      rec.startAt = Date.now();
+      if (btnRecord) btnRecord.textContent = '■ 녹음 정지';
+      setRecStatus('녹음 중… 0:00 (마이크를 허용해 주셔서 감사합니다)', true);
+      rec.iv = setInterval(function () {
+        var s = Math.round((Date.now() - rec.startAt) / 1000);
+        setRecStatus('녹음 중… ' + HS.fmtTime(s) + ' (서버로 보내지 않습니다)', true);
+      }, 500);
+      try {
+        var AC = window.AudioContext || window.webkitAudioContext;
+        rec.ac = new AC(); var src = rec.ac.createMediaStreamSource(stream); rec.an = rec.ac.createAnalyser(); rec.an.fftSize = 256; src.connect(rec.an);
+      } catch (e) { rec.an = null; }
+      loopWave();
+    }).catch(function (err) {
+      var name = err && err.name ? err.name : '';
+      if (name === 'NotAllowedError' || name === 'SecurityError') setRecStatus('마이크 권한이 거부되었습니다. 주소창 옆 자물쇠(사이트 설정)에서 마이크를 “허용”으로 바꾼 뒤 다시 눌러 주세요.');
+      else if (name === 'NotFoundError') setRecStatus('마이크를 찾지 못했습니다. 기기에 마이크가 연결되어 있는지 확인해 주세요.');
+      else setRecStatus('녹음을 시작하지 못했습니다(' + (err && err.message ? err.message : '알 수 없는 오류') + '). 마이크 권한을 확인해 주세요.');
+    });
+  }
+  if (btnRecord) btnRecord.addEventListener('click', function () {
+    if (rec.mr && rec.mr.state === 'recording') stopRecording(); else startRecording();
+  });
+  if (btnDownloadRec) btnDownloadRec.addEventListener('click', function () {
+    if (!rec.url || !rec.lastBlob) return;
+    var ext = /mp4/.test(rec.lastBlob.type) ? 'mp4' : 'webm';
+    var d = new Date();
+    var a = doc.createElement('a');
+    a.href = rec.url; a.download = '한솔낭송연습_' + todayStamp(d) + '-' + pad2(d.getHours()) + pad2(d.getMinutes()) + '.' + ext;
+    doc.body.appendChild(a); a.click(); doc.body.removeChild(a);
+  });
+  window.addEventListener('pagehide', function () { try { stopRecording(); } catch (e) {} try { if (ttsSupported()) window.speechSynthesis.cancel(); } catch (e) {} });
+
+  /* ── 내 원고 모달 ── */
+  var modal = tid('manuscript-modal');
+  var lastFocus = null;
+  function openModal() {
+    lastFocus = doc.activeElement;
+    modal.hidden = false;
+    renderMsList();
+    var t = tid('ms-title'); if (t) try { t.focus(); } catch (e) {}
+  }
+  function closeModal() {
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    if (lastFocus && lastFocus.focus) try { lastFocus.focus(); } catch (e) {}
+  }
+  function msCount(ms) { return HS.getPoemLineCount({ stanzas: HS.textToStanzas(ms.body) }); }
+  function renderMsList() {
+    var box = tid('ms-list');
+    if (!box) return;
+    clear(box);
+    if (!state.manuscripts.length) { box.appendChild(make('p', 'empty-note', '아직 저장한 원고가 없습니다. 제목과 본문을 넣고 “저장하고 연습하기”를 눌러 주세요.')); return; }
+    state.manuscripts.slice().sort(function (a, b) { return String(b.updatedAt).localeCompare(String(a.updatedAt)); }).forEach(function (m) {
+      var item = make('div', 'ms-item');
+      var left = make('div');
+      left.appendChild(make('div', 'ms-t', m.title));
+      left.appendChild(make('div', 'ms-m', msCount(m) + '행 · ' + fmtDate(m.updatedAt) + ' · 이 기기에만 저장'));
+      item.appendChild(left);
+      var row = make('div', 'ms-btn-row');
+      var load = make('button', 'btn btn-line btn-sm', '불러오기');
+      load.type = 'button'; load.setAttribute('data-testid', 'ms-load'); load.setAttribute('data-ms-id', m.id);
+      load.addEventListener('click', function () { selectManuscript(m.id); });
+      var del = make('button', 'btn btn-line btn-sm', '삭제');
+      del.type = 'button'; del.setAttribute('data-testid', 'ms-delete'); del.setAttribute('data-ms-id', m.id);
+      del.addEventListener('click', function () {
+        state.manuscripts = state.manuscripts.filter(function (x) { return x.id !== m.id; });
+        saveManuscripts(); renderMsList(); renderPoemList();
+        if (view.kind === 'user' && view.msId === m.id) { view = { kind: 'poem', poemId: state.settings.lastPoemId || HS.POEMS[0].id, msId: null }; renderStage(); }
+        var st = doc.getElementById('msStatus'); if (st) st.textContent = '원고를 삭제했습니다.';
+      });
+      row.appendChild(load); row.appendChild(del);
+      item.appendChild(row);
+      box.appendChild(item);
+    });
+  }
+  var btnOpenMs = tid('btn-open-manuscript');
+  if (btnOpenMs) btnOpenMs.addEventListener('click', openModal);
+  var btnMsClose = tid('ms-close');
+  if (btnMsClose) btnMsClose.addEventListener('click', closeModal);
+  if (modal) modal.addEventListener('mousedown', function (ev) { if (ev.target === modal) closeModal(); });
+  doc.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && modal && !modal.hidden) closeModal(); });
+  var msSave = tid('ms-save');
+  if (msSave) msSave.addEventListener('click', function () {
+    var titleEl = tid('ms-title'), textEl = tid('ms-text'), st = doc.getElementById('msStatus');
+    var body = (textEl && textEl.value ? textEl.value : '').trim();
+    if (!body) { if (st) st.textContent = '본문이 비어 있습니다. 연습할 시나 원고를 붙여넣어 주세요.'; if (textEl) textEl.focus(); return; }
+    if (body.length > 20000) body = body.slice(0, 20000);
+    var before = state.manuscripts.length;
+    state.manuscripts = HS.addManuscript(state.manuscripts, { title: titleEl && titleEl.value ? titleEl.value : '', body: body }, 20);
+    saveManuscripts();
+    if (titleEl) titleEl.value = '';
+    if (textEl) textEl.value = '';
+    renderMsList(); renderPoemList();
+    if (st) st.textContent = '저장했습니다. 원고는 최대 20편까지 이 기기 브라우저에만 보관됩니다' + (before >= 20 ? ' (가장 오래된 원고 1편이 정리되었습니다).' : '.');
+  });
+
+  /* ── 표준발음법 드릴 ── */
+  var currentAreaId = null;
+  function areaStats(areaId) {
+    var a = state.records.quiz.areas[areaId] || { total: 0, correct: 0 };
+    return { total: a.total || 0, correct: a.correct || 0, rate: a.total ? Math.round((a.correct / a.total) * 100) : 0 };
+  }
+  function renderDrillAreas() {
+    var box = tid('drill-areas');
+    if (!box) return;
+    clear(box);
+    HS.QUIZ.forEach(function (a) {
+      var st = areaStats(a.id);
+      var b = make('button', 'area-card');
+      b.type = 'button';
+      b.setAttribute('data-testid', 'drill-area');
+      b.setAttribute('data-area-id', a.id);
+      if (currentAreaId === a.id) b.setAttribute('aria-current', 'true'); else b.setAttribute('aria-current', 'false');
+      b.appendChild(make('span', 'an', '영역 ' + a.no));
+      b.appendChild(make('span', 'at', a.name));
+      b.appendChild(make('span', 'ar', st.total ? '내 정답률 ' + st.rate + '% (' + st.correct + '/' + st.total + ')' : '아직 풀지 않았어요 · 5문항'));
+      var bar = make('span', 'abar'); var i = make('i'); i.style.width = st.rate + '%'; bar.appendChild(i); b.appendChild(bar);
+      b.addEventListener('click', function () { selectArea(a.id); });
+      box.appendChild(b);
+    });
+  }
+  function selectArea(id) {
+    var area = null;
+    for (var i = 0; i < HS.QUIZ.length; i++) if (HS.QUIZ[i].id === id) area = HS.QUIZ[i];
+    if (!area) return;
+    currentAreaId = id;
+    $all('[data-testid="drill-area"]').forEach(function (b) { b.setAttribute('aria-current', b.getAttribute('data-area-id') === id ? 'true' : 'false'); });
+    var detail = tid('drill-detail');
+    clear(detail);
+    detail.hidden = false;
+    detail.appendChild(make('p', 'eyebrow', '영역 ' + area.no + ' · 표준발음법'));
+    detail.appendChild(make('h3', null, area.name));
+    detail.appendChild(make('p', 'lead', area.summary));
+    var rules = make('ul', 'rule-list'); rules.classList.add('mt12');
+    area.rules.forEach(function (r) {
+      var li = make('li'); li.appendChild(make('b', null, r.title + ' — ')); li.appendChild(doc.createTextNode(r.body)); rules.appendChild(li);
+    });
+    detail.appendChild(rules);
+    detail.appendChild(make('h4', null, '예문 — 눌러서 듣기'));
+    var ex = doc.createElement('ul');
+    ex.className = 'ex-list';
+    ex.setAttribute('data-testid', 'drill-examples');
+    area.examples.forEach(function (e) {
+      var li = make('li');
+      var row = make('div', 'ex-row');
+      row.appendChild(make('span', 'ex-word', e.word));
+      row.appendChild(make('span', 'ex-pron', '[' + e.pron + ']'));
+      row.appendChild(make('span', 'ex-note', e.note || ''));
+      var say = make('button', 'btn-say', '▶ 듣기');
+      say.type = 'button';
+      say.addEventListener('click', function () { speakWord(e.word.replace(/\s*\(.*\)\s*/, '') + ' ' + e.pron.replace(/[\[\]\/]/g, ' ').trim()); });
+      row.appendChild(say);
+      li.appendChild(row); ex.appendChild(li);
+    });
+    detail.appendChild(ex);
+    var startBtn = doc.createElement('button');
+    startBtn.type = 'button';
+    startBtn.className = 'btn btn-gold mt12';
+    startBtn.id = 'drillStartQuiz';
+    startBtn.setAttribute('data-testid', 'drill-start-quiz');
+    startBtn.textContent = '이 영역 퀴즈 풀기 (' + area.questions.length + '문항)';
+    startBtn.addEventListener('click', function () { startQuiz(area.questions.map(function (q) { return q.id; }), area.name); });
+    detail.appendChild(startBtn);
+    if (detail.scrollIntoView) try { detail.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' }); } catch (e) {}
+  }
+  function speakWord(text) {
+    if (!ttsSupported()) return;
+    var u = new window.SpeechSynthesisUtterance(text);
+    u.lang = 'ko-KR'; var v = findKoVoice(); if (v) u.voice = v; u.rate = 0.9;
+    try { window.speechSynthesis.cancel(); window.speechSynthesis.speak(u); } catch (e) {}
+  }
+
+  var quizSession = null;
+  var quizAreaIdOfSession = null;
+  function startQuiz(queue, title) {
+    queue = (queue || []).filter(function (id) { return !!HS.findQuestion(id); });
+    if (!queue.length) { var wl = tid('wrong-list'); var note = doc.getElementById('wrongEmptyNote'); if (wl && note) note.textContent = '다시 풀 오답이 없습니다. 먼저 퀴즈를 풀어 보세요.'; return; }
+    quizSession = { queue: queue, idx: 0, answers: [], title: title || '표준발음 퀴즈', correct: 0 };
+    var box = tid('quiz-box'), sum = tid('quiz-summary');
+    sum.hidden = true; clear(sum); box.hidden = false;
+    renderQuestion();
+    if (box.scrollIntoView) try { box.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); } catch (e) {}
+  }
+  function renderQuestion() {
+    var q = quizSession && quizSession.queue[quizSession.idx];
+    var found = q ? HS.findQuestion(q) : null;
+    if (!found) return;
+    quizAreaIdOfSession = found.area.id;
+    tid('quiz-progress').textContent = quizSession.title + ' · ' + (quizSession.idx + 1) + ' / ' + quizSession.queue.length;
+    tid('quiz-question').textContent = found.question.q;
+    var box = tid('quiz-choices'); clear(box);
+    found.question.choices.forEach(function (c, i) {
+      var b = make('button', 'choice', (i + 1) + '. ' + c);
+      b.type = 'button';
+      b.setAttribute('data-choice', String(i));
+      b.addEventListener('click', function () { answerQuestion(i); });
+      box.appendChild(b);
+    });
+    var fb = tid('quiz-feedback'); fb.hidden = true; fb.textContent = ''; fb.className = 'quiz-feedback';
+    var nx = tid('quiz-next'); nx.hidden = true; nx.disabled = false;
+    nx.textContent = (quizSession.idx >= quizSession.queue.length - 1) ? '결과 보기' : '다음 문항';
+  }
+  function answerQuestion(choice) {
+    if (!quizSession) return;
+    var cur = quizSession.answers[quizSession.idx];
+    if (cur !== undefined) return;
+    var found = HS.findQuestion(quizSession.queue[quizSession.idx]);
+    var q = found.question;
+    var ok = choice === q.answer;
+    quizSession.answers[quizSession.idx] = choice;
+    if (ok) quizSession.correct += 1;
+    $all('[data-testid="quiz-choices"] [data-choice]').forEach(function (b) {
+      var i = parseInt(b.getAttribute('data-choice'), 10);
+      b.disabled = true;
+      if (i === q.answer) b.classList.add('is-correct');
+      if (i === choice && !ok) b.classList.add('is-wrong');
+    });
+    state.records.quiz = HS.quizRecord(state.records.quiz, found.area.id, q.id, choice);
+    state.quiz.wrong = HS.wrongQuestionIds(state.records.quiz);
+    state.quiz.lastSession = { at: new Date().toISOString(), title: quizSession.title, total: quizSession.queue.length };
+    saveQuiz();
+    var fb = tid('quiz-feedback');
+    fb.hidden = false;
+    fb.className = 'quiz-feedback ' + (ok ? 'is-ok' : 'is-no');
+    fb.textContent = (ok ? '정답입니다! ' : '아쉽습니다. 정답은 “' + q.choices[q.answer] + '”입니다. ') + q.explain;
+    var nx = tid('quiz-next'); nx.hidden = false;
+    renderWrongList(); renderDrillAreas();
+  }
+  var quizNext = tid('quiz-next');
+  if (quizNext) quizNext.addEventListener('click', function () {
+    if (!quizSession) return;
+    quizSession.idx += 1;
+    if (quizSession.idx >= quizSession.queue.length) finishQuiz(); else renderQuestion();
+  });
+  var quizQuit = doc.getElementById('quiz-quit');
+  if (quizQuit) quizQuit.addEventListener('click', function () { quizSession = null; tid('quiz-box').hidden = true; tid('quiz-summary').hidden = true; });
+  function finishQuiz() {
+    var box = tid('quiz-box'); box.hidden = true;
+    var sum = tid('quiz-summary'); clear(sum); sum.hidden = false;
+    var total = quizSession.queue.length, correct = quizSession.correct;
+    sum.appendChild(make('p', 'eyebrow', '퀴즈 결과'));
+    sum.appendChild(make('p', 'quiz-summary-score', total + '문항 중 ' + correct + '문항 정답 (' + Math.round((correct / total) * 100) + '%)'));
+    sum.appendChild(make('p', 'lead', correct === total ? '모두 맞혔습니다! 정말 잘하셨어요.' : '틀린 문항은 아래 오답 노트에 담아 두었습니다. 다시 풀어 보세요.'));
+    var ul = make('ul', 'mt12');
+    quizSession.queue.forEach(function (qid, i) {
+      var found = HS.findQuestion(qid); if (!found) return;
+      var q = found.question, chosen = quizSession.answers[i];
+      var ok = chosen === q.answer;
+      var li = make('li', 'wrong-item');
+      li.appendChild(make('div', 'wq', (ok ? '○ ' : '✕ ') + q.q));
+      li.appendChild(make('div', 'we', (ok ? '내 답: ' + q.choices[chosen] : '내 답: ' + (chosen == null ? '(없음)' : q.choices[chosen]) + ' · 정답: ' + q.choices[q.answer]) + ' — ' + q.explain));
+      ul.appendChild(li);
+    });
+    sum.appendChild(ul);
+    var row = make('div', 'media-btns'); row.classList.add('mt12');
+    var again = make('button', 'btn btn-line', '이 퀴즈 다시 풀기'); again.type = 'button';
+    again.addEventListener('click', function () { startQuiz(quizSession.queue.slice(), quizSession.title); });
+    var wrongOnly = make('button', 'btn btn-line', '이 퀴즈의 오답만 다시 풀기'); wrongOnly.type = 'button';
+    wrongOnly.addEventListener('click', function () {
+      var qs = quizSession.queue.filter(function (qid, i) { var f = HS.findQuestion(qid); return f && quizSession.answers[i] !== f.question.answer; });
+      if (!qs.length) { sum.appendChild(make('p', 'small mt8', '이 퀴즈에는 오답이 없습니다.')); return; }
+      startQuiz(qs, quizSession.title + ' · 오답 복습');
+    });
+    row.appendChild(again); row.appendChild(wrongOnly);
+    sum.appendChild(row);
+    renderDrillAreas(); renderWrongList();
+  }
+  function renderWrongList() {
+    var box = tid('wrong-list');
+    if (!box) return;
+    clear(box);
+    var ids = HS.wrongQuestionIds(state.records.quiz);
+    var note = make('p', 'empty-note'); note.id = 'wrongEmptyNote';
+    if (!ids.length) { note.textContent = '오답이 없습니다. 틀린 문항이 생기면 여기에 모여 다시 풀 수 있어요.'; box.appendChild(note); return; }
+    note.textContent = '오답 ' + ids.length + '문항 — 아래 “전체 오답 다시 풀기”로 한 번에 복습할 수 있어요.';
+    box.appendChild(note);
+    ids.forEach(function (qid) {
+      var f = HS.findQuestion(qid); if (!f) return;
+      var li = make('div', 'wrong-item');
+      li.appendChild(make('div', 'wq', '[' + f.area.name + '] ' + f.question.q));
+      li.appendChild(make('div', 'we', '정답: ' + f.question.choices[f.question.answer] + ' — ' + f.question.explain));
+      box.appendChild(li);
+    });
+  }
+  var btnRetryWrong = tid('btn-retry-wrong');
+  if (btnRetryWrong) btnRetryWrong.addEventListener('click', function () {
+    startQuiz(HS.wrongQuestionIds(state.records.quiz), '오답 다시 풀기');
+  });
+
+  /* ── 호흡·발성 ── */
+  var breath = { on: false, phase: 'idle', iv: null, t0: 0, cycle: 0 };
+  var PHASES = [['in', '들숨', 4], ['hold', '멈춤', 4], ['out', '날숨', 8]];
+  function breathUI() {
+    var c = tid('breath-circle'), ph = tid('breath-phase'), ct = tid('breath-count'), cy = doc.getElementById('breathCycle');
+    c.classList.remove('is-in', 'is-hold', 'is-out');
+    if (!breath.on) { ph.textContent = '준비'; ct.textContent = '—'; if (cy) cy.textContent = '시작 단추를 누르면 들숨 4초 → 멈춤 4초 → 날숨 8초로 진행합니다.'; return; }
+    c.classList.add('is-' + breath.phase);
+    var p = PHASES[breath.phase === 'in' ? 0 : breath.phase === 'hold' ? 1 : 2];
+    ph.textContent = p[1];
+    ct.textContent = String(Math.max(0, Math.ceil(p[2] - breath.t)));
+    if (cy) cy.textContent = (breath.cycle + 1) + '번째 호흡 · 4초 들숨 · 4초 멈춤 · 8초 날숨';
+  }
+  function breathStop() { breath.on = false; if (breath.iv) { clearInterval(breath.iv); breath.iv = null; } breath.phase = 'idle'; breathUI(); }
+  function breathStart() {
+    breathStop();
+    breath.on = true; breath.phase = 'in'; breath.t = 0; breath.cycle = 0; breath.t0 = Date.now();
+    breathUI();
+    breath.iv = setInterval(function () {
+      breath.t = ((Date.now() - breath.t0) / 1000) % 16;
+      var ph = breath.t < 4 ? 'in' : breath.t < 8 ? 'hold' : 'out';
+      breath.cycle = Math.floor((Date.now() - breath.t0) / 16000);
+      if (ph !== breath.phase) breath.phase = ph;
+      breathUI();
+    }, 200);
+  }
+  var btnBreathStart = tid('btn-breath-start'); if (btnBreathStart) btnBreathStart.addEventListener('click', breathStart);
+  var btnBreathStop = tid('btn-breath-stop'); if (btnBreathStop) btnBreathStop.addEventListener('click', breathStop);
+  breathUI();
+  function renderTwisters() {
+    var box = tid('tongue-twisters');
+    if (!box) return;
+    clear(box);
+    HS.TONGUE_TWISTERS.forEach(function (t) {
+      var item = make('div', 'twister-item');
+      var row = make('div', 'ex-row');
+      row.appendChild(make('div', 'twister-text', t.text));
+      var say = make('button', 'btn-say', '▶ 듣기'); say.type = 'button';
+      say.addEventListener('click', function () { speakWord(t.text); });
+      row.appendChild(say);
+      item.appendChild(row);
+      item.appendChild(make('div', 'twister-note', t.note || ''));
+      box.appendChild(item);
+    });
+  }
+  function renderWarmupChecklist() {
+    var box = tid('warmup-checklist');
+    if (!box) return;
+    clear(box);
+    HS.WARMUP_CHECKS.forEach(function (c, i) {
+      var lab = make('label', 'check-item');
+      var cb = doc.createElement('input'); cb.type = 'checkbox'; cb.setAttribute('data-check', 'warmup-' + i);
+      cb.checked = !!state.records.warmup[c];
+      lab.classList.toggle('is-done', cb.checked);
+      cb.addEventListener('change', function () { state.records.warmup[c] = cb.checked; lab.classList.toggle('is-done', cb.checked); saveRecords(); });
+      lab.appendChild(cb); lab.appendChild(make('span', null, c));
+      box.appendChild(lab);
+    });
+  }
+
+  /* ── 연습 기록 ── */
+  function renderRecords() {
+    var t = tid('stat-total-time'); if (t) t.textContent = fmtDur(state.records.totalSeconds || 0);
+    var p = tid('stat-poems');
+    var keys = Object.keys(state.records.poems || {});
+    if (p) p.textContent = keys.length + '편';
+    var qr = tid('stat-quiz-rate'); if (qr) qr.textContent = HS.quizRate(state.records.quiz) + '%';
+    var bars = tid('area-bars');
+    if (bars) {
+      clear(bars);
+      HS.QUIZ.forEach(function (a) {
+        var st = areaStats(a.id);
+        var row = make('div', 'bar-row');
+        row.appendChild(make('span', null, a.no + '. ' + a.name));
+        var track = make('div', 'bar-track'); var fill = make('div', 'bar-fill'); fill.style.width = st.rate + '%'; track.appendChild(fill);
+        row.appendChild(track);
+        row.appendChild(make('span', 'bar-val', st.total ? st.rate + '% (' + st.correct + '/' + st.total + ')' : '—'));
+        bars.appendChild(row);
+      });
+    }
+    var list = tid('records-list');
+    if (list) {
+      clear(list);
+      var arr = keys.map(function (k) { return { key: k, rec: state.records.poems[k] }; });
+      arr.sort(function (a, b) { return String(b.rec.lastAt || '').localeCompare(String(a.rec.lastAt || '')); });
+      if (!arr.length) list.appendChild(make('p', 'empty-note', '아직 연습한 시가 없습니다. 낭송 연습실에서 시를 골라 타이머로 연습해 보세요.'));
+      arr.forEach(function (x) {
+        var poem = HS.poemById(x.key);
+        var title = poem ? poem.title : (x.rec.title || '내 원고');
+        var row = make('div', 'rec-row');
+        row.appendChild(make('span', 'rt', title));
+        row.appendChild(make('span', 'rm', (x.rec.count || 0) + '회 · ' + fmtDur(x.rec.seconds || 0) + ' · 최근 ' + fmtDate(x.rec.lastAt)));
+        list.appendChild(row);
+      });
+    }
+    var cl = tid('checklist-recital');
+    if (cl) {
+      clear(cl);
+      HS.CHECKS.forEach(function (c, i) {
+        var lab = make('label', 'check-item');
+        var cb = doc.createElement('input'); cb.type = 'checkbox'; cb.setAttribute('data-check', 'recital-' + i);
+        cb.checked = !!state.records.recital[c];
+        lab.classList.toggle('is-done', cb.checked);
+        cb.addEventListener('change', function () { state.records.recital[c] = cb.checked; lab.classList.toggle('is-done', cb.checked); saveRecords(); });
+        lab.appendChild(cb); lab.appendChild(make('span', null, c));
+        cl.appendChild(lab);
+      });
+    }
+    var bs = doc.getElementById('backupStatus');
+    if (bs && brokenKeys.length && !bs.dataset.shown) {
+      bs.dataset.shown = '1';
+      bs.textContent = '저장 데이터 일부가 손상되어 기본값으로 되돌렸습니다(원본은 브라우저 저장소의 .broken 키에 보관).';
+    }
+  }
+  var btnExport = tid('btn-export-backup');
+  if (btnExport) btnExport.addEventListener('click', function () {
+    var json = HS.exportBackup({ manuscripts: state.manuscripts, records: state.records, settings: state.settings });
+    var blob = new Blob([json], { type: 'application/json' });
+    var url = URL.createObjectURL(blob);
+    var a = doc.createElement('a'); a.href = url; a.download = '한솔연습기록_' + todayStamp() + '.json';
+    doc.body.appendChild(a); a.click(); doc.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    var bs = doc.getElementById('backupStatus'); if (bs) bs.textContent = '백업 파일을 내려받았습니다 (원고 ' + state.manuscripts.length + '편 포함).';
+  });
+  var btnImport = tid('btn-import-backup'); var fileInput = tid('backup-file');
+  if (btnImport && fileInput) {
+    btnImport.addEventListener('click', function () { fileInput.value = ''; fileInput.click(); });
+    fileInput.addEventListener('change', function () {
+      var f = fileInput.files && fileInput.files[0];
+      if (!f) return;
+      var fr = new FileReader();
+      fr.onload = function () {
+        var res = HS.importBackup(String(fr.result || ''));
+        var bs = doc.getElementById('backupStatus');
+        if (!res.ok) { if (bs) bs.textContent = '복원하지 못했습니다: ' + res.error + ' 기존 기록은 그대로입니다.'; return; }
+        state.manuscripts = res.data.manuscripts;
+        state.records = Object.assign({}, HS.defaultState().records, res.data.records || {});
+        if (!state.records.quiz || typeof state.records.quiz !== 'object') state.records.quiz = { total: 0, correct: 0, areas: {}, lastAt: null };
+        if (!state.records.quiz.areas) state.records.quiz.areas = {};
+        if (!state.records.poems) state.records.poems = {};
+        if (!state.records.warmup) state.records.warmup = {};
+        if (!state.records.recital) state.records.recital = {};
+        state.settings = Object.assign({}, HS.defaultState().settings, res.data.settings || {});
+        state.quiz = { wrong: Array.isArray(state.records.quiz.wrong) ? state.records.quiz.wrong.slice() : [], lastSession: null };
+        saveManuscripts(); saveRecords(); saveQuiz(); saveSettings();
+        applyFontsize(state.settings.fontsize); applyTogglesUI();
+        renderPoemList(); renderStage(); updateEstimate(); renderDrillAreas(); renderWrongList(); renderRecords();
+        if (bs) bs.textContent = '백업을 불러왔습니다 — 원고 ' + state.manuscripts.length + '편과 연습 기록을 복원했습니다.';
+      };
+      fr.onerror = function () { var bs = doc.getElementById('backupStatus'); if (bs) bs.textContent = '파일을 읽지 못했습니다. 다시 시도해 주세요.'; };
+      fr.readAsText(f);
+    });
+  }
+  var btnReset = tid('btn-reset-records');
+  if (btnReset) btnReset.addEventListener('click', function () {
+    var bs = doc.getElementById('backupStatus');
+    if (!btnReset.dataset.confirm) {
+      btnReset.dataset.confirm = '1'; btnReset.textContent = '한 번 더 누르면 연습 기록이 지워집니다';
+      if (bs) bs.textContent = '연습 기록과 퀴즈 기록이 지워집니다. 저장한 내 원고와 글자 크기 설정은 그대로 남습니다.';
+      setTimeout(function () { if (btnReset.dataset.confirm) { delete btnReset.dataset.confirm; btnReset.textContent = '기록 초기화'; } }, 5000);
+      return;
+    }
+    delete btnReset.dataset.confirm; btnReset.textContent = '기록 초기화';
+    state.records = HS.defaultState().records;
+    state.quiz = { wrong: [], lastSession: null };
+    if (storage) { try { storage.removeItem(HS.KEYS.records); storage.removeItem(HS.KEYS.quiz); } catch (e) {} }
+    saveRecords(); saveQuiz();
+    renderRecords(); renderDrillAreas(); renderWrongList(); renderPoemList();
+    if (bs) bs.textContent = '연습 기록과 퀴즈 기록을 지웠습니다.';
+  });
+
+  /* ── 시작 ── */
+  function init() {
+    loadAll();
+    applyFontsize(state.settings.fontsize || 'normal');
+    applyTogglesUI();
+    renderPoemList();
+    var firstId = state.settings.lastPoemId && HS.poemById(state.settings.lastPoemId) ? state.settings.lastPoemId : HS.POEMS[0].id;
+    view = { kind: 'poem', poemId: firstId, msId: null };
+    renderStage();
+    renderDrillAreas();
+    renderWrongList();
+    renderTwisters();
+    renderWarmupChecklist();
+    renderRecords();
+    timerUI();
+    setTab('practice');
+    if (brokenKeys.length) { try { console.warn('손상된 저장 키를 기본값으로 복구했습니다: ' + brokenKeys.join(', ')); } catch (e) {} }
+  }
+  init();
+})();
+
+</script>
+</body>
+</html>
