@@ -239,6 +239,17 @@ body.nav-open .drawer{opacity:1;visibility:visible;transform:none}
   color:rgba(245,237,221,.80);max-width:47ch;
 }
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.hero-shop{
+  display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-top:22px;
+  padding-bottom:3px;border-bottom:1px solid rgba(216,187,138,.42);
+  color:var(--gold-l);font-size:14px;font-weight:500;letter-spacing:.01em;line-height:1.5;
+  transition:color .3s,border-color .3s;
+}
+.hero-shop strong{font-family:var(--serif);font-size:15.5px;font-weight:700;letter-spacing:.01em;color:#f1e2c6}
+.hero-shop span{font-size:12.5px;color:rgba(245,237,221,.62);letter-spacing:0}
+.hero-shop svg{flex:0 0 auto;transition:transform .3s}
+.hero-shop:hover{color:#fff3dc;border-bottom-color:var(--gold-l)}
+.hero-shop:hover svg{transform:translateX(4px)}
 .hero-meta{
   display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:42px;padding-top:24px;
   border-top:1px solid rgba(245,237,221,.16);font-size:13.5px;color:rgba(245,237,221,.72);
@@ -730,6 +741,10 @@ body.nav-open .nav-toggle{border-color:rgba(216,187,138,.55)}
         </a>
         <a class="btn btn-ghost" href="tel:+821087109935">전화로 문의하기</a>
       </div>
+      <a class="hero-shop" href="https://gdhan77-cell.github.io/hansol-bookshop/" target="_blank" rel="noopener noreferrer">
+        <strong>한솔 통합 서점</strong><span>한경동의 책을 한곳에서</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
       <ul class="hero-meta">
         <li><span>살롱지기</span><b>한경동</b></li>
         <li><span>표기</span><b>시낭송가 · 시낭송 지도강사 · 명리 상담 마스터 무극 선인</b></li>
@@ -1242,6 +1257,7 @@ body.nav-open .nav-toggle{border-color:rgba(216,187,138,.55)}
       ],
       ctas: [
         {label:"공부 모임 문의", href:"tel:+821087109935", kind:"gold"},
+        {label:"한솔 통합 서점", href:"https://gdhan77-cell.github.io/hansol-bookshop/", kind:"line", ext:true},
         {label:"블로그에서 읽기", href:"https://blog.naver.com/gdhan7", kind:"line", ext:true}
       ],
       note: "과정과 일정은 전화로 상의해 정합니다."
