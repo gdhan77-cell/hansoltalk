@@ -429,6 +429,11 @@ body.nav-open .drawer{opacity:1;visibility:visible;transform:none}
 }
 .panel-item h4{font-size:16.5px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
 .panel-item p{font-size:14px;line-height:1.72;color:var(--txt-soft);margin-top:5px}
+.panel-item-link{margin:0 -14px;padding-left:14px;padding-right:14px;color:inherit;text-decoration:none;cursor:pointer;transition:background-color .25s ease}
+.panel-item-link:hover{background:rgba(176,141,87,.12)}
+.panel-item-link:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.panel-item-go{display:inline-flex;align-items:center;gap:7px;margin-top:9px;padding-bottom:2px;font-size:12.5px;font-weight:500;letter-spacing:.08em;color:var(--burgundy);border-bottom:1px solid rgba(109,43,45,.4)}
+.panel-item-link:hover .panel-item-go{color:var(--burgundy-d);border-bottom-color:var(--burgundy-d)}
 .panel-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .panel-ctas .btn{padding:13px 22px;font-size:14px}
 .panel-note{margin-top:16px;font-size:12.5px;color:var(--muted)}
@@ -1150,7 +1155,7 @@ body.nav-open .nav-toggle{border-color:rgba(216,187,138,.55)}
       items: [
         {t:"상상나래시낭송교육원", d:"시낭송의 기초부터 무대 낭송까지 단계별로 지도합니다. 처음 시작하는 분도 환영합니다."},
         {t:"상상속시낭송회", d:"시를 사랑하는 사람들이 모여 함께 읽고 발표하는 낭송 모임입니다."},
-        {t:"시낭송 지도 · 표준발음법", d:"정확한 발음과 표준발음법, 문장의 호흡과 쉼을 함께 짚어 드립니다."},
+        {t:"시낭송 지도 · 표준발음법", d:"정확한 발음과 표준발음법, 문장의 호흡과 쉼을 함께 짚어 드립니다.", href:"./practice/", linkLabel:"연습실 바로가기"},
         {t:"전국 대회 심사", d:"전국 시낭송대회와 축제의 심사와 지도를 맡아 낭송의 기준을 세워 왔습니다."},
         {t:"전국시낭송대회 일정 안내", d:"연중 전국 시낭송대회 일정과 모집 공고를 한자리에 모아 안내합니다."}
       ],
@@ -1276,7 +1281,12 @@ body.nav-open .nav-toggle{border-color:rgba(216,187,138,.55)}
     var d = DOORS[key];
     if(!d){ return; }
     var items = d.items.map(function(it, i){
-      return '<div class="panel-item"><i>' + String(i+1).padStart(2,"0") + '</i><div><h4>' + it.t + '</h4><p>' + it.d + '</p></div></div>';
+      var body = '<i>' + String(i+1).padStart(2,"0") + '</i><div><h4>' + it.t + '</h4><p>' + it.d + '</p>' +
+        (it.href ? '<span class="panel-item-go">' + (it.linkLabel || "바로가기") + ' ' + arrow() + '</span>' : '') + '</div>';
+      if(it.href){
+        return '<a class="panel-item panel-item-link" href="' + it.href + '">' + body + '</a>';
+      }
+      return '<div class="panel-item">' + body + '</div>';
     }).join("");
     var ctas = d.ctas.map(function(c){
       var cls = c.kind === "gold" ? "btn btn-gold" : "btn btn-line";
