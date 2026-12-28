@@ -65,7 +65,7 @@ p{margin:0}
 .btn-gold:hover{filter:brightness(.94)}
 .btn-line{border-color:var(--gold-2);color:var(--ink-strong);background:var(--paper)}
 .btn-line:hover{background:var(--bg-2)}
-.btn.is-off{opacity:.42;pointer-events:none}
+.btn.is-off{opacity:.55}
 
 /* ---------- 히어로 ---------- */
 .hero{position:relative;isolation:isolate;background:var(--bg-2);border-bottom:1px solid var(--line);overflow:hidden}
@@ -252,6 +252,14 @@ body.dark .hero::before{opacity:.5;filter:brightness(.8)}
 #msgOut{background:var(--bg-2);line-height:1.7;font-size:16.5px;font-weight:500;resize:none;min-height:96px}
 .form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .form-state{margin:10px 0 0;font-size:14.5px;color:var(--gold);min-height:24px;line-height:1.5}
+.form-state.is-warn{color:#b3261e;font-weight:600}
+body.dark .form-state.is-warn{color:#ff9d8a}
+.form-note-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:10px 0 0}
+.form-note-row .form-note{margin:0;flex:1 1 250px;min-width:0}
+.num-box{display:inline-flex;align-items:center;gap:8px;flex:none;border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;background:var(--paper);font-size:14.5px;font-weight:600;color:var(--ink-strong);white-space:nowrap;line-height:1.4}
+.num-copy{min-height:36px;padding:0 12px;border:1px solid var(--gold-2);border-radius:999px;background:var(--bg-2);color:var(--ink-strong);font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.num-copy:hover{filter:brightness(.96)}
+.num-state{flex:1 1 100%;font-size:13.5px;line-height:1.5;color:var(--gold)}
 .form-note{margin:10px 0 0;font-size:14px;line-height:1.7;color:var(--mut)}
 .faq{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:6px 28px 12px}
 .faq h3{padding:18px 0 6px;font-size:23px}
@@ -482,11 +490,16 @@ footer a{color:#e6cf9f;text-decoration:none}
         <label class="msg-label" for="msgOut">보낼 문안</label>
         <textarea id="msgOut" readonly rows="4" aria-live="polite"></textarea>
         <div class="form-actions">
-          <button type="button" class="btn btn-line" id="copyMsg" disabled>문안 복사하기</button>
-          <a class="btn btn-gold is-off" id="smsSend" href="#" aria-disabled="true" tabindex="-1">문자로 바로 보내기</a>
+          <button type="button" class="btn btn-line is-off" id="copyMsg">문안 복사하기</button>
+          <a class="btn btn-gold is-off" id="smsSend" href="#">문자로 바로 보내기</a>
         </div>
         <p class="form-state" id="msgState" role="status" aria-live="polite"></p>
-        <p class="form-note">[문자로 바로 보내기]를 누르면 휴대전화 문자 앱에 010-8710-9935 번호로 문안이 채워집니다. 카카오톡으로 보내실 때는 [문안 복사하기]를 누른 뒤 대화방에 붙여넣어 주세요.</p>
+        <div class="form-note-row">
+          <p class="form-note">[문자로 바로 보내기]를 누르면 휴대전화 문자 앱에 수신 번호와 문안이 채워집니다. 문자 앱이 안 열리거나 내용이 비면, 자동으로 복사된 문안을 문자 앱에 붙여넣어 보내 주세요.</p>
+          <span class="num-box">수신 번호 <b>010-8710-9935</b><button type="button" class="num-copy" id="copyNum">번호 복사</button></span>
+          <span class="num-state" id="numState" role="status" aria-live="polite"></span>
+        </div>
+        <p class="form-note">카카오톡으로 보내실 때는 [문안 복사하기]를 누른 뒤 대화방에 붙여넣어 주세요. 카카오톡·네이버 등 앱 안의 화면에서 [문자로 바로 보내기]가 안 열리면 오른쪽 위(또는 아래) 메뉴에서 ‘크롬으로 열기’를 누른 뒤 다시 눌러 주세요.</p>
       </div>
 
       <div class="faq">
@@ -748,17 +761,27 @@ footer a{color:#e6cf9f;text-decoration:none}
     var dest='전달: '+way+(contact?' ('+contact+')':'');
     return '안녕하세요, 『바람의 정원, 철학을 걷다』 12,000원 입금했습니다. 워터마크 이름: '+(name||(draft?'(구매자명)':''))+' / '+dest;
   }
+  var copyNum=$('#copyNum'), numState=$('#numState');
+  var isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  function smsHref(msg){
+    var enc=encodeURIComponent(msg);
+    return isIOS?('sms:01087109935&body='+enc):('sms:01087109935?body='+enc);
+  }
+  function askName(){
+    msgState.textContent='먼저 위의 ‘구매자명’을 입력해 주세요.';
+    msgState.classList.add('is-warn');
+    try{fName.scrollIntoView({behavior:'smooth',block:'center'});}catch(_){fName.scrollIntoView(true);}
+    try{fName.focus({preventScroll:true});}catch(_){fName.focus();}
+  }
   function syncForm(){
     var ok=fName.value.trim().length>0;
     msgOut.value=buildMsg(true);
-    copyMsg.disabled=!ok;
-    if(ok){
-      smsSend.href='sms:01087109935?body='+encodeURIComponent(buildMsg(false));
-      smsSend.classList.remove('is-off');smsSend.removeAttribute('aria-disabled');smsSend.removeAttribute('tabindex');
-    }else{
-      smsSend.href='#';smsSend.classList.add('is-off');smsSend.setAttribute('aria-disabled','true');smsSend.tabIndex=-1;
-    }
+    copyMsg.classList.toggle('is-off',!ok);
+    smsSend.classList.toggle('is-off',!ok);
+    smsSend.href=ok?smsHref(buildMsg(false)):'#';
+    smsSend.removeAttribute('aria-disabled');smsSend.removeAttribute('tabindex');
     msgState.textContent='';
+    msgState.classList.remove('is-warn');
   }
   fWay.addEventListener('change',function(){
     var email=fWay.value==='이메일';
@@ -767,15 +790,30 @@ footer a{color:#e6cf9f;text-decoration:none}
     syncForm();
   });
   [fName,fContact].forEach(function(el){el.addEventListener('input',syncForm);});
-  copyMsg.addEventListener('click',function(){
-    if(!fName.value.trim())return;
+  copyMsg.addEventListener('click',function(e){
+    if(!fName.value.trim()){e.preventDefault();askName();return;}
     copyText(buildMsg(false)).then(function(ok){
+      msgState.classList.remove('is-warn');
       msgState.textContent=ok?'문안을 복사했어요. 카카오톡 대화방이나 문자에 붙여넣어 주세요.':'복사하지 못했어요. 위 문안을 길게 눌러 직접 복사해 주세요.';
     });
   });
   smsSend.addEventListener('click',function(e){
-    if(!fName.value.trim()){e.preventDefault();return;}
-    msgState.textContent='문자 앱이 열리면 문안을 확인한 뒤 보내 주세요.';
+    if(!fName.value.trim()){e.preventDefault();askName();return;}
+    var msg=buildMsg(false);
+    /* 사용자 제스처 안에서 동기 fallback으로 먼저 복사한 뒤, sms: 기본 동작은 막지 않고 그대로 이어 간다 */
+    fallbackCopy(msg);
+    if(navigator.clipboard&&window.isSecureContext){
+      try{navigator.clipboard.writeText(msg).catch(function(){});}catch(_){}
+    }
+    var href=smsHref(msg);
+    if(smsSend.getAttribute('href')!==href)smsSend.setAttribute('href',href);
+    msgState.classList.remove('is-warn');
+    msgState.textContent='문자 앱을 열고 있어요. 문안도 복사해 두었으니, 앱이 안 열리거나 내용이 비면 010-8710-9935로 붙여넣어 보내 주세요.';
+  });
+  copyNum.addEventListener('click',function(){
+    copyText('01087109935').then(function(ok){
+      numState.textContent=ok?'수신 번호 010-8710-9935를 복사했어요.':'복사하지 못했어요. 수신 번호는 010-8710-9935입니다.';
+    });
   });
   syncForm();
 
