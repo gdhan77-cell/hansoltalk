@@ -239,17 +239,18 @@ body.nav-open .drawer{opacity:1;visibility:visible;transform:none}
   color:rgba(245,237,221,.80);max-width:47ch;
 }
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
-.hero-shop{
-  display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-top:22px;
-  padding-bottom:3px;border-bottom:1px solid rgba(216,187,138,.42);
-  color:var(--gold-l);font-size:14px;font-weight:500;letter-spacing:.01em;line-height:1.5;
-  transition:color .3s,border-color .3s;
+.btn-shop{
+  flex-wrap:wrap;gap:5px 10px;
+  border-color:rgba(216,187,138,.72);color:var(--gold-l);
+  background:linear-gradient(140deg,rgba(216,187,138,.17),rgba(176,141,87,.09));
+  box-shadow:0 12px 26px -20px rgba(176,141,87,.85);
 }
-.hero-shop strong{font-family:var(--serif);font-size:15.5px;font-weight:700;letter-spacing:.01em;color:#f1e2c6}
-.hero-shop span{font-size:12.5px;color:rgba(245,237,221,.62);letter-spacing:0}
-.hero-shop svg{flex:0 0 auto;transition:transform .3s}
-.hero-shop:hover{color:#fff3dc;border-bottom-color:var(--gold-l)}
-.hero-shop:hover svg{transform:translateX(4px)}
+.btn-shop strong{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.01em;line-height:1.3;color:#f7e9d2;transition:color .3s}
+.btn-shop span{font-size:12.5px;color:rgba(245,237,221,.70);letter-spacing:0;line-height:1.3}
+.btn-shop svg{flex:0 0 auto;transition:transform .3s}
+.btn-shop:hover{border-color:var(--gold-l);color:#fff3dc;background:linear-gradient(140deg,rgba(216,187,138,.27),rgba(176,141,87,.16))}
+.btn-shop:hover strong{color:#fff6e6}
+.btn-shop:hover svg{transform:translateX(4px)}
 .hero-meta{
   display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:42px;padding-top:24px;
   border-top:1px solid rgba(245,237,221,.16);font-size:13.5px;color:rgba(245,237,221,.72);
@@ -676,6 +677,7 @@ body.nav-open .nav-toggle{border-color:rgba(216,187,138,.55)}
 @media (max-width:380px){
   .door{padding:20px}
   .brand-text em{display:none}
+  .btn-shop span{display:none}
 }
 </style>
 </head>
@@ -740,11 +742,11 @@ body.nav-open .nav-toggle{border-color:rgba(216,187,138,.55)}
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <a class="btn btn-ghost" href="tel:+821087109935">전화로 문의하기</a>
+        <a class="btn btn-shop" href="https://gdhan77-cell.github.io/hansol-bookshop/" target="_blank" rel="noopener noreferrer">
+          <strong>한솔 통합 서점</strong><span>한경동의 책을 한곳에서</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </div>
-      <a class="hero-shop" href="https://gdhan77-cell.github.io/hansol-bookshop/" target="_blank" rel="noopener noreferrer">
-        <strong>한솔 통합 서점</strong><span>한경동의 책을 한곳에서</span>
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
       <ul class="hero-meta">
         <li><span>살롱지기</span><b>한경동</b></li>
         <li><span>표기</span><b>시낭송가 · 시낭송 지도강사 · 명리 상담 마스터 무극 선인</b></li>
@@ -1158,7 +1160,7 @@ body.nav-open .nav-toggle{border-color:rgba(216,187,138,.55)}
       forWhom: "진로와 관계, 일과 돈의 흐름이 답답하게 느껴질 때. 큰 결정을 앞두고 한 번쯤 삶의 지도를 펼쳐 보고 싶을 때.",
       items: [
         {t:"한솔 명리상담소", d:"사주 원국을 바탕으로 성향과 운의 흐름을 읽고, 지금 마주한 문제를 함께 정리합니다."},
-        {t:"사주명리학 공부하기 (기초부터 간명까지)", d:"단행본 『명리정해』 준비 중 · 곧 연결 예정입니다."},
+        {t:"사주명리학 공부하기 (기초부터 간명까지)", d:"단행본 『명리정해』 준비 중 · 곧 연결 예정입니다.", href:"https://gdhan77-cell.github.io/hansol-myeongni-academy/", linkLabel:"한솔 명리 아카데미 바로가기", ext:true},
         {t:"일주별 낭송시 추천 (60일주)", d:"60일주와 낭송시를 엮은 단행본 준비 중 · 탈고 후 연결 예정입니다."},
         {t:"명리 상담 마스터 · 무극 선인", d:"‘무극 선인’의 이름으로 직접 상담합니다. 용어보다 삶의 맥락을 먼저 듣습니다.", href:"https://hansol-fortune-circle.lovable.app/", linkLabel:"상담신청 바로가기", ext:true},
         {t:"AI 사주리포트 & 무료 타로 체험", d:"온라인에서 무료 타로를 체험하고, AI 사주리포트로 원국의 기본 구조를 먼저 살펴볼 수 있습니다.", href:"https://gdhan77-cell.github.io/hansol-saju/", linkLabel:"AI 사주 웹앱 바로가기", ext:true},
